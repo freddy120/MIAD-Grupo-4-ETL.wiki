@@ -17,6 +17,8 @@ En la base de datos cobertura aerea: son 7879 registros.
 
 Ejemplo:
 
+https://dbdiagram.io/d/6196af7002cf5d186b5d9dcf
+
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-18%20at%207.25.56%20AM.png)
 
 **Parte 2. La descripción del modelo propuesto. Que incluye la justificación de los ajustes que consideró necesarios al modelo multidimensional propuesto originalmente.**
