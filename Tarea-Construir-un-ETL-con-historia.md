@@ -1,10 +1,19 @@
+**Tarea Construir un ETL con historia**
 
-1.Modelo dimensional vuelos
+**Entregable 1. La nueva versión del modelo dimensional propuesto.**
+
+> Modelo dimensional vuelos
+
+**Parte 1. Diagrama del modelo multidimensional**
 
 
-2. Se realiza este modelo multidimensional a partir del proceso vuelo. Se determinaron las tabla de hechos a utilizar, definiendo la granularidad como el nivel de detalle del registro de un vuelo en un rango de fechas por mes y años (2010-2013) de aeropuertos Nacionales de Colombia. Las dimensiones definidas son aeropuertos y fechas. Como medidas que contiene la tabla de hechos esta el número de vuelos, la cantidad de sillas, pasajeros, la cantidad y porcentaje de desaprovechamiento de carga ofrecida.
+**Parte 2. La descripción del modelo propuesto. Que incluye la justificación de los ajustes que consideró necesarios al modelo multidimensional propuesto originalmente.**
 
-- Scripts de creación de las tablas
+Se realiza este modelo multidimensional a partir del proceso vuelo. Se determinaron las tabla de hechos a utilizar, definiendo la granularidad como el nivel de detalle del registro de un vuelo en un rango de fechas por mes y años (2010-2016) de aeropuertos Nacionales de Colombia. Las dimensiones definidas son aeropuertos, fecha y . El hecho es vuelos, como medidas esta el número de vuelos, la cantidad de sillas, pasajeros, la cantidad y porcentaje de desaprovechamiento de carga ofrecida. 
+
+El ajuste considerado en la dimensión aeropuertos fue para los atributos longitud y ancho de pista, fue un cambio lento de una dimensión (Slowly Changing Dimension Types) tipo 2, la cual consiste en crear una nueva fila que represente una nueva versión de la dimensión a la cual se le lleva historia. Consideramos esta estrategia por su sencillez, nos interesa el valor actual y los cambios en estos atributos no son frecuentes dado que son anuales.
+
+**Parte 3. Los scripts de creación de tablas**
 
 ```
  CREATE TABLE fecha(
@@ -54,16 +63,20 @@
  );
 ````
 
-1.Modelo dimensional cobertura
+
+> Modelo dimensional cobertura
+
+**Parte 1. Diagrama del modelo multidimensional**
 
 https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%206.36.02%20PM.png
 
-2. Se realiza este modelo multidimensional a partir del proceso cobertura. Se determinaron las tabla de hechos a utilizar, definiendo la granularidad como el tipo de cobertura, el tipo de aeropuerto mas cercano y las distancias. Las dimensión definida es centro poblado colombia. Como medidas que contiene la tabla de hechos esta el tipo de cobertura, el aeropuerto regional, nacional e internacional y las distancias a aeropuertos regional, nacional e internacional.
+**Parte 2. La descripción del modelo propuesto. Que incluye la justificación de los ajustes que consideró necesarios al modelo multidimensional propuesto originalmente.**
+
+Se realiza este modelo multidimensional a partir del proceso cobertura. Se determinaron las tabla de hechos a utilizar, definiendo la granularidad como el tipo de cobertura, el tipo de aeropuerto mas cercano y las distancias. Las dimensión definida es centro poblado colombia. Como medidas que contiene la tabla de hechos esta el tipo de cobertura, el aeropuerto regional, nacional e internacional y las distancias a aeropuertos regional, nacional e internacional.
 
 El modelo se justifica para responder los análisis propuesto como cobertura y comportamiento de vuelos y aeropuertos en Colombia.
 
-
-- Scripts de creación de las tablas
+**Parte 3. Los scripts de creación de tablas**
 
 ```
  CREATE TABLE centro_poblado_colombia(
@@ -107,3 +120,12 @@ El modelo se justifica para responder los análisis propuesto como cobertura y c
  );
 
 ```
+
+**Entregable 2. Proceso ETL**
+
+**Parte 1. Descripción y justificación del proceso de ETL propuesto para cargar la información al modelo propuesto.**
+
+**Parte 2. Mostrar el estado final de la base de datos, con estadísticas sobre filas y columnas de las dimensiones y tablas de hecho y, con ejemplos de los registros insertados en cada una de ellas.**
+
+**Parte 3. Código asociado al proceso ETL**
+
