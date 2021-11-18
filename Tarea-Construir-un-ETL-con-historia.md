@@ -1,5 +1,3 @@
-**Tarea Construir un ETL con historia**
-
 **Entregable 1. La nueva versión del modelo dimensional propuesto.**
 
 **Parte 1. Diagrama del modelo multidimensional**
@@ -18,12 +16,20 @@ Ejemplo:
 
 Se realiza este modelo multidimensional a partir del proceso vuelo y cobertura. Se determinaron las tablas de hechos a utilizar, para hechovuelo se definió la granularidad como el nivel de detalle del registro de un vuelo en un rango de fechas por mes y años (2010-2016) de aeropuertos Nacionales de Colombia. Las dimensiones definidas son tipovuelo, trafico, fecha e historiaaeropuerto. Para hechovuelo las medidas son el número de vuelos, la cantidad de sillas, pasajeros, la cantidad y desaprovechamiento de carga ofrecida. 
 
-El ajuste considerado en la dimensión aeropuerto fue el cambio a historiaaeropuerto dado los cambios de los atributos longitud y ancho de pista, fue un cambio lento de dimensión (Slowly Changing Dimension Types) tipo 2, lao cual consiste en crear una nueva fila que represente una nueva versión de la dimensión a la cual se le lleva historia. Consideramos esta estrategia por su sencillez, nos interesa el valor actual y los cambios en estos atributos no son frecuentes dado que son anuales.
+El ajuste considerado en la dimensión aeropuerto fue el cambio a historiaaeropuerto dado los cambios de los atributos longitud y ancho de pista, fue un cambio lento de dimensión (Slowly Changing Dimension Types) tipo 2, lo cual consiste en crear una nueva fila que represente una nueva versión de la dimensión a la cual se le lleva historia. Consideramos esta estrategia por su sencillez, nos interesa el valor actual y los cambios en estos atributos no son frecuentes dado que son anuales.
 
-Se realiza este modelo multidimensional a partir del proceso cobertura. Se determinaron las tabla de hechos a utilizar, definiendo la granularidad como el tipo de cobertura, el tipo de aeropuerto mas cercano y las distancias. Las dimensión definida es centro poblado colombia. Como medidas que contiene la tabla de hechos esta el tipo de cobertura, el aeropuerto regional, nacional e internacional y las distancias a aeropuertos regional, nacional e internacional.
+Para el hechocobertura se definió la granularidad como el tipo de cobertura, el tipo de aeropuerto mas cercano y las distancias. Las dimensión relacionadas definida es centro poblado colombia. Como medidas que contiene la tabla de hechos esta el tipo de cobertura, el aeropuerto regional, nacional e internacional y las distancias a aeropuertos regional, nacional e internacional.
 
+A continuación se describen los atributos de las dimensiones que permiten describir los requerimientos analíticos propuestos.
 
-El modelo se justifica para responder los análisis propuesto como cobertura y comportamiento de vuelos y aeropuertos en Colombia.
+El modelo se justifica para responder los análisis propuestos como:
+
+- El número de pasajeros transportados en un rango de fechas de aeropuertos Nacionales de Colombia.
+- La carga transportada en un rango de fechas de aeropuertos Nacionales de Colombia.
+- La cantidad de pasajeros salientes y entrantes a través del tiempo por departamentos de Colombia.
+- La cantidad de carga aérea saliente y entrante a través del tiempo por departamentos de Colombia.
+- Porcentaje de sillas y carga desaprovechada.
+
 
 **Parte 3. Los scripts de creación de tablas**
 
