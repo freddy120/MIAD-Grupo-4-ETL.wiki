@@ -1,4 +1,11 @@
 
+1.Modelo dimensional vuelos
+
+
+2. Se realiza este modelo multidimensional a partir del proceso vuelo. Se determinaron las tabla de hechos a utilizar, definiendo la granularidad como el nivel de detalle del registro de un vuelo en un rango de fechas por mes y años (2010-2013) de aeropuertos Nacionales de Colombia. Las dimensiones definidas son aeropuertos y fechas. Como medidas que contiene la tabla de hechos esta el número de vuelos, la cantidad de sillas, pasajeros, la cantidad y porcentaje de desaprovechamiento de carga ofrecida.
+
+
+
 1.Modelo dimensional cobertura
 
 https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%206.36.02%20PM.png
