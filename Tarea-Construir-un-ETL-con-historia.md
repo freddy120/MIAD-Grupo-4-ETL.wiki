@@ -2,11 +2,12 @@
 
 **Parte 1. Diagrama del modelo multidimensional**
 
-Previo al diseño multidimensional se realizo perfilamiento de las fuentes de datos con los siguientes hallazgos: 
+Previo al diseño multidimensional se realizo perfilamiento de las fuentes de datos en pyspark con los siguientes hallazgos: 
 
 En la base de datos aeropuertos:
+- son 863 registros.
 - Completitud de columnas categóricas y númericas: se encontraron valores nulos en iata 670, propietario 6, pbmo 142, resolucion 11 y fecha_vigencia 641. 
-- Correctitud: no se encontraron valors nulos y los años corresponden al requerimiento. Se encontraron valores de 0 en ancho y longitud de pista, pare revisar con .
+- Correctitud: se encontraron valores de 0 en ancho y longitud de pista, pare revisar con . los años corresponden al requerimiento.
 
 Ejemplo:
 
