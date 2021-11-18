@@ -4,7 +4,55 @@
 
 2. Se realiza este modelo multidimensional a partir del proceso vuelo. Se determinaron las tabla de hechos a utilizar, definiendo la granularidad como el nivel de detalle del registro de un vuelo en un rango de fechas por mes y años (2010-2013) de aeropuertos Nacionales de Colombia. Las dimensiones definidas son aeropuertos y fechas. Como medidas que contiene la tabla de hechos esta el número de vuelos, la cantidad de sillas, pasajeros, la cantidad y porcentaje de desaprovechamiento de carga ofrecida.
 
+- Scripts de creación de las tablas
 
+```
+ CREATE TABLE fecha(
+    ano INT,
+    mes INT, 
+    PRIMARY KEY(id)
+ );
+
+ CREATE TABLE aeropuerto(
+    iata VARCHAR(255),
+    nombre VARCHAR(255),
+    municipio VARCHAR(255),
+    departamento VARCHAR(255),
+    PRIMARY KEY(id)
+ );
+
+ CREATE TABLE hechovuelo(
+    vuelos INT,
+    sillas INT, 
+    pasajeros INT, 
+    carga_ofrecida DOUBLE PRECISION,
+    carga_bordo DOUBLE PRECISION,
+    trafico VARCHAR(255),
+    empresa VARCHAR(255),
+    tipo_equipo VARCHAR(255),
+    tipo_vuelo VARCHAR(255),
+    FOREIGN KEY (id_aeropuerto) REFERENCES aeropuerto(id),
+    FOREIGN KEY (id_fecha) REFERENCES fecha(id),
+ );
+
+- Scripts de inserción de datos en las tablas
+
+ BULK INSERT vuelos
+ FROM 'C:\Users\j.suarez1\Documents\vuelos.csv'
+ WITH(
+     FIELDTERMINATOR=',',
+     ROWTERMINATOR='0x0a',
+     TABLOCK
+ );
+
+ BULK INSERT aeropuertos
+ FROM 'C:\Users\j.suarez1\Documents\aeropuertos.csv'
+ WITH(
+     FIELDTERMINATOR=',',
+     ROWTERMINATOR='0x0a',
+     TABLOCK
+ );
+````
 
 1.Modelo dimensional cobertura
 
