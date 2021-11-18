@@ -10,6 +10,10 @@ En la base de datos aeropuertos:
 - Completitud de columnas categóricas y númericas: se encontraron valores nulos en iata 670, propietario 6, pbmo 142, resolucion 11 y fecha_vigencia 641. 
 - Correctitud: no se encontraron valors nulos y los años corresponden al requerimiento. Se encontraron valores de 0 en ancho y longitud de pista, pare revisar con .
 
+Ejemplo:
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-18%20at%207.25.56%20AM.png)
+
 **Parte 2. La descripción del modelo propuesto. Que incluye la justificación de los ajustes que consideró necesarios al modelo multidimensional propuesto originalmente.**
 
 Se realiza este modelo multidimensional a partir del proceso vuelo y cobertura. Se determinaron las tablas de hechos a utilizar, para hechovuelo se definió la granularidad como el nivel de detalle del registro de un vuelo en un rango de fechas por mes y años (2010-2016) de aeropuertos Nacionales de Colombia. Las dimensiones definidas son tipovuelo, trafico, fecha e historiaaeropuerto. Para hechovuelo las medidas son el número de vuelos, la cantidad de sillas, pasajeros, la cantidad y desaprovechamiento de carga ofrecida. 
