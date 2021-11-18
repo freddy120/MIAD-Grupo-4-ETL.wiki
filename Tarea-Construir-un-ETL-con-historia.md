@@ -15,7 +15,7 @@ Ejemplo:
 
 **Parte 2. La descripción del modelo propuesto. Que incluye la justificación de los ajustes que consideró necesarios al modelo multidimensional propuesto originalmente.**
 
-Se realiza este modelo multidimensional a partir del proceso vuelo y cobertura. Se determinaron las tablas de hechos a utilizar, para hechovuelo se definió la granularidad como el nivel de detalle del registro de un vuelo en un rango de fechas por mes y años (2010-2016) de aeropuertos Nacionales de Colombia. Las dimensiones definidas son tipovuelo, trafico, fecha e historiaaeropuerto. Para hechovuelo las medidas son el número de vuelos, la cantidad de sillas, pasajeros, la cantidad y desaprovechamiento de carga ofrecida. 
+Se realiza este modelo multidimensional a partir del proceso vuelo y cobertura. Se determinaron las tablas de hechos a utilizar, para hechovuelo se definió la granularidad como el nivel de detalle de registro de vuelos por mes en los años 2010 al 2016 de aeropuertos de origen y de destino Nacionales de Colombia. Las dimensiones definidas son tipovuelo, trafico, fecha e historiaaeropuerto. Para hechovuelo las medidas son el número de vuelos, la cantidad de sillas, pasajeros, la cantidad y desaprovechamiento de carga ofrecida. 
 
 El ajuste considerado en la dimensión aeropuerto fue el cambio a historiaaeropuerto dado los cambios de los atributos longitud y ancho de pista, fue un cambio lento de dimensión (Slowly Changing Dimension Types) tipo 2, lo cual consiste en crear una nueva fila que represente una nueva versión de la dimensión a la cual se le lleva historia. Consideramos esta estrategia por su sencillez, nos interesa el valor actual y los cambios en estos atributos no son frecuentes dado que son anuales.
 
