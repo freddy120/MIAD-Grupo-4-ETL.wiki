@@ -4,10 +4,16 @@
 
 Previo al diseño multidimensional se realizo perfilamiento de las fuentes de datos en pyspark con los siguientes hallazgos: 
 
-En la base de datos aeropuertos:
+En la base de datos aeropuertos_cambios_infraestructura:
 - son 863 registros.
 - Completitud de columnas categóricas y númericas: se encontraron valores nulos en iata 670, propietario 6, pbmo 142, resolucion 11 y fecha_vigencia 641. 
 - Correctitud: se encontraron 10 aeropuertos con valores de 0 en la longitud_pista ancho y 55 con valores de 0 en el ancho_pista. Los años de construcción corresponden al requerimiento.
+
+En la base de datos vuelosEtapa2:
+
+En la base de datos cobertura aerea:
+
+
 
 Ejemplo:
 
