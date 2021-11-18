@@ -2,16 +2,24 @@
 
 **Entregable 1. La nueva versión del modelo dimensional propuesto.**
 
-> Modelo dimensional vuelos
-
 **Parte 1. Diagrama del modelo multidimensional**
 
+Previo al diseño multidimensional se realizo perfilamiento de las fuentes de datos con los siguientes hallazgos: 
+
+En la base de datos aeropuertos:
+- Completitud de columnas categóricas y númericas: se encontraron valores nulos en iata 670, propietario 6, pbmo 142, resolucion 11 y fecha_vigencia 641. 
+- Correctitud: no se encontraron valors nulos y los años corresponden al requerimiento. Se encontraron valores de 0 en ancho y longitud de pista, pare revisar con .
 
 **Parte 2. La descripción del modelo propuesto. Que incluye la justificación de los ajustes que consideró necesarios al modelo multidimensional propuesto originalmente.**
 
-Se realiza este modelo multidimensional a partir del proceso vuelo. Se determinaron las tabla de hechos a utilizar, definiendo la granularidad como el nivel de detalle del registro de un vuelo en un rango de fechas por mes y años (2010-2016) de aeropuertos Nacionales de Colombia. Las dimensiones definidas son aeropuertos, fecha y . El hecho es vuelos, como medidas esta el número de vuelos, la cantidad de sillas, pasajeros, la cantidad y porcentaje de desaprovechamiento de carga ofrecida. 
+Se realiza este modelo multidimensional a partir del proceso vuelo y cobertura. Se determinaron las tablas de hechos a utilizar, para hechovuelo se definió la granularidad como el nivel de detalle del registro de un vuelo en un rango de fechas por mes y años (2010-2016) de aeropuertos Nacionales de Colombia. Las dimensiones definidas son tipovuelo, trafico, fecha e historiaaeropuerto. Para hechovuelo las medidas son el número de vuelos, la cantidad de sillas, pasajeros, la cantidad y desaprovechamiento de carga ofrecida. 
 
-El ajuste considerado en la dimensión aeropuertos fue para los atributos longitud y ancho de pista, fue un cambio lento de una dimensión (Slowly Changing Dimension Types) tipo 2, la cual consiste en crear una nueva fila que represente una nueva versión de la dimensión a la cual se le lleva historia. Consideramos esta estrategia por su sencillez, nos interesa el valor actual y los cambios en estos atributos no son frecuentes dado que son anuales.
+El ajuste considerado en la dimensión aeropuerto fue el cambio a historiaaeropuerto dado los cambios de los atributos longitud y ancho de pista, fue un cambio lento de dimensión (Slowly Changing Dimension Types) tipo 2, lao cual consiste en crear una nueva fila que represente una nueva versión de la dimensión a la cual se le lleva historia. Consideramos esta estrategia por su sencillez, nos interesa el valor actual y los cambios en estos atributos no son frecuentes dado que son anuales.
+
+Se realiza este modelo multidimensional a partir del proceso cobertura. Se determinaron las tabla de hechos a utilizar, definiendo la granularidad como el tipo de cobertura, el tipo de aeropuerto mas cercano y las distancias. Las dimensión definida es centro poblado colombia. Como medidas que contiene la tabla de hechos esta el tipo de cobertura, el aeropuerto regional, nacional e internacional y las distancias a aeropuertos regional, nacional e internacional.
+
+
+El modelo se justifica para responder los análisis propuesto como cobertura y comportamiento de vuelos y aeropuertos en Colombia.
 
 **Parte 3. Los scripts de creación de tablas**
 
@@ -63,20 +71,6 @@ El ajuste considerado en la dimensión aeropuertos fue para los atributos longit
  );
 ````
 
-
-> Modelo dimensional cobertura
-
-**Parte 1. Diagrama del modelo multidimensional**
-
-https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-07%20at%206.36.02%20PM.png
-
-**Parte 2. La descripción del modelo propuesto. Que incluye la justificación de los ajustes que consideró necesarios al modelo multidimensional propuesto originalmente.**
-
-Se realiza este modelo multidimensional a partir del proceso cobertura. Se determinaron las tabla de hechos a utilizar, definiendo la granularidad como el tipo de cobertura, el tipo de aeropuerto mas cercano y las distancias. Las dimensión definida es centro poblado colombia. Como medidas que contiene la tabla de hechos esta el tipo de cobertura, el aeropuerto regional, nacional e internacional y las distancias a aeropuertos regional, nacional e internacional.
-
-El modelo se justifica para responder los análisis propuesto como cobertura y comportamiento de vuelos y aeropuertos en Colombia.
-
-**Parte 3. Los scripts de creación de tablas**
 
 ```
  CREATE TABLE centro_poblado_colombia(
