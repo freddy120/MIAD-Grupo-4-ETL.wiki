@@ -7,7 +7,7 @@ Previo al diseño multidimensional se realizo perfilamiento de las fuentes de da
 En la base de datos aeropuertos:
 - son 863 registros.
 - Completitud de columnas categóricas y númericas: se encontraron valores nulos en iata 670, propietario 6, pbmo 142, resolucion 11 y fecha_vigencia 641. 
-- Correctitud: se encontraron valores de 0 en ancho y longitud de pista, pare revisar con . los años corresponden al requerimiento.
+- Correctitud: se encontraron 10 aeropuertos con valores de 0 en la longitud_pista ancho y 54 con valores de 0 en el ancho_pista. Los años de construcción corresponden al requerimiento.
 
 Ejemplo:
 
