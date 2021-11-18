@@ -10,6 +10,7 @@ El modelo se justifica para responder los análisis propuesto como cobertura y c
 
 - Scripts de creación de las tablas
 
+´´´
  CREATE TABLE centro_poblado_colombia(
     nombre_departamento VARCHAR(255),
     nombre_centro_poblado VARCHAR(255),
@@ -49,3 +50,5 @@ El modelo se justifica para responder los análisis propuesto como cobertura y c
      ROWTERMINATOR='0x0a',
      TABLOCK
  );
+
+´´´
