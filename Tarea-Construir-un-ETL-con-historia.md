@@ -1,3 +1,5 @@
+![](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-15%20at%204.13.50%20PM.png)
+
 **Entregable 1. La nueva versión del modelo dimensional propuesto.**
 
 **Parte 1. Diagrama del modelo multidimensional**
@@ -13,13 +15,11 @@ En la base de datos vuelosEtapa2: son 82559 registros. Completitud, se encontró
 
 En la base de datos cobertura aerea: son 7879 registros.
 
+Se borran los registro nulos..
 
+**Modelo multidimensional**
 
-Ejemplo:
-
-https://dbdiagram.io/d/6196af7002cf5d186b5d9dcf
-
-![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-18%20at%207.25.56%20AM.png)
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-18%20at%2011.16.21%20PM.png)
 
 **Parte 2. La descripción del modelo propuesto. Que incluye la justificación de los ajustes que consideró necesarios al modelo multidimensional propuesto originalmente.**
 
