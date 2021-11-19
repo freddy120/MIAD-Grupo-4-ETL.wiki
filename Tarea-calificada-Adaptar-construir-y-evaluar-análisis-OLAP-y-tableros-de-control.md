@@ -1,6 +1,6 @@
-Entregable 1. Nueva versión de los análisis realizados previamente (análisis OLAP y tableros de control), para que consuman los datos de la última versión de la base de datos creada.
+**Entregable 1. Nueva versión de los análisis realizados previamente (análisis OLAP y tableros de control), para que consuman los datos de la última versión de la base de datos creada.**
 
-Parte 1. Imágenes del tablero de control y análisis OLAP adaptados, indicando los cambios realizados
+**Parte 1. Imágenes del tablero de control y análisis OLAP adaptados, indicando los cambios realizados**
 
 Parte 2. Publicación de los análisis para poder manipularlos y subir el código fuente asociado a los mismos.
 
