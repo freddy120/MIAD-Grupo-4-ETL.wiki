@@ -2,22 +2,24 @@
 
 **Parte 1. Imágenes del tablero de control y análisis OLAP adaptados, indicando los cambios realizados**
 
-Parte 2. Publicación de los análisis para poder manipularlos y subir el código fuente asociado a los mismos.
+**Parte 2. Publicación de los análisis para poder manipularlos y subir el código fuente asociado a los mismos.**
 
-Entregable 2. Nuevo análisis propuesto que incluya una de las dimensiones a la que le incluyó manejo de historia en sus atributos.
+**Entregable 2. Nuevo análisis propuesto que incluya una de las dimensiones a la que le incluyó manejo de historia en sus atributos.**
 
-Parte 1. Publicación del nuevo análisis propuesto para poder interactuar con él.
-Parte 2. Subir el código fuente asociado al nuevo análisis y registrarlo en el padlet "Resultados de análisis Grupo X" dispuesto para esta actividad.
-Parte 3. Describir las acciones y decisiones que puede tomar un rol particular de una organización, gracias al análisis propuesto y, los posibles beneficios que esto traería para la organización.
+**Parte 1. Publicación del nuevo análisis propuesto para poder interactuar con él.**
 
-Entregable3. Evaluación de pares
+**Parte 2. Subir el código fuente asociado al nuevo análisis y registrarlo en el padlet "Resultados de análisis Grupo X" dispuesto para esta actividad.**
 
-Parte 1. Evaluación cualitativa del nuevo análisis propuesto por otro estudiante, teniendo en cuenta los siguientes criterios:
+**Parte 3. Describir las acciones y decisiones que puede tomar un rol particular de una organización, gracias al análisis propuesto y, los posibles beneficios que esto traería para la organización.**
+
+**Entregable 3. Evaluación de pares**
+
+**Parte 1. Evaluación cualitativa del nuevo análisis propuesto por otro estudiante, teniendo en cuenta los siguientes criterios:**
 (40%) Claridad de los análisis realizados
 (30%) Relevancia de los actores beneficiados con los análisis
 (30%) Claridad y utilidad de las acciones o decisiones que pueden tomar esos actores con el análisis propuesto.
 
-Parte 2. Evidencia de la evaluación a otro estudiante, dejada en el padlet "Resultados de análisis Grupo X" respectivo para esta actividad. La evaluación debe incluir comentarios y una valoración cualitativa del trabajo en términos de regular, bueno, excelente utilizando como base los criterios descritos en el parte anterior.
+**Parte 2. Evidencia de la evaluación a otro estudiante, dejada en el padlet "Resultados de análisis Grupo X" respectivo para esta actividad. La evaluación debe incluir comentarios y una valoración cualitativa del trabajo en términos de regular, bueno, excelente utilizando como base los criterios descritos en el parte anterior.**
 
 Nota 1: Incluir en la entrega la dirección (link) de la wiki donde registraron lo solicitado en esta tarea con las actividades realizadas dentro de las fechas establecidas
 
@@ -29,11 +31,11 @@ Contraseña: Diríjase a las instrucciones del curso para ver la contraseña
 
 Criterios de evaluación
 
-Entregable 1. En la adaptación del tablero de control y el análisis OLAP, se revisará la correctitud al actualizar la fuente de datos para que sea la base de datos creada en la tarea de ETL incremental y el acceso a esos datos en el análisis.
+**Entregable 1. En la adaptación del tablero de control y el análisis OLAP, se revisará la correctitud al actualizar la fuente de datos para que sea la base de datos creada en la tarea de ETL incremental y el acceso a esos datos en el análisis.**
 
-Entregable 2. A nivel del nuevo análisis se verificará
+**Entregable 2. A nivel del nuevo análisis se verificará**
 La completitud del análisis construido
 La facilidad de uso y la correctitud del proceso seguido para el desarrollo del mismo. Si es un análisis OLAP, se validará la coherencia entre el cubo OLAP y el esquema estrella existente en la base de datos.
 La claridad del aporte que da el análisis a la organización.
 
-Entregable 3. Se revisará la existencia, la claridad de los comentarios y la completitud de la evaluación cualitativa realizada al análisis de otro estudiante.
+**Entregable 3. Se revisará la existencia, la claridad de los comentarios y la completitud de la evaluación cualitativa realizada al análisis de otro estudiante.**
