@@ -42,34 +42,109 @@ El modelo se justifica para responder los análisis propuestos como:
 **Parte 3. Los scripts de creación de tablas**
 
 ```sql
+ 
+ CREATE TABLE historia_aeropuertos_colombia(
+  sigla VARCHAR(255),
+  iata VARCHAR(255),
+  nombre VARCHAR(255),
+  municipio VARCHAR(255),
+  departamento VARCHAR(255),
+  propietario VARCHAR(255),
+  explotador VARCHAR(255),
+  pbmo DOUBLE PRECISION,
+  elevacion DOUBLE PRECISION,
+  resolucion VARCHAR(255),
+  fecha_construccion date,
+  fecha_vigencia VARCHAR(255),
+  clase VARCHAR(255),
+  tipo VARCHAR(255),
+  gcd_departamento INT,
+  gcd_municipio INT,
+  latitud DOUBLE PRECISION,
+  longitud DOUBLE PRECISION,
+  longitud_pista DOUBLE PRECISION,
+  ancho_pista DOUBLE PRECISION,
+  fecha_vigencia_inicial date,
+  fecha_vigencia_final date,
+  actual BIT,
+  PRIMARY KEY (id),
+  FOREIGN KEY (id_categoriaaeropuerto) REFERENCES categoriaaeropuerto(id)
+ );
+
+ CREATE TABLE categoriaaeropuerto(
+  nombrecategoria VARCHAR(255),
+  PRIMARY KEY (id)
+ );
+
+ CREATE TABLE tipo_equipo(
+  equipo VARCHAR(255),
+  PRIMARY KEY (id)
+ );
+
+ CREATE TABLE empresa(
+  empresa VARCHAR(255),
+  PRIMARY KEY (id)
+ );
+
+CREATE TABLE tipo(
+  trafico VARCHAR(255),
+  vuelo VARCHAR(255),
+  PRIMARY KEY (id)
+ );
+
+ CREATE TABLE fecha(
+  id] int PRIMARY KEY IDENTITY(1, 1),
+  date] date NOT NULL,
+  year] int NOT NULL,
+  month] int NOT NULL,
+  day] int NOT NULL,
+  day_of_week] int,
+  day_of_year] int,
+  week_of_year] int,
+  day_name] varchar(20),
+  month_name] varchar(20)
+  PRIMARY KEY(id) 
+ );
+
  CREATE TABLE fecha(
     ano INT,
     mes INT, 
     PRIMARY KEY(id)
  );
 
- CREATE TABLE aeropuerto(
-    iata VARCHAR(255),
-    nombre VARCHAR(255),
-    municipio VARCHAR(255),
-    departamento VARCHAR(255),
-    PRIMARY KEY(id)
+ CREATE TABLE centropoblado(
+  nombre_centropoblado VARCHAR(255),
+  PRIMARY KEY(id)
  );
 
- CREATE TABLE hechovuelo(
-    vuelos INT,
-    sillas INT, 
-    pasajeros INT, 
-    carga_ofrecida DOUBLE PRECISION,
-    carga_bordo DOUBLE PRECISION,
-    trafico VARCHAR(255),
-    empresa VARCHAR(255),
-    tipo_equipo VARCHAR(255),
-    tipo_vuelo VARCHAR(255),
-    FOREIGN KEY (id_aeropuerto) REFERENCES aeropuerto(id),
-    FOREIGN KEY (id_fecha) REFERENCES fecha(id),
+ CREATE TABLE hecho_vuelos(
+  puestos_disponibles INT,
+  carga_ofrecida DOUBLE PRECISION,
+  pasajeros_transportado INT,
+  carga_transportado DOUBLE PRECISION,
+  pasajeros_desaprovechado INT,
+  carga_desaprovechado DOUBLE PRECISION
+  vuelos INT,
+  PRIMARY KEY(id)
+  FOREIGN KEY (id_origen) REFERENCES historia_aeropuertos_colombia(id),
+  FOREIGN KEY (id_destino) REFERENCES historia_aeropuertos_colombia(id),
+  FOREIGN KEY (id_equipo) REFERENCES tipo_equipo(id),
+  FOREIGN KEY (id_empresa) REFERENCES empresa(id),
+  FOREIGN KEY (id_tipo) REFERENCES tipo(id),
+  FOREIGN KEY (id_fecha) REFERENCES fecha(id)
  );
-
+ 
+ CREATE TABLE hecho_cobertura_centro_poblado(
+  cobertura BIT,  
+  distancia DOUBLE PRECISION,
+  PRIMARY KEY(id),
+  FOREIGN KEY (id_fecha) REFERENCES fecha(id),
+  FOREIGN KEY (id_tipo_cobertura) REFERENCES categoriaaeropuerto(id),
+  FOREIGN KEY (id_categoriaaeropuerto) REFERENCES categoriaaeropuerto(id),
+  FOREIGN KEY (id_centropoblado) REFERENCES centropoblado(id),
+  FOREIGN KEY (id_historia_aeropuertos_colombia) REFERENCES historia_aeropuertos_colombia(id)
+ );
+  
 - Scripts de inserción de datos en las tablas
 
  BULK INSERT vuelos
@@ -89,49 +164,6 @@ El modelo se justifica para responder los análisis propuestos como:
  );
 ````
 
-
-```sql
- CREATE TABLE centro_poblado_colombia(
-    nombre_departamento VARCHAR(255),
-    nombre_centro_poblado VARCHAR(255),
-    tipo_centro_poblado VARCHAR(255),
- );
-
- CREATE TABLE hechocobertura(
-    cobertura BIT(255),
-    tipo_cobertura VARCHAR(255),
-    aeropuerto_mas_cercano VARCHAR(255),
-    aerodromo_mas_cercano VARCHAR(255),
-    regional_mas_cercano VARCHAR(255),
-    nacional_mas_cercano VARCHAR(255),
-    internacional_mas_cercano VARCHAR(255),
-    distancia_mas_cercano FLOAT(255),
-    distancia_aerodromo FLOAT(255),
-    distancia_regional FLOAT(255),
-    distancia_nacional FLOAT(255),
-    distancia_internacional FLOAT(255),
-    FOREIGN KEY (id) REFERENCES centro_poblado_colombia(id),
- );
-
-- Scripts de inserción de datos en las tablas
-
- BULK INSERT cobertura
- FROM 'C:\Users\j.suarez1\Documents\Cobertura Aerea de Centros poblados por categoria de Aereopuerto'
- WITH(
-     FIELDTERMINATOR=',',
-     ROWTERMINATOR='0x0a',
-     TABLOCK
- );
-
- BULK INSERT matriz
- FROM 'C:\Users\j.suarez1\Documents\Matriz de distancias entre aeropuertos y centros poblados de Colombia Corregido.csv'
- WITH(
-     FIELDTERMINATOR=',',
-     ROWTERMINATOR='0x0a',
-     TABLOCK
- );
-
-```
 
 **Entregable 2. Proceso ETL**
 
