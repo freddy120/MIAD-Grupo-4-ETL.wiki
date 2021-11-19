@@ -13,7 +13,7 @@ En la base de datos _aeropuertos_cambios_infraestructura_:
 
 En la base de datos _vuelosEtapa2_: son 82559 registros. Completitud, se encontró 1 valor nulo en carga_bordo.
 
-En la base de datos cobertura aerea: son 7879 registros. Se borraron los registros nulos.
+En la base de datos _cobertura aerea_: son 7879 registros. Se borraron los registros nulos.
 
 **Modelo multidimensional**
 
@@ -23,9 +23,9 @@ En la base de datos cobertura aerea: son 7879 registros. Se borraron los registr
 
 Se realizó este modelo multidimensional a partir de los procesos vuelo y cobertura. Se determinaron las tablas de hechos a utilizar; para hechovuelo se definió la granularidad como el nivel de detalle de registro de vuelos por mes entre los años 2010 y 2016 de aeropuertos de origen y de destino Nacionales de Colombia. Las dimensiones definidas son tipovuelo, tráfico, fecha e historiaaeropuerto. Para hechovuelo las medidas son el número de vuelos, la cantidad de sillas, pasajeros transportados, la cantidad y desaprovechamiento de carga ofrecida. 
 
-El ajuste considerado en la dimensión aeropuerto fue el cambio a historiaaeropuerto dado los cambios en los atributos relacionados a la longitud de pista, ancho de pista y al tipo de aeropuerto. Para tener registro de la histroia se eligió un cambio lento de dimensión (Slowly Changing Dimension Types) tipo 2, lo cual consiste en crear una nueva fila que represente una nueva versión de la dimensión a la cual se le lleva historia. Se propone la implementación de esta estrategia por su sencillez, donde es de interés el valor actual y donde los cambios en estos atributos no son frecuentes, dado que son anuales.
+El ajuste considerado en la dimensión aeropuerto fue el cambio a _historiaaeropuerto_ dados los cambios en los atributos relacionados a la longitud de pista, ancho de pista y al tipo de aeropuerto. Para tener registro de la historia se eligió un cambio lento de dimensión (Slowly Changing Dimension Types) tipo 2, el cual consiste en crear una nueva fila que represente una nueva versión de la dimensión a la cual se le lleva historia. Se propone la implementación de esta estrategia por su sencillez, siendo de interés el valor actual y teniendo en cuenta que los cambios en estos atributos no son frecuentes (anuales).
 
-Para el hechocobertura se definió la granularidad como el tipo de cobertura, el tipo de aeropuerto más cercano y las distancias a éste. La dimensión relacionada definida es _centro poblado Colombia_. Como medidas que contiene la tabla de hechos está el tipo de cobertura, el aeropuerto regional, nacional e internacional más cercanos y las distancias a éstos.
+Para el _hechocobertura_ se definió la granularidad como el tipo de cobertura, el tipo de aeropuerto más cercano y las distancias a éste. La dimensión relacionada definida es _centro poblado Colombia_. Como atributos que contiene la tabla de hechos está el tipo de cobertura, el aeropuerto regional, nacional e internacional más cercanos y las distancias a éstos.
 
 A continuación se describen los atributos de las dimensiones que permiten describir los requerimientos analíticos propuestos.
 
@@ -140,6 +140,8 @@ El modelo se justifica para responder los análisis propuestos como:
 Para el desarrollo del proyecto, se propone realizar un proceso de ETL dividido en bloques para la extracción, transformación y cargue de cada dimensión y tabla de hechos que componen el modelo multidimensional planteado. De esta manera, para este modelo se realizó el proceso en bloques individuales para cada una de las tablas: primero para dimensiones y luego para la tabla de hechos relacionada a cada proceso del negocio.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/ETL.png)
+
+Se realizaron transformaciones adicionales sobre la dimensión _historia aeropuerto_ de manera que se incluyeran nuevas filas de atributos que habían cambiado entre los años 2014 y 2016 para cada aeropuerto a través de la creación de tres columnas (fecha inicial, fecha final y vigente) que permitieran representar estos cambios de acuerdo con la estrategia escogida para el manejo de historia.
 
 Así, se logra tener una visión global de los datos para el apoyo de la toma de decisiones en relación a los requerimientos analíticos solicitados.
 
