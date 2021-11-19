@@ -4,18 +4,16 @@
 
 **Parte 1. Diagrama del modelo multidimensional**
 
-Previo al diseño multidimensional se realizo perfilamiento de las fuentes de datos en pyspark con los siguientes hallazgos: 
+Previo al diseño multidimensional se realizó el perfilamiento de las fuentes de datos en pyspark con los siguientes hallazgos: 
 
-En la base de datos aeropuertos_cambios_infraestructura:
-- son 863 registros.
-- Completitud de columnas categóricas y númericas: se encontraron valores nulos en iata 670, propietario 6, pbmo 142, resolucion 11 y fecha_vigencia 641. 
-- Correctitud: se encontraron 10 aeropuertos con valores de 0 en la longitud_pista ancho y 55 con valores de 0 en el ancho_pista. Los años de construcción corresponden al requerimiento.
+En la base de datos _aeropuertos_cambios_infraestructura_:
+- Son 863 registros.
+- Completitud de columnas categóricas y númericas: se encontraron 670 valores nulos en iata, 6 en propietario, 142 en pbmo, 11 en resolucion y 641 en fecha_vigencia. 
+- Correctitud: se encontraron 10 aeropuertos con valores de 0 en la longitud_pista y 55 con valores de 0 en el ancho_pista. Los años de construcción corresponden al requerimiento, sin embargo, se encontraron fechas de vuelos para algunos aeropuertos que son anteriores a sus fechas de construcción.
 
-En la base de datos vuelosEtapa2: son 82559 registros. Completitud, se encontró 1 valor nulo en carga_bordo.
+En la base de datos _vuelosEtapa2_: son 82559 registros. Completitud, se encontró 1 valor nulo en carga_bordo.
 
-En la base de datos cobertura aerea: son 7879 registros.
-
-Se borran los registro nulos..
+En la base de datos cobertura aerea: son 7879 registros. Se borraron los registros nulos.
 
 **Modelo multidimensional**
 
@@ -23,11 +21,11 @@ Se borran los registro nulos..
 
 **Parte 2. La descripción del modelo propuesto. Que incluye la justificación de los ajustes que consideró necesarios al modelo multidimensional propuesto originalmente.**
 
-Se realiza este modelo multidimensional a partir del proceso vuelo y cobertura. Se determinaron las tablas de hechos a utilizar, para hechovuelo se definió la granularidad como el nivel de detalle de registro de vuelos por mes en los años 2010 al 2016 de aeropuertos de origen y de destino Nacionales de Colombia. Las dimensiones definidas son tipovuelo, trafico, fecha e historiaaeropuerto. Para hechovuelo las medidas son el número de vuelos, la cantidad de sillas, pasajeros, la cantidad y desaprovechamiento de carga ofrecida. 
+Se realizó este modelo multidimensional a partir de los procesos vuelo y cobertura. Se determinaron las tablas de hechos a utilizar; para hechovuelo se definió la granularidad como el nivel de detalle de registro de vuelos por mes entre los años 2010 y 2016 de aeropuertos de origen y de destino Nacionales de Colombia. Las dimensiones definidas son tipovuelo, tráfico, fecha e historiaaeropuerto. Para hechovuelo las medidas son el número de vuelos, la cantidad de sillas, pasajeros transportados, la cantidad y desaprovechamiento de carga ofrecida. 
 
-El ajuste considerado en la dimensión aeropuerto fue el cambio a historiaaeropuerto dado los cambios de los atributos longitud de pista, ancho de pista y tipo, fue un cambio lento de dimensión (Slowly Changing Dimension Types) tipo 2, lo cual consiste en crear una nueva fila que represente una nueva versión de la dimensión a la cual se le lleva historia. Consideramos esta estrategia por su sencillez, nos interesa el valor actual y los cambios en estos atributos no son frecuentes dado que son anuales.
+El ajuste considerado en la dimensión aeropuerto fue el cambio a historiaaeropuerto dado los cambios en los atributos relacionados a la longitud de pista, ancho de pista y al tipo de aeropuerto. Para tener registro de la histroia se eligió un cambio lento de dimensión (Slowly Changing Dimension Types) tipo 2, lo cual consiste en crear una nueva fila que represente una nueva versión de la dimensión a la cual se le lleva historia. Se propone la implementación de esta estrategia por su sencillez, donde es de interés el valor actual y donde los cambios en estos atributos no son frecuentes, dado que son anuales.
 
-Para el hechocobertura se definió la granularidad como el tipo de cobertura, el tipo de aeropuerto mas cercano y las distancias. Las dimensión relacionadas definida es centro poblado colombia. Como medidas que contiene la tabla de hechos esta el tipo de cobertura, el aeropuerto regional, nacional e internacional y las distancias a aeropuertos regional, nacional e internacional.
+Para el hechocobertura se definió la granularidad como el tipo de cobertura, el tipo de aeropuerto más cercano y las distancias a éste. La dimensión relacionada definida es _centro poblado Colombia_. Como medidas que contiene la tabla de hechos está el tipo de cobertura, el aeropuerto regional, nacional e internacional más cercanos y las distancias a éstos.
 
 A continuación se describen los atributos de las dimensiones que permiten describir los requerimientos analíticos propuestos.
 
@@ -43,7 +41,7 @@ El modelo se justifica para responder los análisis propuestos como:
 
 **Parte 3. Los scripts de creación de tablas**
 
-```
+```sql
  CREATE TABLE fecha(
     ano INT,
     mes INT, 
@@ -92,7 +90,7 @@ El modelo se justifica para responder los análisis propuestos como:
 ````
 
 
-```
+```sql
  CREATE TABLE centro_poblado_colombia(
     nombre_departamento VARCHAR(255),
     nombre_centro_poblado VARCHAR(255),
@@ -139,7 +137,15 @@ El modelo se justifica para responder los análisis propuestos como:
 
 **Parte 1. Descripción y justificación del proceso de ETL propuesto para cargar la información al modelo propuesto.**
 
+Para el desarrollo del proyecto, se propone realizar un proceso de ETL dividido en bloques para la extracción, transformación y cargue de cada dimensión y tabla de hechos que componen el modelo multidimensional planteado. De esta manera, para este modelo se realizó el proceso en bloques individuales para cada una de las tablas: primero para dimensiones y luego para la tabla de hechos relacionada a cada proceso del negocio.
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/ETL.png)
+
+Así, se logra tener una visión global de los datos para el apoyo de la toma de decisiones en relación a los requerimientos analíticos solicitados.
+
 **Parte 2. Mostrar el estado final de la base de datos, con estadísticas sobre filas y columnas de las dimensiones y tablas de hecho y, con ejemplos de los registros insertados en cada una de ellas.**
+
+
 
 **Parte 3. Código asociado al proceso ETL**
 
