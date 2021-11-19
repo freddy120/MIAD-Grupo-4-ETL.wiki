@@ -1,3 +1,5 @@
+![](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-15%20at%204.13.50%20PM.png)
+
 **Entregable 1. Nueva versión de los análisis realizados previamente (análisis OLAP y tableros de control), para que consuman los datos de la última versión de la base de datos creada.**
 
 * **Parte 1. Imágenes del tablero de control y análisis OLAP adaptados, indicando los cambios realizados**
