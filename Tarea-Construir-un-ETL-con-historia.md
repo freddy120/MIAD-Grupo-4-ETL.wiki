@@ -38,7 +38,8 @@ El modelo se justifica para responder los análisis propuestos como:
 - La cantidad de pasajeros salientes y entrantes a través del tiempo por departamentos de Colombia.
 - La cantidad de carga aérea saliente y entrante a través del tiempo por departamentos de Colombia.
 - Porcentaje de sillas y carga desaprovechada.
-
+- Porcentaje de cobertura Internacional, por rango de fechas, nacional o regional por departamentos de Colombia.
+- Visualizar la relación entre las características de infraestructura de cada aeropuerto y el número de vuelos.
 
 **Parte 3. Los scripts de creación de tablas**
 
