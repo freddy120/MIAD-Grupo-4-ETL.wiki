@@ -137,7 +137,7 @@ El modelo se justifica para responder los análisis propuestos como:
 
 **Parte 1. Descripción y justificación del proceso de ETL propuesto para cargar la información al modelo propuesto.**
 
-Para el desarrollo del proyecto, se propone realizar un proceso de ETL dividido en bloques para la extracción, transformación y cargue de cada dimensión y tabla de hechos que componen el modelo multidimensional planteado. De esta manera, para este modelo se realizó el proceso en bloques individuales para cada una de las tablas: primero para dimensiones y luego para la tabla de hechos relacionada a cada proceso del negocio.
+Dado que los datos a almacenar serán filas en unas tablas que están en una base de datos relacional. Para el desarrollo del proyecto, se propone realizar un proceso de ETL dividido en bloques para la extracción, transformación y cargue de cada dimensión y tabla de hechos que componen el modelo multidimensional planteado. De esta manera, para este modelo se realizó el proceso en bloques individuales para cada una de las tablas: primero para dimensiones y luego para la tabla de hechos relacionada a cada proceso del negocio. 
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/ETL.png)
 
