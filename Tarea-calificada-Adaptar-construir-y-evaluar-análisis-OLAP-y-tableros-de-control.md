@@ -11,12 +11,11 @@
 
 * **Parte 1. Publicación del nuevo análisis propuesto para poder interactuar con él.**
 
-Por ej. cambios de la características de la pista (longitud, ancho, tipo) por año y relación con el incremento de vuelos.
-
 * **Parte 2. Subir el código fuente asociado al nuevo análisis y registrarlo en el padlet "Resultados de análisis Grupo X" dispuesto para esta actividad.**
 
 * **Parte 3. Describir las acciones y decisiones que puede tomar un rol particular de una organización, gracias al análisis propuesto y, los posibles beneficios que esto traería para la organización.**
 
+Por ej. cambios de la características de la pista (longitud, ancho, tipo) por año y relación con el incremento de vuelos.
 
 
 **Entregable 3. Evaluación de pares**
