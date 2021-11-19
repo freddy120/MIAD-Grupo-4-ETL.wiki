@@ -1,16 +1,19 @@
 **Entregable 1. Nueva versión de los análisis realizados previamente (análisis OLAP y tableros de control), para que consuman los datos de la última versión de la base de datos creada.**
 
-**Parte 1. Imágenes del tablero de control y análisis OLAP adaptados, indicando los cambios realizados**
+* **Parte 1. Imágenes del tablero de control y análisis OLAP adaptados, indicando los cambios realizados**
 
-**Parte 2. Publicación de los análisis para poder manipularlos y subir el código fuente asociado a los mismos.**
+* **Parte 2. Publicación de los análisis para poder manipularlos y subir el código fuente asociado a los mismos.**
+
 
 **Entregable 2. Nuevo análisis propuesto que incluya una de las dimensiones a la que le incluyó manejo de historia en sus atributos.**
 
-**Parte 1. Publicación del nuevo análisis propuesto para poder interactuar con él.**
+* **Parte 1. Publicación del nuevo análisis propuesto para poder interactuar con él.**
 
-**Parte 2. Subir el código fuente asociado al nuevo análisis y registrarlo en el padlet "Resultados de análisis Grupo X" dispuesto para esta actividad.**
+* **Parte 2. Subir el código fuente asociado al nuevo análisis y registrarlo en el padlet "Resultados de análisis Grupo X" dispuesto para esta actividad.**
 
-**Parte 3. Describir las acciones y decisiones que puede tomar un rol particular de una organización, gracias al análisis propuesto y, los posibles beneficios que esto traería para la organización.**
+* **Parte 3. Describir las acciones y decisiones que puede tomar un rol particular de una organización, gracias al análisis propuesto y, los posibles beneficios que esto traería para la organización.**
+
+
 
 **Entregable 3. Evaluación de pares**
 
