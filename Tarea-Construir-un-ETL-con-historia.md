@@ -137,7 +137,7 @@ El modelo se justifica para responder los análisis propuestos como:
 
 **Parte 1. Descripción y justificación del proceso de ETL propuesto para cargar la información al modelo propuesto.**
 
-Dado que los datos a almacenar serán filas en unas tablas que están en una base de datos relacional. Para el desarrollo del proyecto, se propone realizar un proceso de ETL dividido en bloques para la extracción, transformación y cargue de cada dimensión y tabla de hechos que componen el modelo multidimensional planteado. De esta manera, para este modelo se realizó el proceso en bloques individuales para cada una de las tablas: primero para dimensiones y luego para la tabla de hechos relacionada a cada proceso del negocio. 
+Dado que los datos a almacenar serán filas en unas tablas que están en una base de datos relacional, se propone realizar un proceso de ETL dividido en bloques para la extracción, transformación y cargue de cada dimensión y tabla de hechos que componen el modelo multidimensional planteado. De esta manera, para este modelo se realizó el proceso en bloques individuales para cada una de las tablas: primero para dimensiones y luego para la tabla de hechos relacionada a cada proceso del negocio. 
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/ETL.png)
 
@@ -147,7 +147,35 @@ Así, se logra tener una visión global de los datos para el apoyo de la toma de
 
 **Parte 2. Mostrar el estado final de la base de datos, con estadísticas sobre filas y columnas de las dimensiones y tablas de hecho y, con ejemplos de los registros insertados en cada una de ellas.**
 
+Dimensión historia aeropuerto: 
 
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/aeropuerto.png)
+
+Dimensión categoría aeropuerto:
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/categoria.png)
+
+Dimensión equipo:
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/equipo.png)
+
+Dimensión empresa:
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/empresa.png)
+
+Dimensión tipo:
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/tipo.png)
+
+Dimensión fecha:
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/fecha.png)
+
+Tabla de hechos vuelos:
+
+Dimensión centros poblados:
+
+Tabla de hechos cobertura:
 
 **Parte 3. Código asociado al proceso ETL**
 
