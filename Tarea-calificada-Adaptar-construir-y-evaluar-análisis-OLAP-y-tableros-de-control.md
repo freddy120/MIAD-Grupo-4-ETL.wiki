@@ -4,7 +4,7 @@
 
 * **Parte 1. Imágenes del tablero de control y análisis OLAP adaptados, indicando los cambios realizados**
 
-Como cambio principal se presenta el número de aeropuertos por centro poblado, según categoría, uso y características de la pista por años. Esto permite tener información sobre la cobertura y tener información de la historia de los cambios de infraestructura de la longitud, ancho y tipo de pistas.
+Como cambio principal se presenta el número de aeropuertos por centro poblado, según categoría, uso y características de la pista por años. Esto permite tener información sobre la cobertura y tener información de la historia de los cambios de infraestructura en cuanto a la longitud, ancho y tipo de pistas.
 
 Respecto a análisis anteriores, para facilitar su comprensión se simplifico las visualizaciones de la información de los vuelos por origen, destino, la cantidad de pasajeros, carga y desaprovechamiento por fechas. 
 
