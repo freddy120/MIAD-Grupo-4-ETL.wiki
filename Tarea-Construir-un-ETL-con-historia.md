@@ -233,9 +233,14 @@ Así, se logra tener una visión global de los datos para el apoyo de la toma de
 
 A continuación, se encuentran estadísticas sobre cada tabla creada, con ejemplos de los datos que contiene cada una.
 
+* Evidencia nueva base de datos creada, numero de registros en hecho_vuelos, aeropuertos y hecho_cobertura_centro_poblado
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/dim_aeropuerto_hist.png)
+
 * Dimensión historia aeropuerto: 860 filas y 27 columnas.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/aeropuerto.png)
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/azure.png)
+
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/aeropuerto_est.png)
 
