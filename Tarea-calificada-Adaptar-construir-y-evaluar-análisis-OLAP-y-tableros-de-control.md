@@ -10,6 +10,18 @@ Respecto a análisis anteriores, para facilitar su comprensión se simplificó l
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/tablero_control2.png)
 
+
+* Base de datos OLAP creada
+
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/OLAP/imagenes/bd_olap.png)
+
+
+* Cubo OLAP
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/OLAP/imagenes/cubo_OLAP.png)
+
+
 * **Parte 2. Publicación de los análisis para poder manipularlos y subir el código fuente asociado a los mismos.**
 
 
