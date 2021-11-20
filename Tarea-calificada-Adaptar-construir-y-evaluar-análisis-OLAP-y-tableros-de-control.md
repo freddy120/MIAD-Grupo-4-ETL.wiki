@@ -4,6 +4,8 @@
 
 * **Parte 1. Imágenes del tablero de control y análisis OLAP adaptados, indicando los cambios realizados**
 
+Como cambio se presenta el número de aeropuertos por centro poblado, según categoría, uso y características de la pista por años. Esto permite tener información sobre la cobertura y tener información de la historia de los cambios de infraestructura de la longitud, ancho y tipo de pistas.
+
 * **Parte 2. Publicación de los análisis para poder manipularlos y subir el código fuente asociado a los mismos.**
 
 
@@ -15,10 +17,8 @@
 
 * **Parte 3. Describir las acciones y decisiones que puede tomar un rol particular de una organización, gracias al análisis propuesto y, los posibles beneficios que esto traería para la organización.**
 
-Este tipo de análisis da información sobre los cambios de la infraestructura de los aeropuertos, específicamente respecto a  características de despegue y aterrizaje de la pista (longitud, ancho, tipo) por año. La cantidad y la características de las pistas son condicionantes para el tipo y la cantidad de aviones que las pueden utilizar. Con esto un ente gubernamental puede tomar decisiones sobre la capacidad del aeropuerto. Una aerolínea por ejemplo, también podría planificar que tipo de aviones va a utilizar en futuras rutas de acuerdo con los cambios de las pistas.
+Este tipo de análisis da información sobre los cambios de la infraestructura de los aeropuertos, específicamente respecto a  características de despegue y aterrizaje de la pista (longitud, ancho, tipo) por año. La cantidad y la características de las pistas son condicionantes para el tipo y la cantidad de aviones que las pueden utilizar. Con esto un ente gubernamental puede tomar decisiones sobre la necesidad de invertir en cambios de la capacidad del aeropuerto. Una aerolínea por ejemplo, también podría planificar que tipo de aviones va a utilizar en futuras rutas de acuerdo con los cambios de las pistas.
 
-
-Son su razón de ser. Las dimensiones y el número de pistas condicionan el tipo y cantidad de aviones que pueden utilizar ese aeródromo y, consecuentemente, son un factor clave para determinar la capacidad del aeropuerto.
 
 **Entregable 3. Evaluación de pares**
 
