@@ -240,7 +240,7 @@ A continuación, se encuentran estadísticas sobre cada tabla creada, con ejempl
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/aeropuerto.png)
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/dim_aeropuerto_hist.png)
-![]https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-20%20at%2011.59.20%20AM.png)
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-20%20at%2011.59.20%20AM.png)
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/aeropuerto_est.png)
 
