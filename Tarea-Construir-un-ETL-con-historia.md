@@ -231,35 +231,61 @@ Así, se logra tener una visión global de los datos para el apoyo de la toma de
 
 **Parte 2. Mostrar el estado final de la base de datos, con estadísticas sobre filas y columnas de las dimensiones y tablas de hecho y, con ejemplos de los registros insertados en cada una de ellas.**
 
-Dimensión historia aeropuerto: 
+A continuación, se encuentran estadísticas sobre cada tabla creada, con ejemplos de los datos que contiene cada una.
+
+* Dimensión historia aeropuerto: 860 filas y 27 columnas.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/aeropuerto.png)
 
-Dimensión categoría aeropuerto:
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/aeropuerto_est.png)
+
+* Dimensión categoría aeropuerto: 5 filas y 2 columnas.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/categoria.png)
 
-Dimensión equipo:
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/categoria_est.png)
+
+* Dimensión equipo: 111 filas y 2 columnas.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/equipo.png)
 
-Dimensión empresa:
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/equipo_est.png)
+
+* Dimensión empresa: 86 filas y 2 columnas.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/empresa.png)
 
-Dimensión tipo:
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/empresa_est.png)
+
+* Dimensión tipo: 4 filas y 3 columnas.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/tipo.png)
 
-Dimensión fecha:
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/tipo_est.png)
+
+* Dimensión fecha: 5114 filas y 10 columnas.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/fecha.png)
 
-Tabla de hechos vuelos:
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/fecha_est.png)
 
-Dimensión centros poblados:
+* Tabla de hechos vuelos: 82559 filas y 14 columnas.
 
-Tabla de hechos cobertura:
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/vuelos.png)
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/vuelos_est.png)
+
+* Dimensión centros poblados: 7878 filas y 4 columnas.
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/centro_poblado.png)
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/centro_poblado_est.png)
+
+* Tabla de hechos cobertura: 20702 filas y 7 columnas.
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/cobertura.png)
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/cobertura_est.png)
 
 **Parte 3. Código asociado al proceso ETL**
 
