@@ -4,7 +4,7 @@
 
 **Parte 1. Diagrama del modelo multidimensional**
 
-Previo al diseño multidimensional se realizó el perfilamiento de las fuentes de datos en pyspark con los siguientes hallazgos: 
+Previo al diseño multidimensional se realizó el perfilamiento de las fuentes de datos en PySpark con los siguientes hallazgos: 
 
 En la base de datos _aeropuertos_cambios_infraestructura_:
 - Son 863 registros.
@@ -13,21 +13,21 @@ En la base de datos _aeropuertos_cambios_infraestructura_:
 
 En la base de datos _vuelosEtapa2_: son 82559 registros. Completitud, se encontró 1 valor nulo en carga_bordo.
 
-En la base de datos _cobertura aerea_: son 7879 registros. Se borraron los registros nulos.
+En la base de datos _cobertura aerea_: son 7879 registros. 
+
+Se borraron los registros nulos.
 
 **Modelo multidimensional**
 
-![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-18%20at%2011.16.21%20PM.png)
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-19%20at%208.41.49%20PM.png)
 
 **Parte 2. La descripción del modelo propuesto. Que incluye la justificación de los ajustes que consideró necesarios al modelo multidimensional propuesto originalmente.**
 
-Se realizó este modelo multidimensional a partir de los procesos vuelo y cobertura. Se determinaron las tablas de hechos a utilizar; para hechovuelo se definió la granularidad como el nivel de detalle de registro de vuelos por mes entre los años 2010 y 2016 de aeropuertos de origen y de destino Nacionales de Colombia. Las dimensiones definidas son tipovuelo, tráfico, fecha e historiaaeropuerto. Para hechovuelo las medidas son el número de vuelos, la cantidad de sillas, pasajeros transportados, la cantidad y desaprovechamiento de carga ofrecida. 
+Se realizó este modelo multidimensional a partir de los procesos vuelo y cobertura. Se determinaron las tablas de hechos a utilizar; para _hecho_vuelo_ se definió la granularidad como el nivel de detalle de registro de vuelos por mes entre los años 2010 y 2016 de aeropuertos de origen y de destino Nacionales de Colombia. Las dimensiones definidas son _tipo_equipo_, _empresa_, _tipo_, _fecha_, _historia_aeropuertos_colombia_. Para _hecho_vuelos_ las medidas son el número de vuelos, la cantidad de puestos_disponibles, pasajeros_transportados, pasajeros_desaprovechado, la cantidad y desaprovechamiento de carga ofrecida. 
 
-El ajuste considerado en la dimensión aeropuerto fue el cambio a _historiaaeropuerto_ dados los cambios en los atributos relacionados a la longitud de pista, ancho de pista y al tipo de aeropuerto. Para tener registro de la historia se eligió un cambio lento de dimensión (Slowly Changing Dimension Types) tipo 2, el cual consiste en crear una nueva fila que represente una nueva versión de la dimensión a la cual se le lleva historia. Se propone la implementación de esta estrategia por su sencillez, siendo de interés el valor actual y teniendo en cuenta que los cambios en estos atributos no son frecuentes (anuales).
+El ajuste considerado en la dimensión _aeropuerto_ fue el cambio a _historia_aeropuertos_colombia_ dados los cambios en los atributos relacionados a la longitud de pista, ancho de pista y al tipo de aeropuerto. Para tener registro de la historia se eligió un cambio lento de dimensión (Slowly Changing Dimension Types) tipo 2, el cual consiste en crear una nueva fila que represente una nueva versión de la dimensión a la cual se le lleva historia. Se propone la implementación de esta estrategia por su sencillez, siendo de interés el valor actual y teniendo en cuenta que los cambios en estos atributos no son frecuentes (anuales).
 
-Para el _hechocobertura_ se definió la granularidad como el tipo de cobertura, el tipo de aeropuerto más cercano y las distancias a éste. La dimensión relacionada definida es _centro poblado Colombia_. Como atributos que contiene la tabla de hechos está el tipo de cobertura, el aeropuerto regional, nacional e internacional más cercanos y las distancias a éstos.
-
-A continuación se describen los atributos de las dimensiones que permiten describir los requerimientos analíticos propuestos.
+Para el _hecho_cobertura_ se definió la granularidad como el aeropuerto más cercano por categoría. Las dimensiones relacionadas definidas son _centro_poblado_, _categoria_aeropuerto_, _fecha_, e _historia_aeropuertos_colombia_. Como medidas que contiene la tabla de hechos está el tipo de cobertura, el aeropuerto regional, nacional e internacional más cercanos y las distancias a éstos.
 
 El modelo se justifica para responder los análisis propuestos como:
 
@@ -68,10 +68,10 @@ El modelo se justifica para responder los análisis propuestos como:
   fecha_vigencia_final date,
   actual BIT,
   PRIMARY KEY (id),
-  FOREIGN KEY (id_categoriaaeropuerto) REFERENCES categoriaaeropuerto(id)
+  FOREIGN KEY (id_categoria_aeropuerto) REFERENCES categoria_aeropuerto(id)
  );
 
- CREATE TABLE categoriaaeropuerto(
+ CREATE TABLE categoria_aeropuerto(
   nombrecategoria VARCHAR(255),
   PRIMARY KEY (id)
  );
@@ -93,27 +93,21 @@ CREATE TABLE tipo(
  );
 
  CREATE TABLE fecha(
-  id] int PRIMARY KEY IDENTITY(1, 1),
-  date] date NOT NULL,
-  year] int NOT NULL,
-  month] int NOT NULL,
-  day] int NOT NULL,
-  day_of_week] int,
-  day_of_year] int,
-  week_of_year] int,
-  day_name] varchar(20),
-  month_name] varchar(20)
+  date date,
+  year INT,
+  month  INT,
+  day INT,
+  day_of_week INT,
+  day_of_year INT,
+  week_of_year INT,
+  day_name VARCHAR(20),
+  month_name VARCHAR20)
   PRIMARY KEY(id) 
  );
 
- CREATE TABLE fecha(
-    ano INT,
-    mes INT, 
-    PRIMARY KEY(id)
- );
-
- CREATE TABLE centropoblado(
-  nombre_centropoblado VARCHAR(255),
+ CREATE TABLE centro_poblado(
+  municipio VARCHAR(255),
+  departamento VARCHAR(255),
   PRIMARY KEY(id)
  );
 
@@ -139,16 +133,16 @@ CREATE TABLE tipo(
   distancia DOUBLE PRECISION,
   PRIMARY KEY(id),
   FOREIGN KEY (id_fecha) REFERENCES fecha(id),
-  FOREIGN KEY (id_tipo_cobertura) REFERENCES categoriaaeropuerto(id),
-  FOREIGN KEY (id_categoriaaeropuerto) REFERENCES categoriaaeropuerto(id),
-  FOREIGN KEY (id_centropoblado) REFERENCES centropoblado(id),
+  FOREIGN KEY (id_tipo_cobertura) REFERENCES categoria_aeropuerto(id),
+  FOREIGN KEY (id_categoria_aeropuerto) REFERENCES categoria_aeropuerto(id),
+  FOREIGN KEY (id_centro_poblado) REFERENCES centro_poblado(id),
   FOREIGN KEY (id_historia_aeropuertos_colombia) REFERENCES historia_aeropuertos_colombia(id)
  );
   
 - Scripts de inserción de datos en las tablas
 
  BULK INSERT vuelos
- FROM 'C:\Users\j.suarez1\Documents\vuelos.csv'
+ FROM 'C:\Users\***\Documents\vuelos.csv'
  WITH(
      FIELDTERMINATOR=',',
      ROWTERMINATOR='0x0a',
@@ -156,7 +150,15 @@ CREATE TABLE tipo(
  );
 
  BULK INSERT aeropuertos
- FROM 'C:\Users\j.suarez1\Documents\aeropuertos.csv'
+ FROM 'C:\Users\***\Documents\aeropuertos.csv'
+ WITH(
+     FIELDTERMINATOR=',',
+     ROWTERMINATOR='0x0a',
+     TABLOCK
+ );
+
+ BULK INSERT cobertura
+ FROM 'C:\Users\***\Documents\cobertura.csv'
  WITH(
      FIELDTERMINATOR=',',
      ROWTERMINATOR='0x0a',
