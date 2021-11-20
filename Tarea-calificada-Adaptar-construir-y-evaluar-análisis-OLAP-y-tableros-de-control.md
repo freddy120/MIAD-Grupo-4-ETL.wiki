@@ -15,8 +15,10 @@
 
 * **Parte 3. Describir las acciones y decisiones que puede tomar un rol particular de una organización, gracias al análisis propuesto y, los posibles beneficios que esto traería para la organización.**
 
-Por ej. cambios de la características de la pista (longitud, ancho, tipo) por año y relación con el incremento de vuelos.
+Este tipo de análisis da información sobre los cambios de la infraestructura de los aeropuertos, específicamente respecto a  características de despegue y aterrizaje de la pista (longitud, ancho, tipo) por año. La cantidad y la características de las pistas son condicionantes para el tipo y la cantidad de aviones que las pueden utilizar. Con esto un ente gubernamental puede tomar decisiones sobre la capacidad del aeropuerto. Una aerolínea por ejemplo también podría planificar que aviones va a utilizar en futuras rutas.
 
+
+Son su razón de ser. Las dimensiones y el número de pistas condicionan el tipo y cantidad de aviones que pueden utilizar ese aeródromo y, consecuentemente, son un factor clave para determinar la capacidad del aeropuerto.
 
 **Entregable 3. Evaluación de pares**
 
