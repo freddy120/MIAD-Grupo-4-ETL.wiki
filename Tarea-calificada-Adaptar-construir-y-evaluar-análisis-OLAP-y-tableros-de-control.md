@@ -22,6 +22,7 @@ Respecto a análisis anteriores, para facilitar su comprensión se simplifico la
 
 Este tipo de análisis da información sobre los cambios de la infraestructura de los aeropuertos, específicamente respecto a  características de despegue y aterrizaje de la pista (longitud, ancho, tipo) por año. La cantidad y la características de las pistas son condicionantes para el tipo y la cantidad de aviones que las pueden utilizar. Con esto un ente gubernamental puede tomar decisiones sobre la necesidad de invertir en cambios de la capacidad del aeropuerto. Una aerolínea por ejemplo, también podría planificar que tipo de aviones va a utilizar en futuras rutas de acuerdo con los cambios de las pistas.
 
+Beneficios
 
 **Entregable 3. Evaluación de pares**
 
