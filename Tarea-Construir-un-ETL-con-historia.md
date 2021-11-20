@@ -42,128 +42,178 @@ El modelo se justifica para responder los análisis propuestos como:
 **Parte 3. Los scripts de creación de tablas**
 
 ```sql
- 
- CREATE TABLE historia_aeropuertos_colombia(
-  sigla VARCHAR(255),
-  iata VARCHAR(255),
-  nombre VARCHAR(255),
-  municipio VARCHAR(255),
-  departamento VARCHAR(255),
-  propietario VARCHAR(255),
-  explotador VARCHAR(255),
-  pbmo DOUBLE PRECISION,
-  elevacion DOUBLE PRECISION,
-  resolucion VARCHAR(255),
-  fecha_construccion date,
-  fecha_vigencia VARCHAR(255),
-  clase VARCHAR(255),
-  tipo VARCHAR(255),
-  gcd_departamento INT,
-  gcd_municipio INT,
-  latitud DOUBLE PRECISION,
-  longitud DOUBLE PRECISION,
-  longitud_pista DOUBLE PRECISION,
-  ancho_pista DOUBLE PRECISION,
-  fecha_vigencia_inicial date,
-  fecha_vigencia_final date,
-  actual BIT,
-  PRIMARY KEY (id),
-  FOREIGN KEY (id_categoria_aeropuerto) REFERENCES categoria_aeropuerto(id)
- );
+ CREATE TABLE [aeropuertos] (
+  [id] int PRIMARY KEY IDENTITY(1, 1),
+  [sigla] nvarchar(255) NOT NULL,
+  [iata] nvarchar(255),
+  [nombre] nvarchar(255),
+  [municipio] nvarchar(255),
+  [departamento] nvarchar(255),
+  [id_categoriaaeropuerto] nvarchar(255) NOT NULL,
+  [latitud] float,
+  [longitud] float,
+  [propietario] nvarchar(255),
+  [explotador] nvarchar(255),
+  [longitud_pista] float,
+  [ancho_pista] float,
+  [pbmo] float,
+  [elevacion] float,
+  [resolucion] nvarchar(255),
+  [fecha_construccion] date,
+  [fecha_vigencia] date,
+  [clase] nvarchar(255),
+  [tipo] nvarchar(255),
+  [numero_vuelos_origen] nvarchar(255),
+  [gcd_departamento] int,
+  [gcd_municipio] int,
+  [year] nvarchar(255),
+  [fecha_inicio] date,
+  [fecha_fin] date,
+  [vigente] nvarchar(255)
+)
+GO
 
- CREATE TABLE categoria_aeropuerto(
-  nombrecategoria VARCHAR(255),
-  PRIMARY KEY (id)
- );
+CREATE TABLE [fecha] (
+  [id] int PRIMARY KEY IDENTITY(1, 1),
+  [date] date NOT NULL,
+  [year] int NOT NULL,
+  [month] int NOT NULL,
+  [day] int NOT NULL,
+  [day_of_week] int,
+  [day_of_year] int,
+  [week_of_year] int,
+  [day_name] varchar(20),
+  [month_name] varchar(20)
+)
+GO
 
- CREATE TABLE tipo_equipo(
-  equipo VARCHAR(255),
-  PRIMARY KEY (id)
- );
+CREATE TABLE [hecho_vuelos] (
+  [id] int PRIMARY KEY IDENTITY(1, 1),
+  [id_fecha] int NOT NULL,
+  [id_origen] int NOT NULL,
+  [id_destino] int NOT NULL,
+  [id_equipo] int,
+  [id_empresa] int,
+  [id_tipo] int,
+  [puestos_disponibles] int,
+  [carga_ofrecida] float,
+  [pasajeros_transportado] int,
+  [carga_transportado] float,
+  [pasajeros_desaprovechado] int,
+  [carga_desaprovechado] float,
+  [vuelos] int
+)
+GO
 
- CREATE TABLE empresa(
-  empresa VARCHAR(255),
-  PRIMARY KEY (id)
- );
+CREATE TABLE [tipo_equipo] (
+  [id] int PRIMARY KEY IDENTITY(1, 1),
+  [equipo] nvarchar(255)
+)
+GO
 
-CREATE TABLE tipo(
-  trafico VARCHAR(255),
-  vuelo VARCHAR(255),
-  PRIMARY KEY (id)
- );
+CREATE TABLE [empresa] (
+  [id] int PRIMARY KEY IDENTITY(1, 1),
+  [empresa] nvarchar(255)
+)
+GO
 
- CREATE TABLE fecha(
-  date date,
-  year INT,
-  month  INT,
-  day INT,
-  day_of_week INT,
-  day_of_year INT,
-  week_of_year INT,
-  day_name VARCHAR(20),
-  month_name VARCHAR20)
-  PRIMARY KEY(id) 
- );
+CREATE TABLE [tipo_vuelo_trafico] (
+  [id] int PRIMARY KEY IDENTITY(1, 1),
+  [trafico] varchar(1),
+  [vuelo] char(1)
+)
+GO
 
- CREATE TABLE centro_poblado(
-  municipio VARCHAR(255),
-  departamento VARCHAR(255),
-  PRIMARY KEY(id)
- );
+CREATE TABLE [centro_poblado] (
+  [id_centro_poblado] int PRIMARY KEY,
+  [nombre_centro_poblado] nvarchar(255),
+  [municipio] nvarchar(255),
+  [departamento] nvarchar(255)
+)
+GO
 
- CREATE TABLE hecho_vuelos(
-  puestos_disponibles INT,
-  carga_ofrecida DOUBLE PRECISION,
-  pasajeros_transportado INT,
-  carga_transportado DOUBLE PRECISION,
-  pasajeros_desaprovechado INT,
-  carga_desaprovechado DOUBLE PRECISION
-  vuelos INT,
-  PRIMARY KEY(id)
-  FOREIGN KEY (id_origen) REFERENCES historia_aeropuertos_colombia(id),
-  FOREIGN KEY (id_destino) REFERENCES historia_aeropuertos_colombia(id),
-  FOREIGN KEY (id_equipo) REFERENCES tipo_equipo(id),
-  FOREIGN KEY (id_empresa) REFERENCES empresa(id),
-  FOREIGN KEY (id_tipo) REFERENCES tipo(id),
-  FOREIGN KEY (id_fecha) REFERENCES fecha(id)
- );
- 
- CREATE TABLE hecho_cobertura_centro_poblado(
-  cobertura BIT,  
-  distancia DOUBLE PRECISION,
-  PRIMARY KEY(id),
-  FOREIGN KEY (id_fecha) REFERENCES fecha(id),
-  FOREIGN KEY (id_tipo_cobertura) REFERENCES categoria_aeropuerto(id),
-  FOREIGN KEY (id_categoria_aeropuerto) REFERENCES categoria_aeropuerto(id),
-  FOREIGN KEY (id_centro_poblado) REFERENCES centro_poblado(id),
-  FOREIGN KEY (id_historia_aeropuertos_colombia) REFERENCES historia_aeropuertos_colombia(id)
- );
-  
-- Scripts de inserción de datos en las tablas
+CREATE TABLE [categoria_aeropuerto] (
+  [id_categoria] nvarchar(255) PRIMARY KEY,
+  [nombrecategoria] nvarchar(255)
+)
+GO
 
- BULK INSERT vuelos
- FROM 'C:\Users\***\Documents\vuelos.csv'
- WITH(
-     FIELDTERMINATOR=',',
-     ROWTERMINATOR='0x0a',
-     TABLOCK
- );
+CREATE TABLE [hecho_cobertura_centro_poblado] (
+  [id] int PRIMARY KEY IDENTITY(1, 1),
+  [id_fecha] int NOT NULL,
+  [id_centro_poblado] int NOT NULL ,
+  [id_aeropuerto] int NOT NULL,
+  [id_categoria] nvarchar(255) NOT NULL,
+  [id_tipo_cobertura] nvarchar(255) NOT NULL,
+  [distancia] float
+)
+GO
 
- BULK INSERT aeropuertos
- FROM 'C:\Users\***\Documents\aeropuertos.csv'
- WITH(
-     FIELDTERMINATOR=',',
-     ROWTERMINATOR='0x0a',
-     TABLOCK
- );
+ALTER TABLE [aeropuertos] ADD FOREIGN KEY ([id_categoriaaeropuerto]) REFERENCES [categoria_aeropuerto] ([id_categoria])
+GO
 
- BULK INSERT cobertura
- FROM 'C:\Users\***\Documents\cobertura.csv'
- WITH(
-     FIELDTERMINATOR=',',
-     ROWTERMINATOR='0x0a',
-     TABLOCK
- );
+ALTER TABLE [hecho_vuelos] ADD FOREIGN KEY ([id_fecha]) REFERENCES [fecha] ([id])
+GO
+
+ALTER TABLE [hecho_vuelos] ADD FOREIGN KEY ([id_origen]) REFERENCES [aeropuertos] ([id])
+GO
+
+ALTER TABLE [hecho_vuelos] ADD FOREIGN KEY ([id_destino]) REFERENCES [aeropuertos] ([id])
+GO
+
+ALTER TABLE [hecho_cobertura_centro_poblado] ADD FOREIGN KEY ([id_fecha]) REFERENCES [fecha] ([id])
+GO
+
+ALTER TABLE [hecho_cobertura_centro_poblado] ADD FOREIGN KEY ([id_centro_poblado]) REFERENCES [centro_poblado] ([id_centro_poblado])
+GO
+
+ALTER TABLE [hecho_cobertura_centro_poblado] ADD FOREIGN KEY ([id_aeropuerto]) REFERENCES [aeropuertos] ([id])
+GO
+
+ALTER TABLE [hecho_cobertura_centro_poblado] ADD FOREIGN KEY ([id_categoria]) REFERENCES [categoria_aeropuerto] ([id_categoria])
+GO
+
+ALTER TABLE [hecho_cobertura_centro_poblado] ADD FOREIGN KEY ([id_tipo_cobertura]) REFERENCES [categoria_aeropuerto] ([id_categoria])
+GO
+
+ALTER TABLE [hecho_vuelos] ADD FOREIGN KEY ([id_empresa]) REFERENCES [empresa] ([id])
+GO
+
+ALTER TABLE [hecho_vuelos] ADD FOREIGN KEY ([id_tipo]) REFERENCES [tipo_vuelo_trafico] ([id])
+GO
+
+ALTER TABLE [hecho_vuelos] ADD FOREIGN KEY ([id_equipo]) REFERENCES [tipo_equipo] ([id])
+GO
+
+
+
+Declare @todate datetime,
+        @fromdate datetime
+set @fromdate = '2009-01-01'
+set @todate = '2023-01-01'
+
+;With DateSequence( [Date] ) as
+(
+    Select @fromdate as [Date]
+        union all
+    Select dateadd(day, 1, [Date])
+        from DateSequence
+        where Date < @todate
+)
+ insert
+ into fecha
+ Select [Date]                                                 as [date],
+        DATEPART(YEAR, [Date])                                 as [year],
+        DATEPART(MONTH, [Date])                                as [month],
+        DATEPART(DAY, [Date])                                 as [day],
+        DATEPART(WEEKDAY , [Date])                                   as [day_of_week],
+        DATEPART(DAYOFYEAR, [Date])                            as [day_of_year],
+        DATEPART(WEEK, [Date])                                 as [week_of_year],
+        DATENAME(WEEKDAY, [Date])                                as [day_name],
+        DATENAME(MONTH, [Date])                                as [month_name]
+
+ from DateSequence
+ option (MaxRecursion 0)
 ````
 
 
