@@ -19,6 +19,8 @@ Se borraron los registros nulos.
 
 **Modelo multidimensional**
 
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-20%20at%2010.19.35%20AM.png)
+
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-19%20at%208.41.49%20PM.png)
 
 **Parte 2. La descripción del modelo propuesto. Que incluye la justificación de los ajustes que consideró necesarios al modelo multidimensional propuesto originalmente.**
