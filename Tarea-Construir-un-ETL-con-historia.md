@@ -16,9 +16,9 @@ En la base de datos _vuelosEtapa2_: son 82559 registros. Comprende vuelos de los
 
 Se encontraron múltiples valores 0 en sillas, carga ofrecida y carga bordo, para aclarar con la organización.
 
-En la base de datos _cobertura aerea_: son 7879 registros. 
+En la base de datos _cobertura aerea_: son 7879 registros. La fecha corresponde a la entregada por la organización.
 
-- Se utilizo como archivos diferente a los anteriores la base de datos de , para tener información de municipios y departamentos.
+Se utilizo como archivos diferente a los anteriores la base de datos de , para tener información de municipios y departamentos.
 
 
 Se borraron los registros nulos.
