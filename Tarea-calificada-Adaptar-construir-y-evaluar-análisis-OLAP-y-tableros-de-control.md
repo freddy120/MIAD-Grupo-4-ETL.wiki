@@ -24,6 +24,15 @@ Respecto a análisis anteriores, para facilitar su comprensión se simplificó l
 
 * **Parte 2. Publicación de los análisis para poder manipularlos y subir el código fuente asociado a los mismos.**
 
+#### Análisis OLAP
+
+El archivo excel donde creó el análisis OLAP: [Excel OLAP](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/OLAP/olap_grupo_v1.xlsx).
+
+Backup de la base de datos utilizada: [Analysis Services Database backup](https://github.com/freddy120/MIAD-Grupo-4-ETL/tree/main/OLAP/backup)
+
+
+
+#### Tablero de control
 
 **Entregable 2. Nuevo análisis propuesto que incluya una de las dimensiones a la que le incluyó manejo de historia en sus atributos.**
 
