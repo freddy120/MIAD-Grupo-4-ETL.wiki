@@ -68,6 +68,12 @@ Backup de la base de datos utilizada: [Analysis Services Database backup](https:
 
 * **Parte 1. Publicación del nuevo análisis propuesto para poder interactuar con él.**
 
+#### Tablero de control
+
+Enlace público del tablero de control:
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-21%20at%203.40.41%20PM.png)
+
 * **Parte 2. Subir el código fuente asociado al nuevo análisis y registrarlo en el padlet "Resultados de análisis Grupo X" dispuesto para esta actividad.**
 
 https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u
