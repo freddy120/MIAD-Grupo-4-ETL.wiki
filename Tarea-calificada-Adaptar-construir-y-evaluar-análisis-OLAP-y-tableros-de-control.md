@@ -70,6 +70,8 @@ Backup de la base de datos utilizada: [Analysis Services Database backup](https:
 
 * **Parte 2. Subir el código fuente asociado al nuevo análisis y registrarlo en el padlet "Resultados de análisis Grupo X" dispuesto para esta actividad.**
 
+https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u
+
 * **Parte 3. Describir las acciones y decisiones que puede tomar un rol particular de una organización, gracias al análisis propuesto y, los posibles beneficios que esto traería para la organización.**
 
 Este tipo de análisis da información sobre los cambios de la infraestructura de los aeropuertos, específicamente respecto a  características de despegue y aterrizaje de la pista (longitud, ancho, tipo) por año. La cantidad y la características de las pistas son condicionantes para el tipo y la cantidad de aviones que las pueden utilizar. Con esto un ente gubernamental puede tomar decisiones sobre la necesidad de invertir en cambios de la capacidad del aeropuerto. Una aerolínea por ejemplo, también podría planificar que tipo de aviones va a utilizar en futuras rutas de acuerdo con los cambios de las pistas.
@@ -84,6 +86,8 @@ Beneficios
 (30%) Claridad y utilidad de las acciones o decisiones que pueden tomar esos actores con el análisis propuesto.
 
 **Parte 2. Evidencia de la evaluación a otro estudiante, dejada en el padlet "Resultados de análisis Grupo X" respectivo para esta actividad. La evaluación debe incluir comentarios y una valoración cualitativa del trabajo en términos de regular, bueno, excelente utilizando como base los criterios descritos en el parte anterior.**
+
+https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u
 
 Nota 1: Incluir en la entrega la dirección (link) de la wiki donde registraron lo solicitado en esta tarea con las actividades realizadas dentro de las fechas establecidas
 
