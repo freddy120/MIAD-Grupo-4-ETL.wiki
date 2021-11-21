@@ -31,7 +31,7 @@ Evidencia del consumo de la base de datos OLAP creada.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/OLAP/imagenes/excel.png)
 
-Comportamiento de los vuelos por rango de fecha para un aeropuerto en especifico.
+Comportamiento de los vuelos por rango de fecha para un aeropuerto en específico.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/OLAP/imagenes/olap_vuelos.png)
 
