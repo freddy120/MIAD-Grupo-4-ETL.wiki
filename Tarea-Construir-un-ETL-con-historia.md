@@ -15,6 +15,8 @@ En la base de datos _vuelosEtapa2_: son 82559 registros. Completitud, se encontr
 
 En la base de datos _cobertura aerea_: son 7879 registros. 
 
+Se encontraron múltiples valores 0 en sillas, carga ofrecida y carga bordo, para aclarar con la organización.
+
 Se borraron los registros nulos.
 
 **Modelo multidimensional**
