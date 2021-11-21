@@ -13,9 +13,10 @@ En la base de datos _aeropuertos_cambios_infraestructura_:
 
 En la base de datos _vuelosEtapa2_: son 82559 registros. Completitud, se encontró 1 valor nulo en carga_bordo.
 
+Se encontraron múltiples valores 0 en sillas, carga ofrecida y carga bordo, para aclarar con la organización.
+
 En la base de datos _cobertura aerea_: son 7879 registros. 
 
-Se encontraron múltiples valores 0 en sillas, carga ofrecida y carga bordo, para aclarar con la organización.
 
 Se borraron los registros nulos.
 
