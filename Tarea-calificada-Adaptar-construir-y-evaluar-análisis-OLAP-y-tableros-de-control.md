@@ -15,6 +15,8 @@ Respecto a análisis anteriores, para facilitar su comprensión se simplificó l
 
 #### Análisis OLAP
 
+El principal cambio fue el consumo del nuevo modelo dimensional que maneja la historia de la dimensión aeropuertos.
+
 * Base de datos OLAP creada
 
 
