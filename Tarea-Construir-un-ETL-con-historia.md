@@ -12,14 +12,11 @@ En la base de datos _aeropuertos_cambios_infraestructura_:
 - Completitud de columnas categóricas y númericas: se encontraron 670 valores nulos en iata, 6 en propietario, 142 en pbmo, 11 en resolucion y 641 en fecha_vigencia. 
 - Correctitud: se encontraron 10 aeropuertos con valores de 0 en la longitud_pista y 55 con valores de 0 en el ancho_pista. Los años de construcción corresponden al requerimiento, sin embargo, se encontraron fechas de vuelos para algunos aeropuertos que son anteriores a sus fechas de construcción.
 
-En la base de datos _vuelosEtapa2_: son 82559 registros. Comprende vuelos de los periodos de tiempo entre 2010 y 2016.  En cuanto a completitud se encontró 1 valor nulo en carga_bordo.
-
-Se encontraron múltiples valores 0 en sillas, carga ofrecida y carga bordo, para aclarar con la organización.
+En la base de datos _vuelosEtapa2_: son 82559 registros. Comprende vuelos de los periodos de tiempo entre 2010 y 2016.  En cuanto a completitud se encontró 1 valor nulo en carga_bordo. Se encontraron múltiples valores 0 en sillas, carga ofrecida y carga bordo, para aclarar con la organización.
 
 En la base de datos _cobertura aerea_: son 7879 registros. La fecha corresponde a la entregada por la organización.
 
-Se utilizo como archivos diferente a los anteriores la base de datos de , para tener información de municipios y departamentos.
-
+Se utilizo como archivos diferente a los anteriores la base de datos _codigos_manifiesto_de_carga_ , para completar la información de códigos, municipios y departamentos. Son registros 9416.
 
 Se borraron los registros nulos.
 
@@ -29,7 +26,7 @@ Se borraron los registros nulos.
 
 **Parte 2. La descripción del modelo propuesto. Que incluye la justificación de los ajustes que consideró necesarios al modelo multidimensional propuesto originalmente.**
 
-Se realizó este modelo multidimensional a partir de los procesos vuelo y cobertura. Se determinaron las tablas de hechos a utilizar; para _hecho_vuelo_ se definió la granularidad como el nivel de detalle de registro de vuelos por mes entre los años 2010 y 2016 de aeropuertos de origen y de destino Nacionales de Colombia. Las dimensiones definidas son _tipo_equipo_, _empresa_, _tipo_, _fecha_, _aeropuertos_. Para _hecho_vuelos_ las medidas son el número de vuelos, la cantidad de puestos_disponibles, pasajeros_transportados, pasajeros_desaprovechado, la cantidad y desaprovechamiento de carga ofrecida. 
+Se realizó este modelo multidimensional a partir de los procesos vuelo y cobertura, contemplando las nuevas fuentes de datos y sus actualizaciones. Se determinaron las tablas de hechos a utilizar; para _hecho_vuelo_ se definió la granularidad como el nivel de detalle de registro de vuelos por mes entre los años 2010 y 2016 de aeropuertos de origen y de destino Nacionales de Colombia. Las dimensiones definidas son _tipo_equipo_, _empresa_, _tipo_, _fecha_, _aeropuertos_. Para _hecho_vuelos_ las medidas son el número de vuelos, la cantidad de puestos_disponibles, pasajeros_transportados, pasajeros_desaprovechado, la cantidad y desaprovechamiento de carga ofrecida. 
 
 El ajuste considerado en la dimensión _aeropuertos_ fue el de agregar historia dados los cambios en los atributos relacionados a la longitud de pista, ancho de pista y al tipo de aeropuerto. Para tener registro de la historia se eligió un cambio lento de dimensión (Slowly Changing Dimension Types) tipo 2, el cual consiste en crear una nueva fila que represente una nueva versión de la dimensión a la cual se le lleva historia. Se propone la implementación de esta estrategia por su sencillez, siendo de interés el valor actual y teniendo en cuenta que los cambios en estos atributos no son frecuentes (anuales).
 
