@@ -25,6 +25,20 @@ Respecto a análisis anteriores, para facilitar su comprensión se simplificó l
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/OLAP/imagenes/cubo_OLAP.png)
 
+* Excel con análisis OLAP
+
+Evidencia del consumo de la base de datos OLAP creada.
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/OLAP/imagenes/excel.png)
+
+Comportamiento de los vuelos por rango de fecha para un aeropuerto en especifico.
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/OLAP/imagenes/olap_vuelos.png)
+
+Cambios de infraestructura de cada aeropuerto y el número de vuelos.
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/OLAP/imagenes/olap_infra.png)
+
 
 * **Parte 2. Publicación de los análisis para poder manipularlos y subir el código fuente asociado a los mismos.**
 
