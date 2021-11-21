@@ -7,7 +7,7 @@
 Previo al diseño multidimensional se realizó el perfilamiento de las fuentes de datos en PySpark con los siguientes hallazgos: 
 
 En la base de datos _aeropuertos_cambios_infraestructura_:
-- comprende información de aeropuertos construidos antes de 2016.
+- Comprende información de aeropuertos construidos antes de 2016.
 - Son 863 registros.
 - Completitud de columnas categóricas y númericas: se encontraron 670 valores nulos en iata, 6 en propietario, 142 en pbmo, 11 en resolucion y 641 en fecha_vigencia. 
 - Correctitud: se encontraron 10 aeropuertos con valores de 0 en la longitud_pista y 55 con valores de 0 en el ancho_pista. Los años de construcción corresponden al requerimiento, sin embargo, se encontraron fechas de vuelos para algunos aeropuertos que son anteriores a sus fechas de construcción.
