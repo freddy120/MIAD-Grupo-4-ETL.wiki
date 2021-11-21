@@ -4,24 +4,28 @@
 
 * **Parte 1. Imágenes del tablero de control y análisis OLAP adaptados, indicando los cambios realizados**
 
-Como cambio principal se presenta el número de aeropuertos por centro poblado, según categoría, uso y características de la pista por años. Esto permite tener información sobre la cobertura y tener información de la historia de los cambios de infraestructura en cuanto a la longitud, ancho y tipo de pistas.
+Como cambio principal se presenta el número de aeropuertos por centro poblado, según categoría, uso y características de la pista por años. Esto permite tener información sobre la cobertura y tener información de la historia de los cambios de infraestructura en cuanto a la longitud, ancho y tipo de pistas a través del tiempo.
 
 Respecto a análisis anteriores, para facilitar su comprensión se simplificó la visualización de la información de los vuelos por origen, destino, la cantidad de pasajeros, carga y desaprovechamiento por fechas. El resultado de esta simplificación es el siguiente:
 
 #### Tablero de control
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/tablero_control1_p.png)
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/tablero_control1_c.png)
+
+* Relaciones entre tablas
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/tablero_control2.png)
 
 
 #### Análisis OLAP
 
-El principal cambio fue el consumo del nuevo cubo OLAP que maneja la historia de la dimensión aeropuertos.
+En cuanto al análisis OLAP, el principal cambio fue el consumo del nuevo cubo OLAP que maneja la historia de la dimensión aeropuertos.
 
 * Base de datos OLAP creada
 
-
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/OLAP/imagenes/bd_olap.png)
-
 
 * Cubo OLAP
 
@@ -44,15 +48,15 @@ Cambios de infraestructura de cada aeropuerto y el número de vuelos.
 
 * **Parte 2. Publicación de los análisis para poder manipularlos y subir el código fuente asociado a los mismos.**
 
+#### Tablero de control
+
+Enlace público del tablero de control [Public Power bi](https://app.powerbi.com/view?r=eyJrIjoiYjVhZDFhYzAtYzI2ZC00ZTMxLWJmYzgtZjljMDQyYTQ3MzA1IiwidCI6ImZhYmQwNDdjLWZmNDgtNDkyYS04YmJiLThmOThiOWZiOWNjYSIsImMiOjR9) 
+
 #### Análisis OLAP
 
 El archivo excel donde creó el análisis OLAP: [Excel OLAP](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/OLAP/olap_grupo_v1.xlsx).
 
 Backup de la base de datos utilizada: [Analysis Services Database backup](https://github.com/freddy120/MIAD-Grupo-4-ETL/tree/main/OLAP/backup)
-
-#### Tablero de control
-Enlace publico del tablero de control [Public Power bi](https://app.powerbi.com/view?LINK)
-
 
 **Entregable 2. Nuevo análisis propuesto que incluya una de las dimensiones a la que le incluyó manejo de historia en sus atributos.**
 
