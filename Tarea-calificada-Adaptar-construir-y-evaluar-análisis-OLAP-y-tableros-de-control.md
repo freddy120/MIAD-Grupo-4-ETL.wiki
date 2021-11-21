@@ -8,8 +8,12 @@ Como cambio principal se presenta el número de aeropuertos por centro poblado, 
 
 Respecto a análisis anteriores, para facilitar su comprensión se simplificó la visualización de la información de los vuelos por origen, destino, la cantidad de pasajeros, carga y desaprovechamiento por fechas. El resultado de esta simplificación es el siguiente:
 
+#### Tablero de control
+
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/tablero_control2.png)
 
+
+#### Análisis OLAP
 
 * Base de datos OLAP creada
 
@@ -29,8 +33,6 @@ Respecto a análisis anteriores, para facilitar su comprensión se simplificó l
 El archivo excel donde creó el análisis OLAP: [Excel OLAP](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/OLAP/olap_grupo_v1.xlsx).
 
 Backup de la base de datos utilizada: [Analysis Services Database backup](https://github.com/freddy120/MIAD-Grupo-4-ETL/tree/main/OLAP/backup)
-
-
 
 #### Tablero de control
 Enlace publico del tablero de control [Public Power bi](https://app.powerbi.com/view?LINK)
