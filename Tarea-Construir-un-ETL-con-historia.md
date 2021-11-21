@@ -5,7 +5,7 @@
 ***
 
 
-**Entregable 1. La nueva versión del modelo dimensional propuesto.**
+## **Entregable 1. La nueva versión del modelo dimensional propuesto.**
 
 **Parte 1. Diagrama del modelo multidimensional**
 
@@ -225,7 +225,7 @@ set @todate = '2023-01-01'
 ````
 
 
-**Entregable 2. Proceso ETL**
+## **Entregable 2. Proceso ETL**
 
 **Parte 1. Descripción y justificación del proceso de ETL propuesto para cargar la información al modelo propuesto.**
 
@@ -316,7 +316,7 @@ A continuación, se encuentran estadísticas sobre cada tabla creada, con ejempl
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/cobertura_est.png)
 
-**Parte 3. Código asociado al proceso ETL**
+## **Parte 3. Código asociado al proceso ETL**
 
 
 **MIAD modelado de datos y ETL - Primer ETL**
