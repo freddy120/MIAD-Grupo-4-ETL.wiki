@@ -33,6 +33,8 @@ Backup de la base de datos utilizada: [Analysis Services Database backup](https:
 
 
 #### Tablero de control
+Enlace publico del tablero de control [Public Power bi](https://app.powerbi.com/view?r=eyJrIjoiMzFkMmIzYWQtNTY4My00MWFiLWE0YjQtMDI2YWUyMDAzOTVkIiwidCI6ImZhYmQwNDdjLWZmNDgtNDkyYS04YmJiLThmOThiOWZiOWNjYSIsImMiOjR9&pageName=ReportSection)
+
 
 **Entregable 2. Nuevo análisis propuesto que incluya una de las dimensiones a la que le incluyó manejo de historia en sus atributos.**
 
