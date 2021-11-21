@@ -1,6 +1,10 @@
 ![](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-15%20at%204.13.50%20PM.png)
 
-**Entregable 1. Nueva versión de los análisis realizados previamente (análisis OLAP y tableros de control), para que consuman los datos de la última versión de la base de datos creada.**
+**Entregado por: Maria Paula Salamanca Delgado (202124610), Jorge Oswaldo Suárez Rodríguez (202124611), Freddy Rodrigo Mendoza Ticona (202120936),William Alexander Romero Bolivar (202124643).**
+
+***
+
+## **Entregable 1. Nueva versión de los análisis realizados previamente (análisis OLAP y tableros de control), para que consuman los datos de la última versión de la base de datos creada.**
 
 * **Parte 1. Imágenes del tablero de control y análisis OLAP adaptados, indicando los cambios realizados**
 
@@ -58,7 +62,7 @@ El archivo excel donde creó el análisis OLAP: [Excel OLAP](https://github.com/
 
 Backup de la base de datos utilizada: [Analysis Services Database backup](https://github.com/freddy120/MIAD-Grupo-4-ETL/tree/main/OLAP/backup)
 
-**Entregable 2. Nuevo análisis propuesto que incluya una de las dimensiones a la que le incluyó manejo de historia en sus atributos.**
+## **Entregable 2. Nuevo análisis propuesto que incluya una de las dimensiones a la que le incluyó manejo de historia en sus atributos.**
 
 * **Parte 1. Publicación del nuevo análisis propuesto para poder interactuar con él.**
 
@@ -70,7 +74,7 @@ Este tipo de análisis da información sobre los cambios de la infraestructura d
 
 Beneficios
 
-**Entregable 3. Evaluación de pares**
+## **Entregable 3. Evaluación de pares**
 
 **Parte 1. Evaluación cualitativa del nuevo análisis propuesto por otro estudiante, teniendo en cuenta los siguientes criterios:**
 (40%) Claridad de los análisis realizados
