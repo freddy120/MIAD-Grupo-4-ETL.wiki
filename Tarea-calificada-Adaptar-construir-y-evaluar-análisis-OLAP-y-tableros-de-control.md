@@ -70,13 +70,17 @@ Backup de la base de datos utilizada: [Analysis Services Database backup](https:
 
 #### Tablero de control
 
-Enlace público del tablero de control:
+A continuación, se adjunta el [tablero de control](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/tablerocontrol_grupo4_v1.pbix). 
+
+Este tablero de control cuenta con un mapa en el que se visualizan el número de aeropuertos por departamento y con dos gráficas en cascada que muestran los cambios y estado final del ancho y la longitud de la pista de cada aeropuerto, respectivamente. Además, cuenta con filtros de año de modificación, de tipo de aeropuerto, de aeropuerto y además, para seleccionar la versión vigente del aeropuerto. Por último, muestra el cambio en el número de vuelos de origen por departamento para los años en los que se realizaron modificaciones a la infraestructura de cada aeropuerto.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-21%20at%203.40.41%20PM.png)
 
 * **Parte 2. Subir el código fuente asociado al nuevo análisis y registrarlo en el padlet "Resultados de análisis Grupo X" dispuesto para esta actividad.**
 
-https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u
+El tablero de control se cargó en el [padlet](https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u) en la sección "Resultados de análisis Grupo D" como Grupo 4 como se muestra a continuación:
+
+![padlet](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/carga_padlet.png)
 
 * **Parte 3. Describir las acciones y decisiones que puede tomar un rol particular de una organización, gracias al análisis propuesto y, los posibles beneficios que esto traería para la organización.**
 
@@ -94,19 +98,19 @@ Esto conllevaría a beneficios comerciales y económicos para el desarrollo de u
 
 **Parte 1. Evaluación cualitativa del nuevo análisis propuesto por otro estudiante, teniendo en cuenta los siguientes criterios:**
 
-Retroalimentación al grupo 10:
+Para este entregable del proyecto, se realizó la retroalimentación al grupo 10 y, de acuerdo con los criterios evaluados, se le otorgó una calificación de Bueno. 
 
-(40%) Claridad de los análisis realizados:
-El tablero de control cumple con los requerimientos sobre el manejo de historia, mostrando los cambios en la infraestructura de longitud y ancho de pista en los aeropuertos a través del tiempo. Falto el atributo "tipo" de uso de los aeropuertos, el cual cambia con el tiempo y podría tener relación con el actor beneficiario. Los filtros son adecuados para el análisis por la organización propuesta. No hay información del origen o destino de los vuelos.
+(40%) Claridad de los análisis realizados: El tablero de control cumple con los requerimientos sobre el manejo de historia mostrando efectivamente los cambios en la infraestructura en los aeropuertos a través del tiempo. Sin embargo, puede que una visualización de barras apiladas no sea adecuada para mostrar la relación entre las decisiones tomadas por la aerolínea y los vuelos (e indicadores seleccionados) ya que muestra el porcentaje que representa cada tipo de avión dentro del total de vuelos y no es concluyente sobre su relación pues un aumento en el porcentaje de un tipo de avión puede estar acompañado de una disminución de los vuelos (una base de cálculo más pequeña).
 
-(30%) Relevancia de los actores beneficiados con los análisis:
-El actor propuesto es una aerolínea, el cual sería beneficiado por este tipo de análisis dados las medias y atributos seleccionados.
+(30%) Relevancia de los actores beneficiados con los análisis: 
 
-(30%) Claridad y utilidad de las acciones o decisiones que pueden tomar esos actores con el análisis propuesto:
-Es clara y útil la información, decidir la cantidad y tipo de avión según: ocupación, el aprovechamiento de los vuelos y su relación con los cambios de infraestructura. 
+(30%) Claridad y utilidad de las acciones o decisiones que pueden tomar esos actores con el análisis propuesto: 
 
-Parte 2. Evidencia de la evaluación a otro estudiante, dejada en el padlet "Resultados de análisis Grupo X" respectivo para esta actividad. La evaluación debe incluir comentarios y una valoración cualitativa del trabajo en términos de regular, bueno, excelente utilizando como base los criterios descritos en el parte anterior.
 
-Calificación: bueno. 
+En este análisis está dirigido a las aerolíneas y busca evidenciar cómo influyeron los cambios en infraestructura y las decisiones tomadas por la aerolínea a través de ese mismo periodo de tiempo a nivel de aviones en los indicadores de aprovechamiento de sillas, carga y ocupación de vuelos.
 
-https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u
+Sin embargo, no es muy claro el mensaje del gráfico “vuelos por tipo” en forma de torta; se recomienda hacer uso de gráficos de barras o líneas para evidenciar el efecto del cambio en el tiempo del atributo “tipo de uso” de los aeropuertos en el número de vuelos.
+
+**Parte 2. Evidencia de la evaluación a otro estudiante, dejada en el padlet "Resultados de análisis Grupo X" respectivo para esta actividad. La evaluación debe incluir comentarios y una valoración cualitativa del trabajo en términos de regular, bueno, excelente utilizando como base los criterios descritos en el parte anterior.**
+
+La retroalimentación se registró en el [padlet](https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u) en la sección "Resultados de análisis Grupo D" bajo la publicación realizada por el Grupo 10 como se muestra a continuación:
