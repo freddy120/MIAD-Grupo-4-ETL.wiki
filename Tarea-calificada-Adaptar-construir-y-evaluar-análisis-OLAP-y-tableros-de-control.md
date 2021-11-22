@@ -96,17 +96,18 @@ Esto conllevaría a beneficios comerciales y económicos para el desarrollo de u
 
 Retroalimentación al grupo 10:
 
+(40%) Claridad de los análisis realizados:
+
+El tablero de control cumple con los requerimientos sobre el manejo de historia mostrando efectivamente los cambios en la infraestructura en los aeropuertos a través del tiempo. Falto el atributo "tipo" de uso de los aeropuertos, el cual cambia con el tiempo y podría tener relación con el actor beneficiario. Los filtros son adecuados para el análisis por la organización propuesta. No hay información del origen o destino de los vuelos.
+
+(30%) Relevancia de los actores beneficiados con los análisis:
+
+(30%) Claridad y utilidad de las acciones o decisiones que pueden tomar esos actores con el análisis propuesto:
+Es claro la información de
+
+Describir las acciones y decisiones que puede tomar un rol particular de una organización, gracias al análisis propuesto y, los posibles beneficios que esto traería para la organización.
+
+Parte 2. Evidencia de la evaluación a otro estudiante, dejada en el padlet "Resultados de análisis Grupo X" respectivo para esta actividad. La evaluación debe incluir comentarios y una valoración cualitativa del trabajo en términos de regular, bueno, excelente utilizando como base los criterios descritos en el parte anterior.
+
 Calificación: bueno. 
-
-(40%) Claridad de los análisis realizados
-(30%) Relevancia de los actores beneficiados con los análisis
-(30%) Claridad y utilidad de las acciones o decisiones que pueden tomar esos actores con el análisis propuesto.
-
-El tablero de control cumple con los requerimientos sobre el manejo de historia mostrando efectivamente los cambios en la infraestructura en los aeropuertos a través del tiempo. 
-
-Sin embargo, no es muy claro el mensaje del gráfico “vuelos por tipo” en forma de torta; se recomienda hacer uso de gráficos de barras o líneas para evidenciar el efecto del cambio en el tiempo del atributo “tipo de uso” de los aeropuertos en el número de vuelos.
-
-**Parte 2. Evidencia de la evaluación a otro estudiante, dejada en el padlet "Resultados de análisis Grupo X" respectivo para esta actividad. La evaluación debe incluir comentarios y una valoración cualitativa del trabajo en términos de regular, bueno, excelente utilizando como base los criterios descritos en el parte anterior.**
-
 https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u
-
