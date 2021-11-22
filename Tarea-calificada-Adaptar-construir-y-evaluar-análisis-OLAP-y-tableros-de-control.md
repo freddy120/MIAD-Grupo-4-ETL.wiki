@@ -93,29 +93,20 @@ Esto conllevaría a beneficios comerciales y económicos para el desarrollo de u
 ## **Entregable 3. Evaluación de pares**
 
 **Parte 1. Evaluación cualitativa del nuevo análisis propuesto por otro estudiante, teniendo en cuenta los siguientes criterios:**
+
+Retroalimentación al grupo 10:
+
+Calificación: bueno. 
+
 (40%) Claridad de los análisis realizados
 (30%) Relevancia de los actores beneficiados con los análisis
 (30%) Claridad y utilidad de las acciones o decisiones que pueden tomar esos actores con el análisis propuesto.
+
+El tablero de control cumple con los requerimientos sobre el manejo de historia mostrando efectivamente los cambios en la infraestructura en los aeropuertos a través del tiempo. 
+
+Sin embargo, no es muy claro el mensaje del gráfico “vuelos por tipo” en forma de torta; se recomienda hacer uso de gráficos de barras o líneas para evidenciar el efecto del cambio en el tiempo del atributo “tipo de uso” de los aeropuertos en el número de vuelos.
 
 **Parte 2. Evidencia de la evaluación a otro estudiante, dejada en el padlet "Resultados de análisis Grupo X" respectivo para esta actividad. La evaluación debe incluir comentarios y una valoración cualitativa del trabajo en términos de regular, bueno, excelente utilizando como base los criterios descritos en el parte anterior.**
 
 https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u
 
-Nota 1: Incluir en la entrega la dirección (link) de la wiki donde registraron lo solicitado en esta tarea con las actividades realizadas dentro de las fechas establecidas
-
-Nota 2: Padlet
-
-Resultados de análisis Grupo X: https://uniandes.padlet.org/miadvirtualmde/ow6uu0ce6b6r0z4
-
-Contraseña: Diríjase a las instrucciones del curso para ver la contraseña
-
-Criterios de evaluación
-
-**Entregable 1. En la adaptación del tablero de control y el análisis OLAP, se revisará la correctitud al actualizar la fuente de datos para que sea la base de datos creada en la tarea de ETL incremental y el acceso a esos datos en el análisis.**
-
-**Entregable 2. A nivel del nuevo análisis se verificará**
-La completitud del análisis construido
-La facilidad de uso y la correctitud del proceso seguido para el desarrollo del mismo. Si es un análisis OLAP, se validará la coherencia entre el cubo OLAP y el esquema estrella existente en la base de datos.
-La claridad del aporte que da el análisis a la organización.
-
-**Entregable 3. Se revisará la existencia, la claridad de los comentarios y la completitud de la evaluación cualitativa realizada al análisis de otro estudiante.**
