@@ -97,14 +97,13 @@ Esto conllevaría a beneficios comerciales y económicos para el desarrollo de u
 Retroalimentación al grupo 10:
 
 (40%) Claridad de los análisis realizados:
-
 El tablero de control cumple con los requerimientos sobre el manejo de historia, mostrando los cambios en la infraestructura de longitud y ancho de pista en los aeropuertos a través del tiempo. Falto el atributo "tipo" de uso de los aeropuertos, el cual cambia con el tiempo y podría tener relación con el actor beneficiario. Los filtros son adecuados para el análisis por la organización propuesta. No hay información del origen o destino de los vuelos.
 
 (30%) Relevancia de los actores beneficiados con los análisis:
-El actor propuesto es una aerolínea, el cual es relevante.
+El actor propuesto es una aerolínea, el cual sería beneficiado por este tipo de análisis dados las medias y atributos seleccionados.
 
 (30%) Claridad y utilidad de las acciones o decisiones que pueden tomar esos actores con el análisis propuesto:
-Es clara y útil la información, decidir la cantidad y tipo de avión, según ocupación, el aprovechamiento de los vuelos y su relación con los cambios de infraestructura. 
+Es clara y útil la información, decidir la cantidad y tipo de avión según: ocupación, el aprovechamiento de los vuelos y su relación con los cambios de infraestructura. 
 
 Parte 2. Evidencia de la evaluación a otro estudiante, dejada en el padlet "Resultados de análisis Grupo X" respectivo para esta actividad. La evaluación debe incluir comentarios y una valoración cualitativa del trabajo en términos de regular, bueno, excelente utilizando como base los criterios descritos en el parte anterior.
 
