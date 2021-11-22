@@ -107,8 +107,7 @@ El tablero de control cumple con los requerimientos sobre el manejo de historia,
 El actor propuesto es una aerolínea, el cual sería beneficiado por este tipo de análisis dados las medias y atributos seleccionados.
 
 (30%) Claridad y utilidad de las acciones o decisiones que pueden tomar esos actores con el análisis propuesto:
-Es clara y útil la información, decidir la cantidad y tipo de avión según: ocupación, el aprovechamiento de los vuelos y su relación con los cambios de infraestructura. 
-
+Es clara y útil la información, decidir la cantidad y tipo de avión según: ocupación, el aprovechamiento de los vuelos y su relación con los cambios de infraestructura. Se recomienda incluir acciones a futuro que podrían tomar los actores sobre los análisis derivados del tablero de control.
 
 **Parte 2. Evidencia de la evaluación a otro estudiante, dejada en el padlet "Resultados de análisis Grupo X" respectivo para esta actividad. La evaluación debe incluir comentarios y una valoración cualitativa del trabajo en términos de regular, bueno, excelente utilizando como base los criterios descritos en el parte anterior.**
 
