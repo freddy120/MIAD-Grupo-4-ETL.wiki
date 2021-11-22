@@ -116,3 +116,14 @@ De acuerdo con los criterios anteriores, se le otorgó una calificación de Buen
 La retroalimentación se registró en el [padlet](https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u) en la sección "Resultados de análisis Grupo D" bajo la publicación realizada por el Grupo 10 como se muestra a continuación:
 
 ![retroalimentación](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/Retroalimentaci%C3%B3n.png)
+
+Calificación: Bueno
+
+(40%) Claridad de los análisis realizados:
+El tablero de control cumple con los requerimientos sobre el manejo de historia, mostrando los cambios en la infraestructura de longitud y ancho de pista en los aeropuertos a través del tiempo. Falto el atributo "tipo" de uso de los aeropuertos, el cual cambia con el tiempo y podría tener relación con el actor beneficiario. Los filtros son adecuados para el análisis por la organización propuesta. No hay información del origen o destino de los vuelos.
+
+(30%) Relevancia de los actores beneficiados con los análisis:
+El actor propuesto es una aerolínea, el cual sería beneficiado por este tipo de análisis dados las medias y atributos seleccionados.
+
+(30%) Claridad y utilidad de las acciones o decisiones que pueden tomar esos actores con el análisis propuesto:
+Es clara y útil la información, decidir la cantidad y tipo de avión según: ocupación, el aprovechamiento de los vuelos y su relación con los cambios de infraestructura. Se recomienda incluir acciones a futuro que podrían tomar los actores sobre los análisis derivados del tablero de control.
