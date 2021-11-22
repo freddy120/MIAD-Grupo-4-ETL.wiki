@@ -114,3 +114,5 @@ Es clara y útil la información, decidir la cantidad y tipo de avión según: o
 De acuerdo con los criterios anteriores, se le otorgó una calificación de Bueno al análisis del grupo 10. 
 
 La retroalimentación se registró en el [padlet](https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u) en la sección "Resultados de análisis Grupo D" bajo la publicación realizada por el Grupo 10 como se muestra a continuación:
+
+![retroalimentación](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/Retroalimentaci%C3%B3n.png)
