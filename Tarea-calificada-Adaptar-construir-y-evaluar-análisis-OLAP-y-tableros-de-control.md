@@ -98,19 +98,20 @@ Esto conllevaría a beneficios comerciales y económicos para el desarrollo de u
 
 **Parte 1. Evaluación cualitativa del nuevo análisis propuesto por otro estudiante, teniendo en cuenta los siguientes criterios:**
 
-Para este entregable del proyecto, se realizó la retroalimentación al grupo 10 y, de acuerdo con los criterios evaluados, se le otorgó una calificación de Bueno. 
+Para este entregable del proyecto, se realizó la retroalimentación al grupo 10, de acuerdo con los siguientes criterios evaluados:
 
-(40%) Claridad de los análisis realizados: El tablero de control cumple con los requerimientos sobre el manejo de historia mostrando efectivamente los cambios en la infraestructura en los aeropuertos a través del tiempo. Sin embargo, puede que una visualización de barras apiladas no sea adecuada para mostrar la relación entre las decisiones tomadas por la aerolínea y los vuelos (e indicadores seleccionados) ya que muestra el porcentaje que representa cada tipo de avión dentro del total de vuelos y no es concluyente sobre su relación pues un aumento en el porcentaje de un tipo de avión puede estar acompañado de una disminución de los vuelos (una base de cálculo más pequeña).
+(40%) Claridad de los análisis realizados:
+El tablero de control cumple con los requerimientos sobre el manejo de historia, mostrando los cambios en la infraestructura de longitud y ancho de pista en los aeropuertos a través del tiempo. Falto el atributo "tipo" de uso de los aeropuertos, el cual cambia con el tiempo y podría tener relación con el actor beneficiario. Los filtros son adecuados para el análisis por la organización propuesta. No hay información del origen o destino de los vuelos.
 
-(30%) Relevancia de los actores beneficiados con los análisis: 
+(30%) Relevancia de los actores beneficiados con los análisis:
+El actor propuesto es una aerolínea, el cual sería beneficiado por este tipo de análisis dados las medias y atributos seleccionados.
 
-(30%) Claridad y utilidad de las acciones o decisiones que pueden tomar esos actores con el análisis propuesto: 
+(30%) Claridad y utilidad de las acciones o decisiones que pueden tomar esos actores con el análisis propuesto:
+Es clara y útil la información, decidir la cantidad y tipo de avión según: ocupación, el aprovechamiento de los vuelos y su relación con los cambios de infraestructura. 
 
-
-En este análisis está dirigido a las aerolíneas y busca evidenciar cómo influyeron los cambios en infraestructura y las decisiones tomadas por la aerolínea a través de ese mismo periodo de tiempo a nivel de aviones en los indicadores de aprovechamiento de sillas, carga y ocupación de vuelos.
-
-Sin embargo, no es muy claro el mensaje del gráfico “vuelos por tipo” en forma de torta; se recomienda hacer uso de gráficos de barras o líneas para evidenciar el efecto del cambio en el tiempo del atributo “tipo de uso” de los aeropuertos en el número de vuelos.
 
 **Parte 2. Evidencia de la evaluación a otro estudiante, dejada en el padlet "Resultados de análisis Grupo X" respectivo para esta actividad. La evaluación debe incluir comentarios y una valoración cualitativa del trabajo en términos de regular, bueno, excelente utilizando como base los criterios descritos en el parte anterior.**
+
+De acuerdo con los criterios anteriores, se le otorgó una calificación de Bueno al análisis del grupo 10. 
 
 La retroalimentación se registró en el [padlet](https://uniandes.padlet.org/miadvirtualmde/n8xfi7ygws6ka5u) en la sección "Resultados de análisis Grupo D" bajo la publicación realizada por el Grupo 10 como se muestra a continuación:
