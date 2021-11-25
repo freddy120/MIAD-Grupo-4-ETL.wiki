@@ -16,9 +16,7 @@ El perfilamiento de datos de la fuente seleccionada, para integrar en esta entre
 
 ```
 Número de registros:  99
-
-Número de columnas:  9
-
+Número de columnas:  4
 Periodo de tiempo: 2016 - 2018.
 
 Exploración del Dataframe indicadores económicos Colombia
@@ -120,6 +118,88 @@ Completitud: no se encontraron valores faltantes.
 
 No hay datos duplicados ni inconsistentes.
 ```
+
+Resumen perfilamiento bases de datos etapa 3
+
+_VuelosEtapa3_
+Número de registros: 96346
+Número de columnas:  13
+Periodo de tiempo: 2010 - 2018.
+
+Exploración del Dataframe vuelosEtapa3
++----+---+------+-------+-----------+----------+-------+--------------------+------+------+--------------+---------+-----------+
+| ano|mes|origen|destino|tipo_equipo|tipo_vuelo|trafico|             empresa|vuelos|sillas|carga_ofrecida|pasajeros|carga_bordo|
++----+---+------+-------+-----------+----------+-------+--------------------+------+------+--------------+---------+-----------+
+|2016| 11|   BOG|    MDE|       R722|         R|      N|                 LAS|     3|     0|       72000.0|        0|    60146.0|
+|2014|  2|   EOH|    BGA|       JS32|         R|      N|AEROLINEA DE ANTI...|    45|   766|      112220.0|      439|      999.0|
+|2017|  4|   VDF|    EOH|       C210|         T|      N|        HELI JET SAS|    15|     0|           0.0|       60|        0.0|
+|2018| 12|   PEI|    EOH|       C303|         T|      N|        HELI JET SAS|     4|     0|           0.0|        3|        0.0|
+|2018| 12|   LMC|    BOG|       JS32|         T|      N|         SARPA S.A.S|     2|     0|           0.0|        3|        0.0|
+|2010|  3|   UIB|    GIR|       JS32|         T|      N|         SARPA S.A.S|     1|     0|           0.0|        4|        0.0|
+|2011|  7|   UIB|    CLO|       L410|         T|      N|                 TAC|     2|     0|           0.0|       23|       32.0|
+|2011|  8|   ACD|    LCE|       C206|         T|      I|           AVIOCESAR|     1|     0|           0.0|        2|       62.0|
+|2014| 10|   CZU|    MTR|       C206|         T|      N|           AVIOCESAR|    16|     0|           0.0|       29|     1239.0|
+|2010|  1|   CDG|    BOG|       A343|         R|      I|          AIR FRANCE|    31|  8432|      310000.0|     7203|   197552.0|
+|2013| 10|   COG|    EOH|       C303|         T|      N|          TACA S.A.S|     1|     0|           0.0|        3|        0.0|
+|2018| 12|   SVI|    NVA|       C206|         T|      N| LLANERA DE AVIACION|     1|     0|           0.0|        0|        0.0|
+|2015|  1|   MVI|    MVP|       C206|         T|      N|AEROLINEAS LLANER...|     1|     0|           0.0|        0|        0.0|
+|2011|  3|   BOG|    BGI|       B762|         R|      I|    TAMPA CARGO S.A.|     4|     0|      163295.0|        0|   129721.0|
+|2011|  7|   BOG|    SVI|       D328|         R|      N|SERVICIO AEREO A ...|     9|   288|        6750.0|      119|        0.0|
+|2010|  4|   VVC|    CRU|       C182|         T|      N|                TARI|     1|     0|           0.0|        2|       97.0|
+|2018|  3|   BOG|    VGP|       B190|         T|      N|             HELICOL|     2|     0|           0.0|       10|        0.0|
+|2017|  1|   PCR|    VVC|       PA34|         T|      N|                SAER|     1|     0|           0.0|        2|      500.0|
+|2012|  3|   CUC|    MDE|       C414|         T|      N|AEROLINEAS ALAS D...|     2|     0|           0.0|        4|        0.0|
+|2014|  1|   EJA|    PCR|       B190|         T|      N|                 TAC|     1|     0|           0.0|        7|      318.0|
++----+---+------+-------+-----------+----------+-------+--------------------+------+------+--------------+---------+-----------+
+only showing top 20 rows
+
+Valores faltantes por columna
++---+---+------+-------+-----------+----------+-------+-------+------+------+--------------+---------+-----------+
+|ano|mes|origen|destino|tipo_equipo|tipo_vuelo|trafico|empresa|vuelos|sillas|carga_ofrecida|pasajeros|carga_bordo|
++---+---+------+-------+-----------+----------+-------+-------+------+------+--------------+---------+-----------+
+|  0|  0|     0|      0|          0|         0|      0|      0|     0|     0|             0|        0|          2|
++---+---+------+-------+-----------+----------+-------+-------+------+------+--------------+---------+-----------+
+
+
+_Aeropuertos del mundo_
+Número de registros:  9300
+Número de columnas:  8
+Periodo de tiempo: no
+
+Exploración del Dataframe internacional
++----+----+--------------------+--------------+----------------+-------+-------+--------+
+|icao|iata|              nombre|        ciudad|            pais|altitud|latitud|longitud|
++----+----+--------------------+--------------+----------------+-------+-------+--------+
+|AYGA| GKA|              GOROKA|        GOROKA|Papua New Guinea|   1610|     -6|     145|
+|AYLA| LAE|                null|           LAE|Papua New Guinea|   null|      0|       0|
+|AYMD| MAG|              MADANG|        MADANG|Papua New Guinea|      7|     -5|     145|
+|AYMH| HGU|         MOUNT HAGEN|   MOUNT HAGEN|Papua New Guinea|   1643|     -5|     144|
+|AYNZ| LAE|                DZAB|          DZAB|Papua New Guinea|     73|     -6|     146|
+|AYPY| POM|PORT MORESBY JACK...|  PORT MORESBY|Papua New Guinea|     45|     -9|     147|
+|AYRB| RAB|                null|        RABAUL|Papua New Guinea|   null|      0|       0|
+|AYWK| WWK|     WEWAK INTERTIOL|         WEWAK|Papua New Guinea|      6|     -3|     143|
+|BGAM|null|                null|  ANGMAGSSALIK|       Greenland|   null|      0|       0|
+|BGAS|null|                null|      ANGISSOQ|       Greenland|   null|      0|       0|
+|BGAT|null|                null|      APUTITEQ|       Greenland|   null|      0|       0|
+|BGBW| UAK|            RSARSUAQ|    RSSARSSUAQ|       Greenland|     35|     61|     -45|
+|BGCH| JCH|                null|CHRISTIANSHAAB|       Greenland|   null|      0|       0|
+|BGCO|null|NERLERIT IAT CONS...|  NERLERIT IAT|       Greenland|     14|     70|     -22|
+|BGDB|null|                null|      DANEBORG|       Greenland|   null|      0|       0|
+|BGDH|null|                null|  DANMARKSHAVN|       Greenland|   null|      0|       0|
+|BGDU|null|                null|        DUNDAS|       Greenland|   null|      0|       0|
+|BGEM| JEG|                null|   EGEDESMINDE|       Greenland|   null|      0|       0|
+|BGFD|null|                null|  FREDERIKSDAL|       Greenland|   null|      0|       0|
+|BGFH| JFR|                null| FREDERIKSHAAB|       Greenland|   null|      0|       0|
++----+----+--------------------+--------------+----------------+-------+-------+--------+
+only showing top 20 rows
+
+Valores faltantes por columna
++----+----+------+------+----+-------+-------+--------+
+|icao|iata|nombre|ciudad|pais|altitud|latitud|longitud|
++----+----+------+------+----+-------+-------+--------+
+|   0|5738|  5105|     0|   0|   5135|      0|       0|
++----+----+------+------+----+-------+-------+--------+
+
 
 **Entregable2. Modelo dimensional y proceso ETL.**
 
