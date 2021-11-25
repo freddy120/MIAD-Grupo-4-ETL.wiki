@@ -10,6 +10,16 @@ Revisar los repositorios propuestos y otros similares para identificar tres nuev
 
 Las fuentes candidatas analizadas con una descripción corta de las mismas que incluye el proveedor de la fuente, el potencial que ven para la organización al utilizarla y las características generales de la fuente: volumen de datos -filas y columnas-, frecuencia de generación, confiabilidad de la información suministrada.
 
+1. Base de datos fumigación:
+
+2. 
+
+3. Base de datos indicadores económicos del DANE. 
+- Fuente: Departamento Administrativo Nacional de Estadística.
+- Potencial: la relación de la información del transporte aéreo, con centros poblados y estadísticas de comercio exterior de Colombia, exportaciones y PIB por departamento. Productores de un centro poblado tendrían información sobre cantidad, capacidad de vuelos y datos económicos de exportaciones con lo cual podrían organizar su logística. 
+- Volumen: 99 filas y 4 columnas.
+- Confiabilidad: si, es la entidad responsable de la planeación, levantamiento, procesamiento, análisis y difusión de las estadísticas oficiales de Colombia.
+
 **Parte2**
 
 El perfilamiento de datos de la fuente seleccionada, para integrar en esta entrega, dentro de las fuentes candidatas. A nivel del perfilamiento de datos recuerde incluir el número de registros del archivo o tabla a integrar y el periodo de tiempo que reportan los datos. Para cada campo de la fuente, incluir una descripción en texto y estadísticas del mismo. En el caso de columnas numéricas, debe incluir el valor mínimo, máximo, media, mediana, desviación estándar y valores faltantes. En el caso de las columnas categóricas, debe indicar el número de categorías y de valores faltantes y, por cada categoría, el número de registros. Se recomienda incluir histogramas para describir mejor las variables entregadas. Adicionalmente, a nivel de calidad de datos, debe incluir análisis de datos faltantes, datos duplicados, datos inconsistentes. Recuerde acompañar las imágenes de texto explicativo sobre las mismas.
@@ -163,6 +173,8 @@ Valores faltantes por columna
 +---+---+------+-------+-----------+----------+-------+-------+------+------+--------------+---------+-----------+
 |  0|  0|     0|      0|          0|         0|      0|      0|     0|     0|             0|        0|          2|
 +---+---+------+-------+-----------+----------+-------+-------+------+------+--------------+---------+-----------+
+
+Se encontraron múltiples valores 0 en sillas, carga ofrecida y carga bordo, para aclarar con la organización.
 ```
 _aeropuertosEtapa3_
 ```
@@ -247,6 +259,41 @@ Valores faltantes por columna
 +----+----+------+------+----+-------+-------+--------+
 |   0|5738|  5105|     0|   0|   5135|      0|       0|
 +----+----+------+------+----+-------+-------+--------+
+```
+_cobertura_
+
+```
+Número de registros: 7879
+Número de columnas:  14
+Periodo de tiempo: no
+Valores nulos: 0
+
+Exploración del Dataframe cobertura
++---------------------+---------------------+----------+-------------+---------+---------+-----------+--------+-----------+--------+-----------+-------------+---------------+--------------+
+|Codigo Centro Poblado|Nombre centro poblado|Aeropuerto|Distancia(Km)|Cobertura|Aerodromo|D_Aerodromo|Regional| D_Regional|Nacional| D_Nacional|Internacional|D_Internacional|Tipo_Cobertura|
++---------------------+---------------------+----------+-------------+---------+---------+-----------+--------+-----------+--------+-----------+-------------+---------------+--------------+
+|              5001000|             MEDELL�N|       EOH|   3.07967291|     true|      7IC|52.67179641|     URR|62.45094172|     EOH| 3.07967291|          MDE|    19.78362876| Internacional|
+|              5001001|             PALMITAS|       EOH|  17.55454828|     true|      7FX|61.18342718|     URR|49.85921309|     EOH|17.55454828|          MDE|    35.59064494| Internacional|
+|              5001004|          SANTA ELENA|       EOH|  9.853178054|     true|      7IC|49.77671062|     URR|71.82711814|     EOH|9.853178054|          MDE|    10.06900685| Internacional|
+|              5001009|            ALTAVISTA|       EOH|   4.22878985|     true|      7IC|50.07859843|     URR|57.80080211|     EOH| 4.22878985|          MDE|    23.64064374| Internacional|
+|              5001010|          AGUAS FR�AS|       EOH|  5.142963621|     true|      7IC|51.18130596|     URR|56.86918776|     EOH|5.142963621|          MDE|    24.65814658| Internacional|
+|              5001012|              LA LOMA|       EOH|  6.929234482|     true|      7IC|55.16639267|     URR|56.86609006|     EOH|6.929234482|          MDE|    25.63416744| Internacional|
+|              5001013| SAN JOS� DEL MANZ...|       EOH|  2.991441417|     true|      7IC|48.10432543|     URR|59.86055268|     EOH|2.991441417|          MDE|    21.53220268| Internacional|
+|              5001014|         BARRO BLANCO|       MDE|  9.910324403|     true|      7IC|53.18550201|     URR|74.03188967|     EOH|  12.585498|          MDE|    9.910324403| Internacional|
+|              5001015|             EL CERRO|       MDE|  8.601925315|     true|      7IC|49.23270972|     URR|73.16763075|     EOH|11.17167788|          MDE|    8.601925315| Internacional|
+|              5001017|             EL PATIO|       EOH|  9.264282146|     true|      7IC|56.33188972|     URR|54.41159201|     EOH|9.264282146|          MDE|     28.1894788| Internacional|
+|              5001018|            EL PLACER|       MDE|  10.23760532|     true|      7IC|51.63102128|     URR|72.51160452|     EOH|10.77567868|          MDE|    10.23760532| Internacional|
+|              5001019|              EL PLAN|       EOH|  8.159628053|     true|      7IC|  48.814953|     URR|70.15342422|     EOH|8.159628053|          MDE|    11.43671949| Internacional|
+|              5001022|             LA ALDEA|       EOH|  18.46221857|     true|      7FX|62.27057162|     URR|48.40788781|     EOH|18.46221857|          MDE|    36.77572597| Internacional|
+|              5001023|          LA CUCHILLA|       EOH|   10.7159813|     true|      7IC|58.09252237|     URR|53.99225101|     EOH| 10.7159813|          MDE|    29.24587185| Internacional|
+|              5001025|             LA PALMA|       EOH|  8.682349617|     true|      7IC|  55.810063|     URR|54.79716942|     EOH|8.682349617|          MDE|    27.67066574| Internacional|
+|              5001027|           LAS PLAYAS|       EOH|  9.650026624|     true|      7IC|57.04593468|     URR| 54.5407788|     EOH|9.650026624|          MDE|    28.34937478| Internacional|
+|              5001029|         PIEDRA GORDA|       EOH|  10.31996853|     true|      7IC|52.59741005|     URR|71.77700224|     EOH|10.31996853|          MDE|    11.41667834| Internacional|
+|              5001031|            POTRERITO|       EOH|  9.520142272|     true|      7IC|46.10494664|     URR|54.68569704|     EOH|9.520142272|          MDE|    27.15307881| Internacional|
+|              5001032|            TRAVES�AS|       EOH|  9.426007658|     true|      7IC|57.27457639|     URR|55.19825594|     EOH|9.426007658|          MDE|    27.88639261| Internacional|
+|              5001033|              URQUITA|       EOH|  20.61234749|     true|      7FX|60.16085427|     URR|48.78910902|     EOH|20.61234749|          MDE|    38.28789968| Internacional|
++---------------------+---------------------+----------+-------------+---------+---------+-----------+--------+-----------+--------+-----------+-------------+---------------+--------------+
+only showing top 20 rows
 ```
 
 **Entregable2. Modelo dimensional y proceso ETL.**
