@@ -14,6 +14,9 @@ Las fuentes candidatas analizadas con una descripción corta de las mismas que i
 
 El perfilamiento de datos de la fuente seleccionada, para integrar en esta entrega, dentro de las fuentes candidatas. A nivel del perfilamiento de datos recuerde incluir el número de registros del archivo o tabla a integrar y el periodo de tiempo que reportan los datos. Para cada campo de la fuente, incluir una descripción en texto y estadísticas del mismo. En el caso de columnas numéricas, debe incluir el valor mínimo, máximo, media, mediana, desviación estándar y valores faltantes. En el caso de las columnas categóricas, debe indicar el número de categorías y de valores faltantes y, por cada categoría, el número de registros. Se recomienda incluir histogramas para describir mejor las variables entregadas. Adicionalmente, a nivel de calidad de datos, debe incluir análisis de datos faltantes, datos duplicados, datos inconsistentes. Recuerde acompañar las imágenes de texto explicativo sobre las mismas.
 
+
+_Nueva base de datos: indicadores económicos Colombia del DANE_
+
 ```
 Número de registros:  99
 Número de columnas:  4
@@ -119,9 +122,10 @@ Completitud: no se encontraron valores faltantes.
 No hay datos duplicados ni inconsistentes.
 ```
 
-Resumen perfilamiento bases de datos etapa 3
+**Resumen perfilamiento bases de datos etapa 3**
 
 _VuelosEtapa3_
+```
 Número de registros: 96346
 Número de columnas:  13
 Periodo de tiempo: 2010 - 2018.
@@ -159,9 +163,10 @@ Valores faltantes por columna
 +---+---+------+-------+-----------+----------+-------+-------+------+------+--------------+---------+-----------+
 |  0|  0|     0|      0|          0|         0|      0|      0|     0|     0|             0|        0|          2|
 +---+---+------+-------+-----------+----------+-------+-------+------+------+--------------+---------+-----------+
-
+```
 
 _Aeropuertos del mundo_
+```
 Número de registros:  9300
 Número de columnas:  8
 Periodo de tiempo: no
@@ -199,7 +204,7 @@ Valores faltantes por columna
 +----+----+------+------+----+-------+-------+--------+
 |   0|5738|  5105|     0|   0|   5135|      0|       0|
 +----+----+------+------+----+-------+-------+--------+
-
+```
 
 **Entregable2. Modelo dimensional y proceso ETL.**
 
