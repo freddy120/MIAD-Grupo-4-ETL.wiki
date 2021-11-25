@@ -15,54 +15,53 @@ Las fuentes candidatas analizadas con una descripción corta de las mismas que i
 El perfilamiento de datos de la fuente seleccionada, para integrar en esta entrega, dentro de las fuentes candidatas. A nivel del perfilamiento de datos recuerde incluir el número de registros del archivo o tabla a integrar y el periodo de tiempo que reportan los datos. Para cada campo de la fuente, incluir una descripción en texto y estadísticas del mismo. En el caso de columnas numéricas, debe incluir el valor mínimo, máximo, media, mediana, desviación estándar y valores faltantes. En el caso de las columnas categóricas, debe indicar el número de categorías y de valores faltantes y, por cada categoría, el número de registros. Se recomienda incluir histogramas para describir mejor las variables entregadas. Adicionalmente, a nivel de calidad de datos, debe incluir análisis de datos faltantes, datos duplicados, datos inconsistentes. Recuerde acompañar las imágenes de texto explicativo sobre las mismas.
 
 ```
-Número de registros:  966
+Número de registros:  99
 
 Número de columnas:  9
 
-Periodo de tiempo:
+Periodo de tiempo: 2016 - 2018.
 
-Exploración del Dataframe migracion colombia
-+------+--------------------+-----------+---------------+--------------+------+---------+--------+------------------------------+
-| fecha|categoria_migratoria|total_aereo|masculino_aereo|femenino_aereo| total|masculino|femenino|participacion_transporte_aereo|
-+------+--------------------+-----------+---------------+--------------+------+---------+--------+------------------------------+
-|14-Jan|             Turismo|      77930|          42867|         35063|103512|    56939|   46573|                          0.75|
-|14-Jan|  Visitante Temporal|      17465|          13608|          3857| 23198|    18075|    5123|                          0.75|
-|14-Jan|          Tripulante|       5240|           3351|          1889|  6960|     4451|    2509|                          0.75|
-|14-Jan| Temporal Trabajador|       9096|           5999|          3097| 12082|     7968|    4114|                          0.75|
-|14-Jan|           Residente|       3787|           2224|          1563|  5030|     2954|    2076|                          0.75|
-|14-Jan|Preferencial Dipl...|        902|            539|           363|  1198|      716|     482|                          0.75|
-|14-Jan|            Negocios|        740|            647|            93|   983|      859|     124|                          0.75|
-|14-Jan|   Temporal Especial|       1445|            827|           618|  1920|     1099|     821|                          0.75|
-|14-Jan|Temporal C�nyuge ...|       1321|            864|           458|  1755|     1147|     608|                          0.75|
-|14-Jan|            Cortes�a|       1008|            666|           343|  1339|      884|     455|                          0.75|
-|14-Jan|Preferencial Oficial|        260|            190|            71|   346|      252|      94|                          0.75|
-|14-Jan|Preferencial de S...|        653|            383|           270|   868|      509|     359|                          0.75|
-|14-Jan| Temporal Estudiante|       1494|            720|           774|  1985|      957|    1028|                          0.75|
-|14-Jan|   Visitante T_cnico|        168|            157|            11|   223|      209|      14|                          0.75|
-|14-Jan|  Temporal Religioso|        332|            174|           158|   441|      231|     210|                          0.75|
-|14-Jan|Temporal Refugio-...|          2|              1|             2|     3|        1|       2|                          0.75|
-|14-Jan|     Sin especificar|         50|             28|            22|    66|       37|      29|                          0.75|
-|14-Feb|          Tripulante|       5382|           3473|          1909|  6492|     4189|    2303|                          0.83|
-|14-Feb|            Cortes�a|       1067|            745|           322|  1287|      899|     388|                          0.83|
-|14-Feb|            Negocios|        631|            560|            70|   761|      676|      85|                          0.83|
-+------+--------------------+-----------+---------------+--------------+------+---------+--------+------------------------------+
-only showing top 20 rows                      
+Exploración del Dataframe indicadores económicos Colombia
++------------+----+-------------+----------+
+|departamento| a�o|exportaciones|       PIB|
++------------+----+-------------+----------+
+|    Amazonas|2016|         0.00|    613.63|
+|    Amazonas|2017|        54.19|    629.74|
+|    Amazonas|2018|         0.00|    648.35|
+|   Antioquia|2016|26,745,235.79|119,046.38|
+|   Antioquia|2017|28,788,904.26|120,973.27|
+|   Antioquia|2018|28,957,095.84|125,172.96|
+|      Arauca|2016|       754.05|  4,271.82|
+|      Arauca|2017|     2,824.82|  4,167.63|
+|      Arauca|2018|     1,560.38|  4,293.33|
+|   Atl�ntico|2016| 8,631,901.35| 36,347.38|
+|   Atl�ntico|2017| 8,207,473.61| 36,779.30|
+|   Atl�ntico|2018| 8,996,485.00| 37,609.65|
+|Bogot�, D.C.|2016|15,706,794.49|210,682.97|
+|Bogot�, D.C.|2017|15,792,793.45|214,483.69|
+|Bogot�, D.C.|2018|16,799,016.71|221,651.99|
+|     Bol�var|2016| 7,543,752.13| 29,284.66|
+|     Bol�var|2017| 8,971,448.70| 30,271.19|
+|     Bol�var|2018|10,625,451.67| 30,804.09|
+|      Boyac�|2016| 1,699,231.32| 22,341.24|
+|      Boyac�|2017| 2,929,989.67| 22,574.44|
++------------+----+-------------+----------+               
 ```
 
 ```
 Resumen de las columnas númericas
-+-------+------------------+-----------------+------------------+------------------+------------------+------------------+------------------------------+
-|summary|       total_aereo|  masculino_aereo|    femenino_aereo|             total|         masculino|          femenino|participacion_transporte_aereo|
-+-------+------------------+-----------------+------------------+------------------+------------------+------------------+------------------------------+
-|  count|               966|              966|               966|               966|               966|               966|                           966|
-|   mean| 9417.648033126294|5573.625258799172| 3844.036231884058|10851.526915113871| 6421.596273291925| 4429.930641821946|            0.8697204968944139|
-| stddev|30281.477024474254|16661.90079492248|13734.768556297513| 34966.86461772933|19232.250625951867|15866.912585281581|           0.04124518542053827|
-|    min|                 0|                0|                 0|                 0|                 0|                 0|                          0.75|
-|    25%|               210|              160|                59|               245|               191|                67|                          0.84|
-|    50%|               698|              516|               248|               827|               577|               284|                          0.87|
-|    75%|              3215|             2128|              1029|              3620|              2451|              1197|                          0.89|
-|    max|            247084|           133137|            113947|            303390|            163477|            139913|                          0.95|
-+-------+------------------+-----------------+------------------+------------------+------------------+------------------+------------------------------+
++-------+----------------+------------------+
+|summary|   exportaciones|               PIB|
++-------+----------------+------------------+
+|  count|              99|                99|
+|   mean|        282.6425|481.78266666666667|
+| stddev|296.935755711568| 183.1677676521354|
+|    min|            0.00|          1,304.80|
+|    25%|            0.52|            304.26|
+|    50%|           78.43|            541.27|
+|    75%|          587.67|            648.35|
+|    max|      941,712.87|         84,172.28|
++-------+----------------+------------------+
 ```
 
 ```
