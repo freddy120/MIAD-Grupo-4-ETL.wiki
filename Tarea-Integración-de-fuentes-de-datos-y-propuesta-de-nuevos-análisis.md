@@ -168,7 +168,7 @@ _aeropuertosEtapa3_
 ```
 Número de registros: 1461
 Número de columnas:  23
-Periodo de tiempo: 2010 - 2018.
+Periodo de tiempo construidos: 1957- 2015. No hay información del periodo 2015 - 2018 como se indica en el suministro.
 
 Exploración del Dataframe aeropuertosEtapa3
 +-----+----+--------------------+-------------------+------------+---------+-------+--------+--------------------+--------------------+--------------+-----------+------+---------+----------+------------------+--------------+-----+----------+--------------------+----------------+-------------+----+
@@ -204,6 +204,8 @@ Valores faltantes por columna
 +-----+----+------+---------+------------+---------+-------+--------+-----------+----------+--------------+-----------+----+---------+----------+------------------+--------------+-----+----+--------------------+----------------+-------------+---+
 |    0|1138|     0|        0|           0|        0|      0|       0|         10|         0|             0|          0| 238|        0|        19|                 0|          1083|    0|   0|                   0|               0|            0|  0|
 +-----+----+------+---------+------------+---------+-------+--------+-----------+----------+--------------+-----------+----+---------+----------+------------------+--------------+-----+----+--------------------+----------------+-------------+---+
+
+Correctitud: se encontraron 11 aeropuertos con valores de 0 en la longitud_pista y 71 con valores de 0 en el ancho_pista. Los años de construcción corresponden al requerimiento, sin embargo, se encontraron fechas de vuelos para algunos aeropuertos que son anteriores a sus fechas de construcción.
 ```
 
 _Aeropuertos del mundo_
