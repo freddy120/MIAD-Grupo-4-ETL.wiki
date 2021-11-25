@@ -17,6 +17,8 @@ El perfilamiento de datos de la fuente seleccionada, para integrar en esta entre
 ```
 Número de registros:  966
 
+Periodo de tiempo:
+
 Exploración del Dataframe migracion colombia
 
 +------+--------------------+-----------+---------------+--------------+------+---------+-------+------------------------------+
@@ -44,15 +46,45 @@ Exploración del Dataframe migracion colombia
 |14-Feb|            Negocios|        631|            560|            70|   761|      676|     85|                           83%|
 +------+--------------------+-----------+---------------+--------------+------+---------+-------+------------------------------+
 only showing top 20 rows
-````
+```
 
+```
+Resumen de las columnas númericas
++-------+------------------+-----------------+------------------+------------------+------------------+------------------+
+|summary|       total_aereo|  masculino_aereo|    femenino_aereo|             total|         masculino|          femenino|
++-------+------------------+-----------------+------------------+------------------+------------------+------------------+
+|  count|               966|              966|               966|               966|               966|               966|
+|   mean| 9417.648033126294|5573.625258799172| 3844.036231884058|10851.526915113871| 6421.596273291925| 4429.930641821946|
+| stddev|30281.477024474254|16661.90079492248|13734.768556297513| 34966.86461772933|19232.250625951867|15866.912585281581|
+|    min|                 0|                0|                 0|                 0|                 0|                 0|
+|    25%|               210|              160|                59|               245|               191|                67|
+|    50%|               698|              516|               248|               827|               577|               284|
+|    75%|              3215|             2128|              1029|              3620|              2451|              1197|
+|    max|            247084|           133137|            113947|            303390|            163477|            139913|
++-------+------------------+-----------------+------------------+------------------+------------------+------------------+
+```
+
+```
+Valores faltantes por columna
++-----+--------------------+-----------+---------------+--------------+-----+---------+--------+------------------------------+
+|fecha|categoria_migratoria|total_aereo|masculino_aereo|femenino_aereo|total|masculino|femenino|participacion_transporte_aereo|
++-----+--------------------+-----------+---------------+--------------+-----+---------+--------+------------------------------+
+|    0|                   0|          0|              0|             0|    0|        0|       0|                             0|
++-----+--------------------+-----------+---------------+--------------+-----+---------+--------+------------------------------+
+```
 
 **Entregable2. Modelo dimensional y proceso ETL.**
 
 Realizar los ajustes que considere necesarios para incluir la nueva fuente de datos, al modelo multidimensional propuesto originalmente y justificar sus decisiones.
-Parte1. La imagen de la nueva versión del modelo dimensional propuesto, la descripción de los elementos nuevos del mismo, los scripts de creación de las tablas si cambiaron.
-Parte2. El código asociado al proceso ETL que toma los datos de la nueva fuente a incorporar.
-Parte3. El resultado del estado final de la base de datos, con estadísticas sobre filas y columnas de las dimensiones y tablas de hecho y, con ejemplos de los registros insertados en las dimensiones y tablas de hecho que cambiaron por la incorporación de la nueva fuente de datos.
+
+Parte1. 
+La imagen de la nueva versión del modelo dimensional propuesto, la descripción de los elementos nuevos del mismo, los scripts de creación de las tablas si cambiaron.
+
+Parte2. 
+El código asociado al proceso ETL que toma los datos de la nueva fuente a incorporar.
+
+Parte3. 
+El resultado del estado final de la base de datos, con estadísticas sobre filas y columnas de las dimensiones y tablas de hecho y, con ejemplos de los registros insertados en las dimensiones y tablas de hecho que cambiaron por la incorporación de la nueva fuente de datos.
 
 **Entregable3. Documentación de nuevos análisis.**
 
