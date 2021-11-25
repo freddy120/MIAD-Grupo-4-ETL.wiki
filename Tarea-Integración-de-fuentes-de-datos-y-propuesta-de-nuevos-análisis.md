@@ -23,29 +23,31 @@ Periodo de tiempo: 2016 - 2018.
 
 Exploración del Dataframe indicadores económicos Colombia
 +------------+----+-------------+----------+
-|departamento| a�o|exportaciones|       PIB|
+|departamento| ano|exportaciones|       PIB|
 +------------+----+-------------+----------+
-|    Amazonas|2016|         0.00|    613.63|
+|    Amazonas|2016|            0|    613.63|
 |    Amazonas|2017|        54.19|    629.74|
-|    Amazonas|2018|         0.00|    648.35|
+|    Amazonas|2018|            0|    648.35|
 |   Antioquia|2016|26,745,235.79|119,046.38|
 |   Antioquia|2017|28,788,904.26|120,973.27|
 |   Antioquia|2018|28,957,095.84|125,172.96|
 |      Arauca|2016|       754.05|  4,271.82|
 |      Arauca|2017|     2,824.82|  4,167.63|
 |      Arauca|2018|     1,560.38|  4,293.33|
-|   Atl�ntico|2016| 8,631,901.35| 36,347.38|
-|   Atl�ntico|2017| 8,207,473.61| 36,779.30|
-|   Atl�ntico|2018| 8,996,485.00| 37,609.65|
-|Bogot�, D.C.|2016|15,706,794.49|210,682.97|
-|Bogot�, D.C.|2017|15,792,793.45|214,483.69|
-|Bogot�, D.C.|2018|16,799,016.71|221,651.99|
-|     Bol�var|2016| 7,543,752.13| 29,284.66|
-|     Bol�var|2017| 8,971,448.70| 30,271.19|
-|     Bol�var|2018|10,625,451.67| 30,804.09|
-|      Boyac�|2016| 1,699,231.32| 22,341.24|
-|      Boyac�|2017| 2,929,989.67| 22,574.44|
-+------------+----+-------------+----------+               
+|   Atlantico|2016| 8,631,901.35| 36,347.38|
+|   Atlantico|2017| 8,207,473.61| 36,779.30|
+|   Atlantico|2018| 8,996,485.00| 37,609.65|
+|Bogota, D.C.|2016|15,706,794.49|210,682.97|
+|Bogota, D.C.|2017|15,792,793.45|214,483.69|
+|Bogota, D.C.|2018|16,799,016.71|221,651.99|
+|     Bolivar|2016| 7,543,752.13| 29,284.66|
+|     Bolivar|2017| 8,971,448.70| 30,271.19|
+|     Bolivar|2018|10,625,451.67| 30,804.09|
+|      Boyaca|2016| 1,699,231.32| 22,341.24|
+|      Boyaca|2017| 2,929,989.67| 22,574.44|
++------------+----+-------------+----------+
+only showing top 20 rows
+exportaciones: Millones de dólares, sin petróleo y derivados.   
 ```
 
 ```
@@ -65,42 +67,52 @@ Resumen de las columnas númericas
 ```
 
 ```
-Resumen de las columnas categóricas
+Resumen de las columnas catagóricas
 Número de registros por columna
-categoria_migratoria count 966
-+--------------------+-----+
-|categoria_migratoria|count|
-+--------------------+-----+
-|   Temporal Especial|   48|
-|Temporal C�nyuge ...|   18|
-|                 S/E|   42|
-|      Visa Visitante|    1|
-|            Cortes�a|   48|
-|     Sin especificar|    1|
-|Preferencial Dipl...|   48|
-|            Tr�nsito|   44|
-|   Visitante T_cnico|   48|
-|     Sin Especificar|    5|
-|Preferencial de S...|   48|
-|            Negocios|   48|
-|        Ext Schengen|    2|
-|Temporal Refugio ...|   14|
-|Vacaciones y Trabajo|   28|
-|  Visitante Temporal|   48|
-|Temporal Refugio-...|   30|
-|           Residente|   48|
-|Preferencial Oficial|   48|
-|Temporal Resident...|   30|
-+--------------------+-----+
+departamento
++------------------+-----+
+|      departamento|count|
++------------------+-----+
+|        San Andres|    3|
+|      Cundinamarca|    3|
+|         Antioquia|    3|
+|Norte de Santander|    3|
+|         Santander|    3|
+|          Casanare|    3|
+|             Choco|    3|
+|             Huila|    3|
+|            Vaupes|    3|
+|         Magdalena|    3|
+|   Valle del Cauca|    3|
+|         Risaralda|    3|
+|             Sucre|    3|
+|        La Guajira|    3|
+|            Tolima|    3|
+|          Guaviare|    3|
+|           Vichada|    3|
+|             Cauca|    3|
+|           Quindio|    3|
+|              Meta|    3|
++------------------+-----+
+only showing top 20 rows
+
+ano
++----+-----+
+| ano|count|
++----+-----+
+|2018|   33|
+|2016|   33|
+|2017|   33|
++----+-----+
 ```
 
 ```
 Valores faltantes por columna
-+-----+--------------------+-----------+---------------+--------------+-----+---------+--------+------------------------------+
-|fecha|categoria_migratoria|total_aereo|masculino_aereo|femenino_aereo|total|masculino|femenino|participacion_transporte_aereo|
-+-----+--------------------+-----------+---------------+--------------+-----+---------+--------+------------------------------+
-|    0|                   0|          0|              0|             0|    0|        0|       0|                             0|
-+-----+--------------------+-----------+---------------+--------------+-----+---------+--------+------------------------------+
++------------+---+-------------+---+
+|departamento|ano|exportaciones|PIB|
++------------+---+-------------+---+
+|           0|  0|            0|  0|
++------------+---+-------------+---+
 ```
 
 ```
