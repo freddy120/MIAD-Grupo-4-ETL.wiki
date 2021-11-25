@@ -14,6 +14,39 @@ Las fuentes candidatas analizadas con una descripción corta de las mismas que i
 
 El perfilamiento de datos de la fuente seleccionada, para integrar en esta entrega, dentro de las fuentes candidatas. A nivel del perfilamiento de datos recuerde incluir el número de registros del archivo o tabla a integrar y el periodo de tiempo que reportan los datos. Para cada campo de la fuente, incluir una descripción en texto y estadísticas del mismo. En el caso de columnas numéricas, debe incluir el valor mínimo, máximo, media, mediana, desviación estándar y valores faltantes. En el caso de las columnas categóricas, debe indicar el número de categorías y de valores faltantes y, por cada categoría, el número de registros. Se recomienda incluir histogramas para describir mejor las variables entregadas. Adicionalmente, a nivel de calidad de datos, debe incluir análisis de datos faltantes, datos duplicados, datos inconsistentes. Recuerde acompañar las imágenes de texto explicativo sobre las mismas.
 
+```
+Número de registros:  966
+
+Exploración del Dataframe migracion colombia
+
++------+--------------------+-----------+---------------+--------------+------+---------+-------+------------------------------+
+| fecha|categoria_migratoria|total_aereo|masculino_aereo|femenino_aereo| total|masculino|femenio|participacion_transporte_aereo|
++------+--------------------+-----------+---------------+--------------+------+---------+-------+------------------------------+
+|14-Jan|             Turismo|      77930|          42867|         35063|103512|    56939|  46573|                           75%|
+|14-Jan|  Visitante Temporal|      17465|          13608|          3857| 23198|    18075|   5123|                           75%|
+|14-Jan|          Tripulante|       5240|           3351|          1889|  6960|     4451|   2509|                           75%|
+|14-Jan| Temporal Trabajador|       9096|           5999|          3097| 12082|     7968|   4114|                           75%|
+|14-Jan|           Residente|       3787|           2224|          1563|  5030|     2954|   2076|                           75%|
+|14-Jan|Preferencial Dipl...|        902|            539|           363|  1198|      716|    482|                           75%|
+|14-Jan|            Negocios|        740|            647|            93|   983|      859|    124|                           75%|
+|14-Jan|   Temporal Especial|       1445|            827|           618|  1920|     1099|    821|                           75%|
+|14-Jan|Temporal C�nyuge ...|       1321|            864|           458|  1755|     1147|    608|                           75%|
+|14-Jan|            Cortes�a|       1008|            666|           343|  1339|      884|    455|                           75%|
+|14-Jan|Preferencial Oficial|        260|            190|            71|   346|      252|     94|                           75%|
+|14-Jan|Preferencial de S...|        653|            383|           270|   868|      509|    359|                           75%|
+|14-Jan| Temporal Estudiante|       1494|            720|           774|  1985|      957|   1028|                           75%|
+|14-Jan|   Visitante T_cnico|        168|            157|            11|   223|      209|     14|                           75%|
+|14-Jan|  Temporal Religioso|        332|            174|           158|   441|      231|    210|                           75%|
+|14-Jan|Temporal Refugio-...|          2|              1|             2|     3|        1|      2|                           75%|
+|14-Jan|     Sin especificar|         50|             28|            22|    66|       37|     29|                           75%|
+|14-Feb|          Tripulante|       5382|           3473|          1909|  6492|     4189|   2303|                           83%|
+|14-Feb|            Cortes�a|       1067|            745|           322|  1287|      899|    388|                           83%|
+|14-Feb|            Negocios|        631|            560|            70|   761|      676|     85|                           83%|
++------+--------------------+-----------+---------------+--------------+------+---------+-------+------------------------------+
+only showing top 20 rows
+````
+
+
 **Entregable2. Modelo dimensional y proceso ETL.**
 
 Realizar los ajustes que considere necesarios para incluir la nueva fuente de datos, al modelo multidimensional propuesto originalmente y justificar sus decisiones.
