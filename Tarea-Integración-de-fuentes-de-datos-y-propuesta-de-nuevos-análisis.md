@@ -130,6 +130,8 @@ Valores faltantes por columna
 Completitud: no se encontraron valores faltantes.
 
 No hay datos duplicados ni inconsistentes.
+
+_falta_histograma_
 ```
 
 **Resumen perfilamiento bases de datos etapa 3**
