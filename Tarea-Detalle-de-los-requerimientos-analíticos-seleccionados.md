@@ -3,7 +3,9 @@ El grupo debe crear una sección en cualquiera de las wiki, en la cual incluya:
 **Entregable1.** La documentación de dos análisis (requerimientos analíticos) a proponer, utilizando la matriz de requerimientos de negocio. En la documentación deben incluir adicionalmente, el rol del tomador de decisión, las decisiones o acciones que puede tomar este actor con la información brindada en el análisis implementado y los impactos/beneficios que imaginan puede traer el análisis para la organización o rol identificado. Estos análisis deben incluir el uso de las nuevas fuentes de datos dadas por Infraestructura Visible.
 
 **Entregable2.** Mockups asociados a los análisis propuestos. Recuerden que los mockups son ejemplos de la visualización propuesta para los análisis.
+
 Parte1. La imagen de los mockups propuestos.
+
 Parte2. El registro de los mockups propuestos, en el padlet "Propuestas de proyecto Grupo X": (recuerde que debe utilizar el padlet del grupo asignado al principio del curso como valor X).
 
 **Entregable 3.** Avance de la implementación
