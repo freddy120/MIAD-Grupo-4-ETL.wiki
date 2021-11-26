@@ -539,6 +539,21 @@ Proponer y publicar la documentación de dos nuevos análisis a resolver usando 
 
 Adicionalmente, para cada uno de los dos análisis propuestos incluya un rol o cargo dentro de una organización que se beneficia del resultado del análisis, dos acciones o decisiones que puede tomar el rol/cargo definido, usando el resultado del análisis propuesto y los posibles beneficios para la organización.
 
+
+|Tema analítico|Análisis requeridos o inferidos|Categoría del análisis - Tablero de control, análisis OLAP|Procesos de negocio |Fuentes de datos y datos|
+|:----|:----|:----|:----|:----|
+|Comportamiento de vuelos y aeropuertos en Colombia|Visualizar por departamento la cantidad de carga saliente efectiva y desaprovechada, los principales destinos en el exterior y el porcentaje que representan las exportaciones en el total nacional a través del tiempo.|Tablero de control|Tráfico y capacidad aérea de carga| Aeropuertos, Vuelos histórico, Estadísticas económicas - exportaciones|
+|Comportamiento de vuelos y aeropuertos en Colombia |Visualizar por departamento la cantidad de carga entrante y saliente, características de infraestructura de los aeropuertos y niveles del PIB para un rango de fechas.|Tablero de control|Tráfico y capacidad aérea de carga| Aeropuertos, Vuelos histórico, Estadísticas económicas - PIB|
+
+El primer análisis que se refiere a la relación entre la cantidad de carga saliente, la carga desaprovechada, los principales destinos extranjeros y las exportaciones de cada departamento está pensado para un productor que desee exportar su producción de manera que le genere mayores ingresos en moneda extrajera o el aumento de sus exportaciones:
+* Una decisión que podría tomar con este análisis sería exportar solo en aquellos meses en los que la capacidad de transporte está siendo desaprovechada teniendo un sustento ante una aerolínea para negociar mejores precios de transporte. 
+* Otra decisión está relacionada a identificar los principales destinos internacionales de carga del departamento para incluirlos dentro de la lista de potenciales clientes en caso de que no lo sean aún.
+ 
+Por otro lado, el segundo análisis que se refiere a la relación entre la cantidad de carga entrante y saliente y el PIB de cada departamento está pensado para un gobernador de un departamento que decida invertir en infraestructura pensando en el bienestar social y económico de su población:
+* Una decisión que podría tomar con este análisis sería la inversión sustentada en infraestructura de un aeropuerto del departamento con el objetivo de aumentar la carga entrante y saliente para impulsar el desarrollo de la región en caso de encontrar relaciones directas entre la cantidad de carga transportada y los niveles de PIB departamental. 
+* Otra decisión está relacionada a identificar 
+
+
 **Parte2.** La publicación de la documentación correspondiente al análisis, se debe realizar en el padlet "Propuestas de proyecto Grupo X": (recuerde que debe utilizar el padlet del grupo asignado al estudiante que publica, al principio del curso como valor X). Imagen que evidencie la publicación en el padlet.
 Nota1: Incluir en la entrega la dirección (link) de la wiki donde registraron lo solicitado en esta tarea con las actividades realizadas dentro de las fechas establecidas
 
