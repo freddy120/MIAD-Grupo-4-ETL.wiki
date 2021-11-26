@@ -183,6 +183,7 @@ _aeropuertosEtapa3_
 Número de registros: 1461
 Número de columnas:  23
 Periodo de tiempo construidos: 1957- 2015. No hay información del periodo 2015 - 2018 como se indica en el suministro.
+Falta el departamento Caldas y sus aeropuertos.
 
 Exploración del Dataframe aeropuertosEtapa3
 +-----+----+--------------------+-------------------+------------+---------+-------+--------+--------------------+--------------------+--------------+-----------+------+---------+----------+------------------+--------------+-----+----------+--------------------+----------------+-------------+----+
