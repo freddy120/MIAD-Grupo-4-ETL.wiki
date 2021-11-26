@@ -10,9 +10,17 @@ Revisar los repositorios propuestos y otros similares para identificar tres nuev
 
 Las fuentes candidatas analizadas con una descripción corta de las mismas que incluye el proveedor de la fuente, el potencial que ven para la organización al utilizarla y las características generales de la fuente: volumen de datos -filas y columnas-, frecuencia de generación, confiabilidad de la información suministrada.
 
-1. Base de datos fumigación:
+1. [Base de datos fumigación](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Integraci%C3%B3n/Base%20de%20Datos%20Servicios%20Fumigaci%C3%B3n%20A%C3%A9rea%202004%20-%202015.xlsx):
 
-2. 
+Obtenida de la Unidad Administrativa Especial de la Aeronáutica Civil. Contiene información sobre el servicio de fumigación aérea en el país que incluye tipo de cultivo fumigado, número de aplicaciones, hectáreas fumigadas, horas voladas, además de información relacionada con el equipo y empresa encargada del servicio. 
+
+Estos datos se publican mensualmente y existe información para los años entre 2005 y 2021. Se seleccionó como candidata para el proyecto la base con información desde 2005 hasta 2015 y se identificó que sería útil para el proyecto en cuanto permite observar los cultivos que son objeto de fumigación aérea, el porcentaje que representa entre todas las hectáreas fumigadas y las horas de vuelo dedicadas para tal propósito. Lo anterior con el objetivo de observar el alcance y uso de los aeropuertos dedicados a la fumigación que representan cerca del 70% de los aeropuertos de la base _aeropuertos_ de la etapa 3.
+
+La base tiene XX filas y XX columnas.
+
+2. [Base migración Colombia](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Integraci%C3%B3n/Base%20migraci%C3%B3n%20Colombia.xlsx):
+
+Obtenida del Ministerio de Relaciones Exteriores. Contiene información sobre la entrada y salida de personas al país. 
 
 3. Base de datos indicadores económicos del DANE. 
 - Fuente: Departamento Administrativo Nacional de Estadística.
