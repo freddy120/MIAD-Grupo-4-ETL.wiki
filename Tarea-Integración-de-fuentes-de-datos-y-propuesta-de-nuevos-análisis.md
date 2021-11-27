@@ -541,7 +541,7 @@ A continuación, se presenta el notebook del proceso de ETL realizado [Notebook 
 
 <div class="cell markdown" data-collapsed="true" data-pycharm="{&quot;name&quot;:&quot;#%% md\n&quot;}">
 
-# MIAD modelado de datos y ETL - ETL etapa 3
+#### MIAD modelado de datos y ETL - ETL etapa 3
 
 </div>
 
@@ -631,7 +631,7 @@ db_multidimensional_connection_string = "jdbc:sqlserver://LAPTOP-RRMH1QSM:1433;d
 
 <div class="cell markdown" data-collapsed="false" data-pycharm="{&quot;name&quot;:&quot;#%% md\n&quot;}">
 
-### ETL
+#### ETL
 
 Funciones para la extracción, transformación y guardado de datos.
 
