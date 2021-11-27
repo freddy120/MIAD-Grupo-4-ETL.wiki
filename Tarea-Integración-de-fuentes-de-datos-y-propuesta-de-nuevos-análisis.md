@@ -1163,6 +1163,28 @@ hecho_vuelos
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/hecho_vuelos_v2.png)
 
+#### Estadísticas
+
+aeropuertos
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/stats_aeropuertos.png)
+
+departamento
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/stats_departamento.png)
+
+indicadores_economicos
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/stats_indicadores.png)
+
+
+hecho_vuelos
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/stats_vuelos.png)
+
+hecho_cobertura_centro_poblado
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/stats_cobertura.png)
 **Entregable3. Documentación de nuevos análisis.**
 
 Proponer y publicar la documentación de dos nuevos análisis a resolver usando análisis OLAP o tableros de control. Revisar los análisis propuestos por los otros grupos con el fin de ajustar la propuesta realizada.
