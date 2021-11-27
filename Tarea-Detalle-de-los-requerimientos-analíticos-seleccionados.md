@@ -6,6 +6,14 @@ El grupo debe crear una sección en cualquiera de las wiki, en la cual incluya:
 
 Parte1. La imagen de los mockups propuestos.
 
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-26%20at%2011.50.41%20PM.png)
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-26%20at%2011.52.37%20PM.png)
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-27%20at%2012.45.20%20AM.png)
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-27%20at%2012.52.59%20AM.png)
+
 Parte2. El registro de los mockups propuestos, en el padlet "Propuestas de proyecto Grupo X": (recuerde que debe utilizar el padlet del grupo asignado al principio del curso como valor X).
 
 **Entregable 3.** Avance de la implementación
