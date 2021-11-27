@@ -1210,6 +1210,12 @@ Por otro lado, el segundo análisis que se refiere a la relación entre la canti
 * Otra decisión está relacionada a identificar 
 
 
+|Tema analítico|Análisis requeridos o inferidos|Categoría del análisis - Tablero de control, análisis OLAP|Procesos de negocio |Fuentes de datos y datos|Rol o cargo dentro de la organización que se beneficia|Acciones, decisiones y beneficios|
+|:----|:----|:----|:----|:----|:----|:----|
+|Comportamiento de vuelos y comercio exterior en Colombia|Análisis del tráfico de carga aérea en los vuelos de Colombia.  Esto incluye carga total transportada, desaprovechamiento, carga entrantes y salientes. Relación con el valor de exportaciones por departamento.|Tablero de control|Tráfico y capacidad de carga aérea en vuelos y comercio exterior de Colombia|* Información de vuelos (De carácter mensual, con capacidad de carga, capacidad máxima de pasajeros, pasajeros transportados, carga transportada)  * Indicadores económicos del DANE.|Gerentes, grandes, medianos y pequeños comerciantes.|Gestión de inventario, almacenamiento y empaque de mercancia. Organización lógistica para el despacho de las mercancías que exporta por vía aérea. Beneficios comerciales y económicos para las organizaciones.|
+|Cobertura de aeropuertos y comercio exterior en Colombia|Visualizar la relación entre la cantidad y tipo de aeropuertos por departamento y el PIB.|Tablero de control|Cobertura de aeropuertos por departamento y comercio exterior de Colombia|* Aeropuertos de Colombia (Siglas, Código IATA, nombre, departamento, categoría, coordenadas geográficas, tipo)
+* Indicadores económicos del DANE.|Subdirector general territorial. Departamento Nacional de Planeación.|Monitorización y seguimiento de indicadores de infraestructura y económicos por departamento. Inversión en infraestructura de aeropuertos. Beneficios en el desarrollo económico de una región.|
+
 **Parte2.** La publicación de la documentación correspondiente al análisis, se debe realizar en el padlet "Propuestas de proyecto Grupo X": (recuerde que debe utilizar el padlet del grupo asignado al estudiante que publica, al principio del curso como valor X). Imagen que evidencie la publicación en el padlet.
 Nota1: Incluir en la entrega la dirección (link) de la wiki donde registraron lo solicitado en esta tarea con las actividades realizadas dentro de las fechas establecidas
 
