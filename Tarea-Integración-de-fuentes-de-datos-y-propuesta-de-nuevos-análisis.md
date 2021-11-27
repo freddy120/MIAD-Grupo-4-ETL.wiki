@@ -1131,6 +1131,38 @@ indicadores_df.select('*').write.format('jdbc')\
 **Parte3.** 
 El resultado del estado final de la base de datos, con estadísticas sobre filas y columnas de las dimensiones y tablas de hecho y, con ejemplos de los registros insertados en las dimensiones y tablas de hecho que cambiaron por la incorporación de la nueva fuente de datos.
 
+
+Evidencia de la creacion de la nueva base de datos y las tablas:
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/azure_v2.png)
+
+Algunas consultas de demostracion.
+
+Numero de filas:
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/rows.png)
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/departamento.png)
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/indicadores.png)
+
+Filas:
+
+aeropuertos
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/dim_aeropuerto_hist_v2.png)
+
+departamento
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/dim_departamento.png)
+
+indicadores_economicos
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/dim_indicadores.png)
+
+hecho_vuelos
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/hecho_vuelos_v2.png)
+
 **Entregable3. Documentación de nuevos análisis.**
 
 Proponer y publicar la documentación de dos nuevos análisis a resolver usando análisis OLAP o tableros de control. Revisar los análisis propuestos por los otros grupos con el fin de ajustar la propuesta realizada.
