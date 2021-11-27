@@ -319,7 +319,12 @@ Realizar los ajustes que considere necesarios para incluir la nueva fuente de da
 **Parte1.**
 La imagen de la nueva versión del modelo dimensional propuesto, la descripción de los elementos nuevos del mismo, los scripts de creación de las tablas si cambiaron.
 
-Scripts de creacion de tablas.
+
+* Nuevo modelo multidimensional:
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/MODELO/imagenes/model_dim_v3.svg)
+
+* Scripts de creacion de tablas.
 
 ```sql
 CREATE TABLE [departamento] (
