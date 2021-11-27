@@ -139,12 +139,12 @@ Valores faltantes por columna
 +------------+---+-------------+---+
 ```
 
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-27%20at%209.52.58%20AM.png)
+
 ```
 Completitud: no se encontraron valores faltantes.
 
 No hay datos duplicados ni inconsistentes.
-
-_falta_histograma_
 ```
 
 **Resumen perfilamiento bases de datos etapa 3**
