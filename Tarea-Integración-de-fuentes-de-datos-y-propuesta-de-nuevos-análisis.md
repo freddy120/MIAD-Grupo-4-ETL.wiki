@@ -1131,6 +1131,7 @@ indicadores_df.select('*').write.format('jdbc')\
 **Parte3.** 
 El resultado del estado final de la base de datos, con estadísticas sobre filas y columnas de las dimensiones y tablas de hecho y, con ejemplos de los registros insertados en las dimensiones y tablas de hecho que cambiaron por la incorporación de la nueva fuente de datos.
 
+Enlace de backup de base de datos en SQL server [Backup base de datos](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/MODELO/backup/infra_visible_v3.bak)
 
 Evidencia de la creacion de la nueva base de datos y las tablas:
 
