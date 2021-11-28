@@ -1124,7 +1124,7 @@ indicadores_df.select('*').write.format('jdbc')\
 </div>
 
 
-**Parte3.** Resultado del estado final de la base de datos:
+####  **Parte3.** Resultado del estado final de la base de datos:
 
 Enlace de backup de base de datos en SQL server [Backup base de datos](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/MODELO/backup/infra_visible_v3.bak)
 
