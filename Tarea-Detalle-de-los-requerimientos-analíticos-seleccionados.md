@@ -32,9 +32,10 @@ Parte2. El registro de los mockups propuestos en el padlet:
 Se realizó el cargue de la documentación correspondiente a los análisis propuestos en el padlet "Propuestas de proyecto Grupo D" con el nombre de _Grupo 4: Detalle de los requerimientos analíticos seleccionados_. A continuación, se adjunta evidencia del cargue:
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-28%20at%208.00.40%20AM.png)
-**Entregable 3.** Avance de la implementación
 
-Parte1. Avance del proceso de ETL. Notebook del ETL y descripción del mismo utilizando una imagen del proceso como la siguiente:
+### **Entregable 3.** Avance de la implementación
+
+#### **Parte1. Avance del proceso de ETL. Notebook del ETL y descripción del mismo utilizando una imagen del proceso como la siguiente:**
 
 Para esta etapa del proyecto, se propone realizar un proceso de ETL dividido en bloques para la extracción, transformación y cargue de cada dimensión y tabla de hechos que componen el modelo multidimensional planteado. De esta manera, para este modelo se realizó el proceso en bloques para cada una de las tablas: primero para dimensiones y luego para la tabla de hechos relacionada a cada proceso del negocio, esta última formada por joins con las dimensiones anteriormente creadas de la siguiente manera:
 
