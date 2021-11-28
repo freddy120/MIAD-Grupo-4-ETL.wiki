@@ -1132,7 +1132,7 @@ Evidencia de la creacion de la nueva base de datos y las tablas:
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/azure_v2.png)
 
-Numeros de filas y columnas
+Número de filas y columnas:
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/filas_columnas.png)
 Algunas consultas de demostracion.
