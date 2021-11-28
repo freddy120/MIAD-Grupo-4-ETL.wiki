@@ -18,7 +18,7 @@ Por otro lado, el segundo análisis, que se refiere a la relación entre la cant
 * Otra acción estaría relacionada a desarrollar informes sobre la necesidad de invertir en cambios de la capacidad de aeropuertos por región. Beneficios comerciales y económicos para una región.
 
 
-**Entregable2.** Mockups asociados a los análisis propuestos. Recuerden que los mockups son ejemplos de la visualización propuesta para los análisis.
+#### **Entregable2.** Mockups asociados a los análisis propuestos. Recuerden que los mockups son ejemplos de la visualización propuesta para los análisis.
 
 Parte1. La imagen de los mockups propuestos.
 
