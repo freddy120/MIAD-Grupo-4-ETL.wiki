@@ -4,7 +4,6 @@
 
 ##   **Entregable1. Nuevas fuentes de datos**  
 
-##   **1.Perfilamiento de datos**
 
 Revisar los repositorios propuestos y otros similares para identificar tres nuevas fuentes de datos que pueden aportar a nuevos análisis e incluirlas al proyecto.
 
@@ -310,7 +309,8 @@ Exploración del Dataframe cobertura
 only showing top 20 rows
 ```
 
-**Entregable2. Modelo dimensional y proceso ETL.**
+
+##   **Entregable2. Modelo dimensional y proceso ETL.**
 
 Realizar los ajustes que considere necesarios para incluir la nueva fuente de datos, al modelo multidimensional propuesto originalmente y justificar sus decisiones.
 
@@ -1184,7 +1184,8 @@ hecho_vuelos
 hecho_cobertura_centro_poblado
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/imagenes/stats_cobertura.png)
-**Entregable3. Documentación de nuevos análisis.**
+
+##   **Entregable3. Documentación de nuevos análisis.**
 
 Proponer y publicar la documentación de dos nuevos análisis a resolver usando análisis OLAP o tableros de control. Revisar los análisis propuestos por los otros grupos con el fin de ajustar la propuesta realizada.
 
