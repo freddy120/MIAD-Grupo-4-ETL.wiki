@@ -322,7 +322,7 @@ La imagen de la nueva versión del modelo dimensional propuesto, la descripción
 
 * Se añade la tabla _indicadores_economicos_ y _departamento_.
 * Se crea la tabla _indicadores_economicos_ en donde se almacenan los datos de la nueva fuente elegida para el análisis: “Base de datos indicadores económicos del DANE”
-* Se crea la tabla departamento para tener en común el mismo nombre de departamento en la dimensión _aeropuertos_, _centro_poblado_ y tabla _indicadores_economicos_, y poder relacionar análisis de vuelos por departamento e indicadores económicos por departamento.
+* Se crea la dimensión departamento ya que al tener de una parte _aeropuertos_, _centro_poblado_ que tienen informacion de departamento, y al entrar nuevas fuentes al modelo tales como  la tabla _indicadores_economicos_, se busca poder relacionar análisis de vuelos por departamento e indicadores económicos por departamento.
 
 
 #### Scripts de creacion de tablas.
