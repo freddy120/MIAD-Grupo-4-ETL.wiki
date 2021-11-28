@@ -1,6 +1,8 @@
-El grupo debe crear una sección en cualquiera de las wiki, en la cual incluya:
+![](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-15%20at%204.13.50%20PM.png)
 
-**Entregable1.** La documentación de dos análisis (requerimientos analíticos) a proponer, utilizando la matriz de requerimientos de negocio. En la documentación deben incluir adicionalmente, el rol del tomador de decisión, las decisiones o acciones que puede tomar este actor con la información brindada en el análisis implementado y los impactos/beneficios que imaginan puede traer el análisis para la organización o rol identificado. Estos análisis deben incluir el uso de las nuevas fuentes de datos dadas por Infraestructura Visible.
+**Entregado por: Maria Paula Salamanca Delgado (202124610), Jorge Oswaldo Suárez Rodríguez (202124611), Freddy Rodrigo Mendoza Ticona (202120936),William Alexander Romero Bolivar (202124643).**
+
+**Entregable1.** La documentación de dos análisis (requerimientos analíticos) a proponer:
 
 
 |Tema analítico|Análisis requeridos o inferidos|Categoría del análisis - Tablero de control, análisis OLAP|Procesos de negocio|Fuentes de datos y datos|
@@ -26,7 +28,7 @@ Parte1. La imagen de los mockups propuestos.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-27%20at%2012.52.59%20AM.png)
 
-Parte2. El registro de los mockups propuestos, en el padlet "Propuestas de proyecto Grupo X": (recuerde que debe utilizar el padlet del grupo asignado al principio del curso como valor X).
+Parte2. El registro de los mockups propuestos en el padlet:
 
 Se realizó el cargue de la documentación correspondiente a los análisis propuestos en el padlet "Propuestas de proyecto Grupo D" con el nombre de _Grupo 4: Detalle de los requerimientos analíticos seleccionados_. A continuación, se adjunta evidencia del cargue:
 
@@ -631,18 +633,10 @@ indicadores_df.select('*').write.format('jdbc')\
 
 Parte2. Avance de la implementación de los análisis. Una imagen del desarrollo que tienen actualmente.
 
+A continuación, se adjuntan la implementación de los análisis propuestos:
 
-Criterios de evaluación
-Entregable 1. Documentación de los requerimientos analíticos o análisis:
-La correctitud al diligenciar la matriz.
-La coherencia con los análisis previamente descritos.
-La claridad en el rol propuesto para utilizar el resultado del análisis, las acciones o decisiones que puede tomar y los impactos/beneficios identificados.
-Entregable 2. Sobre los mockups
-La coherencia de los mockups con los análisis propuestos.
-La facilidad de interacción para los tomadores de decisión.
-Entregable 3. Avance en la implementación de los nuevos análisis propuestos en esta entrega:
-Parte1.
-Proceso ETL. La coherencia con las fuentes de datos a incorporar
-La correctitud de la parte entregada en el notebook.
-Parte 2.
-La coherencia entre el mockup y el avance en el análisis.
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Integraci%C3%B3n/Tablerocontrol_1.png)
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Integraci%C3%B3n/Tablerocontrol_2.png)
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Integraci%C3%B3n/Tablerocontrol_3.png)
