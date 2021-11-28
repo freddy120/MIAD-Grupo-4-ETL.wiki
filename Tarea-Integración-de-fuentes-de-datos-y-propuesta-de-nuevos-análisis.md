@@ -311,11 +311,14 @@ Realizar los ajustes que considere necesarios para incluir la nueva fuente de da
 **Parte1.** Imagen de la nueva versión del modelo dimensional propuesto y descipción:
 
 
-#### Nuevo modelo multidimensional:
+#### Proceso ETL:
 
 Para esta etapa del proyecto, se propone realizar un proceso de ETL dividido en bloques para la extracción, transformación y cargue de cada dimensión y tabla de hechos que componen el modelo multidimensional planteado. De esta manera, para este modelo se realizó el proceso en bloques para cada una de las tablas: primero para dimensiones y luego para la tabla de hechos relacionada a cada proceso del negocio, esta última formada por joins con las dimensiones anteriormente creadas de la siguiente manera:
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Integraci%C3%B3n/ETL.png)
+
+
+#### Nuevo modelo multidimensional:
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/MODELO/imagenes/model_dim_v3.svg)
 
