@@ -7,10 +7,7 @@
 
 Revisar los repositorios propuestos y otros similares para identificar tres nuevas fuentes de datos que pueden aportar a nuevos análisis e incluirlas al proyecto.
 
-####   **Parte1**
-
-
-Las fuentes candidatas analizadas con una descripción corta de las mismas que incluye el proveedor de la fuente, el potencial que ven para la organización al utilizarla y las características generales de la fuente: volumen de datos -filas y columnas-, frecuencia de generación, confiabilidad de la información suministrada.
+####   **Parte1** Fuentes candidatas analizadas con una descripción corta de las mismas:
 
 1. [Base de datos fumigación](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Integraci%C3%B3n/Base%20de%20Datos%20Servicios%20Fumigaci%C3%B3n%20A%C3%A9rea%202004%20-%202015.xlsx):
 
@@ -31,9 +28,6 @@ La base fue obtenida del [Departamento Administrativo Nacional de Estadística](
 Existe información mensual de las exportaciones desde 2006 hasta 2021 e información anual del PIB desde 2005 hasta 2020. Se selccionó como candidata para el proyecto una base con información desde 2016 hasta 2018 (99 filas y 4 columnas) teniendo en cuenta que puede ser una fuente externa útil para el proyecto ya que permitiría evidenciar la relación entre el transporte aéreo (volumen de carga por vuelo) y estadísticas de comercio exterior (exportaciones) y productividad (PIB) para cada departamento. Esto sería de especial utilidad para productores quienes contarían con información sobre la cantidad y capacidad de vuelos para organizar su logística de exportación.
 
 ###   **Parte2 - Perfilamiento**
-
-El perfilamiento de datos de la fuente seleccionada, para integrar en esta entrega, dentro de las fuentes candidatas. A nivel del perfilamiento de datos recuerde incluir el número de registros del archivo o tabla a integrar y el periodo de tiempo que reportan los datos. Para cada campo de la fuente, incluir una descripción en texto y estadísticas del mismo. En el caso de columnas numéricas, debe incluir el valor mínimo, máximo, media, mediana, desviación estándar y valores faltantes. En el caso de las columnas categóricas, debe indicar el número de categorías y de valores faltantes y, por cada categoría, el número de registros. Se recomienda incluir histogramas para describir mejor las variables entregadas. Adicionalmente, a nivel de calidad de datos, debe incluir análisis de datos faltantes, datos duplicados, datos inconsistentes. Recuerde acompañar las imágenes de texto explicativo sobre las mismas.
-
 
 _Nueva base de datos: indicadores económicos Colombia del DANE_
 
@@ -314,11 +308,14 @@ only showing top 20 rows
 
 Realizar los ajustes que considere necesarios para incluir la nueva fuente de datos, al modelo multidimensional propuesto originalmente y justificar sus decisiones.
 
-**Parte1.**
-La imagen de la nueva versión del modelo dimensional propuesto, la descripción de los elementos nuevos del mismo, los scripts de creación de las tablas si cambiaron.
+**Parte1.** Imagen de la nueva versión del modelo dimensional propuesto y descipción:
 
 
 #### Nuevo modelo multidimensional:
+
+Para esta etapa del proyecto, se propone realizar un proceso de ETL dividido en bloques para la extracción, transformación y cargue de cada dimensión y tabla de hechos que componen el modelo multidimensional planteado. De esta manera, para este modelo se realizó el proceso en bloques para cada una de las tablas: primero para dimensiones y luego para la tabla de hechos relacionada a cada proceso del negocio, esta última formada por joins con las dimensiones anteriormente creadas de la siguiente manera:
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Integraci%C3%B3n/ETL.png)
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/MODELO/imagenes/model_dim_v3.svg)
 
@@ -532,8 +529,7 @@ set @todate = '2023-01-01'
 
 ```
 
-**Parte2.** 
-El código asociado al proceso ETL que toma los datos de la nueva fuente a incorporar.
+**Parte2.** Código asociado al proceso ETL que toma los datos de la nueva fuente a incorporar.
 
 A continuación, se presenta el notebook del proceso de ETL realizado [Notebook ETL](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/etapa3/etl_etapa3.ipynb)
 
@@ -1126,8 +1122,7 @@ indicadores_df.select('*').write.format('jdbc')\
 </div>
 
 
-**Parte3.** 
-El resultado del estado final de la base de datos, con estadísticas sobre filas y columnas de las dimensiones y tablas de hecho y, con ejemplos de los registros insertados en las dimensiones y tablas de hecho que cambiaron por la incorporación de la nueva fuente de datos.
+**Parte3.** Resultado del estado final de la base de datos:
 
 Enlace de backup de base de datos en SQL server [Backup base de datos](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/MODELO/backup/infra_visible_v3.bak)
 
@@ -1187,11 +1182,9 @@ hecho_cobertura_centro_poblado
 
 ##   **Entregable3. Documentación de nuevos análisis.**
 
-Proponer y publicar la documentación de dos nuevos análisis a resolver usando análisis OLAP o tableros de control. Revisar los análisis propuestos por los otros grupos con el fin de ajustar la propuesta realizada.
+Proponer y publicar la documentación de dos nuevos análisis a resolver usando análisis OLAP o tableros de control.
 
-**Parte1.** Documentar los análisis utilizando el siguiente formato. En la sección de recursos requeridos, de este documento, encuentran el enlace para tener acceso a este formato.
-
-Adicionalmente, para cada uno de los dos análisis propuestos incluya un rol o cargo dentro de una organización que se beneficia del resultado del análisis, dos acciones o decisiones que puede tomar el rol/cargo definido, usando el resultado del análisis propuesto y los posibles beneficios para la organización.
+**Parte1.** Documentar los análisis:
 
 
 |Tema analítico|Análisis requeridos o inferidos|Categoría del análisis - Tablero de control, análisis OLAP|Procesos de negocio |Fuentes de datos y datos|
@@ -1213,36 +1206,8 @@ Por último, el tercer análisis, que se refiere a la relación entre la cantida
 * Una decisión que podría tomar con este análisis sería la inversión sustentada en infraestructura de un aeropuerto del departamento con el objetivo de aumentar la carga entrante y saliente para impulsar el desarrollo de la región en caso de encontrar relaciones directas entre la cantidad de carga transportada y los niveles de PIB departamental. 
 * Otra decisión estaría relacionada a la formulación de estrategias de immpulso productivo en el departamento para fomentar el aumento de la producción que le permita al departamento comercializar sus excedentes aumentando de esta manera la carga saliente (y entrante en casos de insumos necesarios para el proceso productivo).
 
-**Parte2.** La publicación de la documentación correspondiente al análisis, se debe realizar en el padlet "Propuestas de proyecto Grupo X": (recuerde que debe utilizar el padlet del grupo asignado al estudiante que publica, al principio del curso como valor X). Imagen que evidencie la publicación en el padlet.
+**Parte2.** Publicación en el padlet.
 
 Se realizó el cargue de la documentación correspondiente a los análisis propuestos en el padlet "Propuestas de proyecto Grupo D". A continuación, se adjunta evidencia del cargue y el [formato diligenciado](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Integraci%C3%B3n/Temas%20anal%C3%ADticos%20-%20fuente%20externa.xlsx) de estos análisis:
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Integraci%C3%B3n/Carga_padlet_integraci%C3%B3n.png)
-
-
-
-Nota1: Incluir en la entrega la dirección (link) de la wiki donde registraron lo solicitado en esta tarea con las actividades realizadas dentro de las fechas establecidas
-
-Nota2: Padlet
-
-Propuestas de proyecto Grupo X: https://uniandes.padlet.org/miadvirtualmde/ow6uu0ce6b6r0z4
-
-Contraseña: Diríjase a las instrucciones del curso para ver la contraseña
-
-Criterios de evaluación
-Entregable1. Nuevas fuentes de datos
-Parte1. Con respecto a la búsqueda y selección de fuentes de datos, se revisará:
-La coherencia con los análisis propuestos por el cliente.
-Aporte a los análisis existentes.
-Parte2. Con respecto al perfilamiento de datos, se revisa la completitud del mismo.
-Entregable2. Modelo dimensional y proceso ETL
-Parte1. Con respecto al modelo multidimensional, se revisará que:
-Los elementos claves de la nueva fuente de datos han sido identificados en las dimensiones, tablas de hecho, atributos de dimensiones, dimensiones asociadas a las tablas de hecho y medidas.
-Las dimensiones sean dimensiones y las tablas de hecho sean tablas de hecho.
-Los atributos de la dimensión sean atributos de la dimensión y no medidas de una tabla de hechos.
-Las medidas sean consistentes con el nivel de granularidad de la tabla de hechos y sean medidas.
-Parte2. A nivel de scripts y código del proceso ETL se revisará la completitud, correctitud y coherencia con el modelo multidimensional propuesto.
-Parte3. El resultado de la ejecución del proceso ETL será revisado en términos de la completitud y coherencia con el modelo propuesto.
-Entregable3. Documentación de nuevos análisis.
-Parte 1. En la documentación de los análisis propuestos, la coherencia con lo requerido por el coordinador de infraestructura Visible en el video y la completitud en lo solicitado en la descripción.
-Parte 2. Evidencia de la existencia de la documentación.
