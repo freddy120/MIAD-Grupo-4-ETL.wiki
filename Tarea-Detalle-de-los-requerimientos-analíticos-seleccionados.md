@@ -26,8 +26,7 @@ Parte1. La imagen de los mockups propuestos.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-28%20at%207.54.51%20AM.png)
 
-![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-27%20at%2012.52.59%20AM.png)
-
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-28%20at%2010.48.17%20AM.png)
 Parte2. El registro de los mockups propuestos en el padlet:
 
 Se realizó el cargue de la documentación correspondiente a los análisis propuestos en el padlet "Propuestas de proyecto Grupo D" con el nombre de _Grupo 4: Detalle de los requerimientos analíticos seleccionados_. A continuación, se adjunta evidencia del cargue:
