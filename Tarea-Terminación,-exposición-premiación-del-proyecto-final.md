@@ -2,22 +2,6 @@ Ustedes deben crear una sección en cualquiera de las wiki de uno de los integra
 
 **Entregable1.** Diagrama definitivo de los modelos multidimensionales utilizados en el proyecto y descripción con la justificación de los últimos ajustes realizados.
 
-Previo al diseño multidimensional se realizó el perfilamiento de las fuentes de datos en PySpark con los siguientes hallazgos:
-
-En la base de datos aeropuertos_cambios_infraestructura:
-
-Comprende información de aeropuertos construidos antes de 2016.
-Son 863 registros.
-Completitud de columnas categóricas y númericas: se encontraron 670 valores nulos en iata, 6 en propietario, 142 en pbmo, 11 en resolucion y 641 en fecha_vigencia.
-Correctitud: se encontraron 10 aeropuertos con valores de 0 en la longitud_pista y 55 con valores de 0 en el ancho_pista. Los años de construcción corresponden al requerimiento, sin embargo, se encontraron fechas de vuelos para algunos aeropuertos que son anteriores a sus fechas de construcción.
-En la base de datos vuelosEtapa2: son 82559 registros. Comprende vuelos de los periodos de tiempo entre 2010 y 2016. En cuanto a completitud se encontró 1 valor nulo en carga_bordo. Se encontraron múltiples valores 0 en sillas, carga ofrecida y carga bordo, para aclarar con la organización.
-
-En la base de datos cobertura aerea: son 7879 registros. La fecha corresponde a la entregada por la organización.
-
-Se utilizo como archivos diferente a los anteriores la base de datos codigos_manifiesto_de_carga , para completar la información de códigos, municipios y departamentos. Son registros 9416.
-
-Se borraron los registros nulos.
-
 **Entregable2.** últimos 3 análisis desarrollados que corresponden a los propuestos durante la semana 7 del curso. Incluya el código para poderlos ejecutar, una descripción corta del análisis e imágenes de los mismos.
 
 **Entregable3.** Diagrama de arquitectura de componentes del proyecto y propuesta de metodología para realizar la última etapa del proyecto.
