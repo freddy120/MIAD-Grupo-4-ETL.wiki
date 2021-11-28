@@ -28,10 +28,6 @@ La base fue obtenida del [Departamento Administrativo Nacional de Estadística](
 
 Existe información mensual de las exportaciones desde 2006 hasta 2021 e información anual del PIB desde 2005 hasta 2020. Se selccionó como candidata para el proyecto una base con información desde 2016 hasta 2018 (99 filas y 4 columnas) teniendo en cuenta que puede ser una fuente externa útil para el proyecto ya que permitiría evidenciar la relación entre el transporte aéreo (volumen de carga por vuelo) y estadísticas de comercio exterior (exportaciones) y productividad (PIB) para cada departamento. Esto sería de especial utilidad para productores quienes contarían con información sobre la cantidad y capacidad de vuelos para organizar su logística de exportación.
 
-- Fuente: Departamento Administrativo Nacional de Estadística.
-- Potencial: la relación de la información del transporte aéreo, con centros poblados y estadísticas de comercio exterior de Colombia, exportaciones y PIB por departamento. Productores de un centro poblado tendrían información sobre cantidad, capacidad de vuelos y datos económicos de exportaciones con lo cual podrían organizar su logística. 
-- Volumen: 99 filas y 4 columnas.
-- Confiabilidad: si, es la entidad responsable de la planeación, levantamiento, procesamiento, análisis y difusión de las estadísticas oficiales de Colombia.
 
 **Parte2**
 
