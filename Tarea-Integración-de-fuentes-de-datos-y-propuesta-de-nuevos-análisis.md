@@ -29,8 +29,7 @@ La base fue obtenida del [Departamento Administrativo Nacional de Estadística](
 
 Existe información mensual de las exportaciones desde 2006 hasta 2021 e información anual del PIB desde 2005 hasta 2020. Se selccionó como candidata para el proyecto una base con información desde 2016 hasta 2018 (99 filas y 4 columnas) teniendo en cuenta que puede ser una fuente externa útil para el proyecto ya que permitiría evidenciar la relación entre el transporte aéreo (volumen de carga por vuelo) y estadísticas de comercio exterior (exportaciones) y productividad (PIB) para cada departamento. Esto sería de especial utilidad para productores quienes contarían con información sobre la cantidad y capacidad de vuelos para organizar su logística de exportación.
 
-
-**Parte2**
+###   **Parte2 - Perfilamiento**
 
 El perfilamiento de datos de la fuente seleccionada, para integrar en esta entrega, dentro de las fuentes candidatas. A nivel del perfilamiento de datos recuerde incluir el número de registros del archivo o tabla a integrar y el periodo de tiempo que reportan los datos. Para cada campo de la fuente, incluir una descripción en texto y estadísticas del mismo. En el caso de columnas numéricas, debe incluir el valor mínimo, máximo, media, mediana, desviación estándar y valores faltantes. En el caso de las columnas categóricas, debe indicar el número de categorías y de valores faltantes y, por cada categoría, el número de registros. Se recomienda incluir histogramas para describir mejor las variables entregadas. Adicionalmente, a nivel de calidad de datos, debe incluir análisis de datos faltantes, datos duplicados, datos inconsistentes. Recuerde acompañar las imágenes de texto explicativo sobre las mismas.
 
