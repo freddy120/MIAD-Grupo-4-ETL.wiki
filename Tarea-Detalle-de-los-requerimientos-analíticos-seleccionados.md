@@ -20,7 +20,7 @@ Por otro lado, el segundo análisis, que se refiere a la relación entre la cant
 
 Parte1. La imagen de los mockups propuestos.
 
-![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-27%20at%207.48.03%20PM.png)
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-28%20at%2010.23.58%20AM.png)
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-28%20at%207.54.51%20AM.png)
 
