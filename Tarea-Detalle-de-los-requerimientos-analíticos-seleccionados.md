@@ -2,10 +2,19 @@ El grupo debe crear una sección en cualquiera de las wiki, en la cual incluya:
 
 **Entregable1.** La documentación de dos análisis (requerimientos analíticos) a proponer, utilizando la matriz de requerimientos de negocio. En la documentación deben incluir adicionalmente, el rol del tomador de decisión, las decisiones o acciones que puede tomar este actor con la información brindada en el análisis implementado y los impactos/beneficios que imaginan puede traer el análisis para la organización o rol identificado. Estos análisis deben incluir el uso de las nuevas fuentes de datos dadas por Infraestructura Visible.
 
-|Tema analítico|Análisis requeridos o inferidos|Categoría del análisis - Tablero de control, análisis OLAP|Procesos de negocio |Fuentes de datos y datos|Rol o cargo dentro de la organización que se beneficia|Acciones, decisiones y beneficios|
-|:----|:----|:----|:----|:----|:----|:----|
-|Cobertura y comportamiento de vuelos internacionales en Colombia|Análisis de la ocupación del mercado de los vuelos internacionales en Colombia. Esto incluye el número de vuelos internacionales con destino hacia Colombia y con origen de Colombia hacia el exterior.| Tablero de control|Cobertura y tráfico aéreo internacional en Colombia| *aeropuertosEtapa3 de Colombia (Siglas, Código IATA, nombre, departamento, categoría, coordenadas geográficas, tipo). *aeropuertosdelmundo(sigla, nombre, pais, ciudad) *VuelosEtapa3 (De carácter mensual, con capacidad de carga, capacidad máxima de pasajeros, pasajeros transportados, carga transportada)|Director de operaciones aéreas de una aerolínea|Monitorización del porcentaje de participación por países del tráfico aéreo internacional en Colombia. Abrir nuevas rutas de vuelos internacionales según la participación del mercado. Beneficios económicos para la aerolínea. Mayor oferta en el mercado para los pasajeros.|
-|Cobertura y comportamiento de aeropuertos en Colombia|Visualizar la relación entre la cantidad y categoría de aeropuertos por centro poblado, los cambios de las características de infraestructura de cada aeropuerto y el número de vuelos|Tablero de control|Cobertura, características de cambios infraestructura y tráfico aeropuertos| *cobertura (Código centro poblado, nombre, aeropuerto, distancia, cobertura) *aeropuertosEtapa3 de Colombia (Siglas, Código IATA, nombre, departamento, categoría, coordenadas geográficas, tipo). *VuelosEtapa3 (De carácter mensual, con capacidad de carga, capacidad máxima de pasajeros, pasajeros transportados, carga transportada)| Subdirector general territorial. Departamento Nacional de Planeación.| Vigilar indicadores sobre cobertura, los cambios de la infraestructura de los aeropuertos, específicamente respecto a características de despegue y aterrizaje de la pista (longitud, ancho, tipo) por año. Desarrollar informes sobre la necesidad de invertir en cambios de la capacidad de aeropuertos por región. Beneficios comerciales y económicos para una región.
+
+|Tema analítico|Análisis requeridos o inferidos|Categoría del análisis - Tablero de control, análisis OLAP|Procesos de negocio|Fuentes de datos y datos|
+|:----|:----|:----|:----|:----|
+|Cobertura y comportamiento de vuelos internacionales en Colombia|Visualizar la ocupación del mercado de los vuelos internacionales en Colombia. Esto incluye el número de vuelos internacionales con destino hacia Colombia y con origen de Colombia hacia el exterior.|Tablero de control|Cobertura y tráfico aéreo internacional en Colombia|*aeropuertosEtapa3 de Colombia (Siglas, Código IATA, nombre, departamento, categoría, coordenadas geográficas, tipo). *aeropuertosdelmundo(sigla, nombre, pais, ciudad) *VuelosEtapa3 (De carácter mensual, con capacidad de carga, capacidad máxima de pasajeros, pasajeros transportados, carga transportada)|
+|Cobertura y comportamiento de aeropuertos en Colombia|Visualizar la relación entre la cantidad y categoría de aeropuertos por centro poblado, su cobertura, los cambios de las características de infraestructura de cada aeropuerto y el número de vuelos|Tablero de control|Cobertura, características de cambios infraestructura y tráfico aeropuertos|*cobertura (Código centro poblado, nombre, aeropuerto, distancia, cobertura) *aeropuertosEtapa3 de Colombia (Siglas, Código IATA, nombre, departamento, categoría, coordenadas geográficas, tipo). *VuelosEtapa3 (De carácter mensual, con capacidad de carga, capacidad máxima de pasajeros, pasajeros transportados, carga transportada)|
+
+El primer análisis, que se refiere a la ocupación del mercado de los vuelos internacionales en el país, está pensado para un director de operaciones aéreas de una aerolínea que desee diseñar estrategias para lograr una mayor oferta en el mercado para los pasajeros traducido en mayores ganancias para la compañía:
+* Una acción que podría realizar con este análisis sería monitorizar del porcentaje de participación por países del tráfico aéreo internacional en Colombia para identificar potenciales rutas a incluir en la oferta de vuelos.
+
+Por otro lado, el segundo análisis, que se refiere a la relación entre la cantidad de aeropuertos y su tipo por centro poblado, su cobertura, los cambios de las características de infraestructura y el número de vuelos, está pensado para roles que se encarguen de la asignación de la inversión pública como el Subdirector General Territorial del Departamento Nacional de Planeación (DNP) que resulten en un mayor desarrollo económico y comercial para una región:
+* Una acción que podría realizar con este análisis sería vigilar indicadores sobre cobertura, los cambios de la infraestructura de los aeropuertos, específicamente respecto a características de despegue y aterrizaje de la pista (longitud, ancho, tipo) por año.
+* Otra acción estaría relacionada a desarrollar informes sobre la necesidad de invertir en cambios de la capacidad de aeropuertos por región. Beneficios comerciales y económicos para una región.
+
 
 **Entregable2.** Mockups asociados a los análisis propuestos. Recuerden que los mockups son ejemplos de la visualización propuesta para los análisis.
 
@@ -19,9 +28,17 @@ Parte1. La imagen de los mockups propuestos.
 
 Parte2. El registro de los mockups propuestos, en el padlet "Propuestas de proyecto Grupo X": (recuerde que debe utilizar el padlet del grupo asignado al principio del curso como valor X).
 
+Se realizó el cargue de la documentación correspondiente a los análisis propuestos en el padlet "Propuestas de proyecto Grupo D" con el nombre de _Grupo 4: Detalle de los requerimientos analíticos seleccionados_. A continuación, se adjunta evidencia del cargue:
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Integraci%C3%B3n/Carga_padlet_mockups.png)
+
 **Entregable 3.** Avance de la implementación
 
 Parte1. Avance del proceso de ETL. Notebook del ETL y descripción del mismo utilizando una imagen del proceso como la siguiente:
+
+Para esta etapa del proyecto, se propone realizar un proceso de ETL dividido en bloques para la extracción, transformación y cargue de cada dimensión y tabla de hechos que componen el modelo multidimensional planteado. De esta manera, para este modelo se realizó el proceso en bloques para cada una de las tablas: primero para dimensiones y luego para la tabla de hechos relacionada a cada proceso del negocio, esta última formada por joins con las dimensiones anteriormente creadas de la siguiente manera:
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Integraci%C3%B3n/ETL.png)
 
 A continuación, se presenta el notebook del proceso de ETL realizado [Notebook ETL](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/ETL/etapa3/etl_etapa3.ipynb)
 
