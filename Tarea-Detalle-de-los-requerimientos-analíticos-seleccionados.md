@@ -30,8 +30,7 @@ Parte2. El registro de los mockups propuestos, en el padlet "Propuestas de proye
 
 Se realizó el cargue de la documentación correspondiente a los análisis propuestos en el padlet "Propuestas de proyecto Grupo D" con el nombre de _Grupo 4: Detalle de los requerimientos analíticos seleccionados_. A continuación, se adjunta evidencia del cargue:
 
-![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Integraci%C3%B3n/Carga_padlet_mockups.png)
-
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-28%20at%208.00.40%20AM.png)
 **Entregable 3.** Avance de la implementación
 
 Parte1. Avance del proceso de ETL. Notebook del ETL y descripción del mismo utilizando una imagen del proceso como la siguiente:
