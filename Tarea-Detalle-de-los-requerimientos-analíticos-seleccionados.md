@@ -630,7 +630,7 @@ indicadores_df.select('*').write.format('jdbc')\
 
 </div>
 
-Parte2. Avance de la implementación de los análisis. Una imagen del desarrollo que tienen actualmente.
+#### **Parte2. Avance de la implementación de los análisis. Una imagen del desarrollo que tienen actualmente.**
 
 A continuación, se adjuntan la implementación de los análisis propuestos:
 
