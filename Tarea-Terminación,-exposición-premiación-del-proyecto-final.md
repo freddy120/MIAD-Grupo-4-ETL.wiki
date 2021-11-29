@@ -167,6 +167,116 @@ Exploración del Dataframe cobertura
 +---------------------+---------------------+----------+-------------+---------+---------+-----------+--------+-----------+--------+-----------+-------------+---------------+--------------+
 only showing top 20 rows
 ```
+base de datos: indicadores económicos Colombia del DANE_
+
+```
+Número de registros:  99
+Número de columnas:  4
+Periodo de tiempo: 2016 - 2018.
+Exportaciones: millones de dólares, sin petróleo y derivados.   
+
+Exploración del Dataframe indicadores económicos Colombia
++------------+----+-------------+----------+
+|departamento| ano|exportaciones|       PIB|
++------------+----+-------------+----------+
+|    Amazonas|2016|            0|    613.63|
+|    Amazonas|2017|        54.19|    629.74|
+|    Amazonas|2018|            0|    648.35|
+|   Antioquia|2016|26,745,235.79|119,046.38|
+|   Antioquia|2017|28,788,904.26|120,973.27|
+|   Antioquia|2018|28,957,095.84|125,172.96|
+|      Arauca|2016|       754.05|  4,271.82|
+|      Arauca|2017|     2,824.82|  4,167.63|
+|      Arauca|2018|     1,560.38|  4,293.33|
+|   Atlantico|2016| 8,631,901.35| 36,347.38|
+|   Atlantico|2017| 8,207,473.61| 36,779.30|
+|   Atlantico|2018| 8,996,485.00| 37,609.65|
+|Bogota, D.C.|2016|15,706,794.49|210,682.97|
+|Bogota, D.C.|2017|15,792,793.45|214,483.69|
+|Bogota, D.C.|2018|16,799,016.71|221,651.99|
+|     Bolivar|2016| 7,543,752.13| 29,284.66|
+|     Bolivar|2017| 8,971,448.70| 30,271.19|
+|     Bolivar|2018|10,625,451.67| 30,804.09|
+|      Boyaca|2016| 1,699,231.32| 22,341.24|
+|      Boyaca|2017| 2,929,989.67| 22,574.44|
++------------+----+-------------+----------+
+only showing top 20 rows
+```
+
+```
+Resumen de las columnas númericas
++-------+----------------+------------------+
+|summary|   exportaciones|               PIB|
++-------+----------------+------------------+
+|  count|              99|                99|
+|   mean|        282.6425|481.78266666666667|
+| stddev|296.935755711568| 183.1677676521354|
+|    min|            0.00|          1,304.80|
+|    25%|            0.52|            304.26|
+|    50%|           78.43|            541.27|
+|    75%|          587.67|            648.35|
+|    max|      941,712.87|         84,172.28|
++-------+----------------+------------------+
+```
+
+```
+Resumen de las columnas catagóricas
+Número de registros por columna
+departamento
++------------------+-----+
+|      departamento|count|
++------------------+-----+
+|        San Andres|    3|
+|      Cundinamarca|    3|
+|         Antioquia|    3|
+|Norte de Santander|    3|
+|         Santander|    3|
+|          Casanare|    3|
+|             Choco|    3|
+|             Huila|    3|
+|            Vaupes|    3|
+|         Magdalena|    3|
+|   Valle del Cauca|    3|
+|         Risaralda|    3|
+|             Sucre|    3|
+|        La Guajira|    3|
+|            Tolima|    3|
+|          Guaviare|    3|
+|           Vichada|    3|
+|             Cauca|    3|
+|           Quindio|    3|
+|              Meta|    3|
++------------------+-----+
+only showing top 20 rows
+
+ano
++----+-----+
+| ano|count|
++----+-----+
+|2018|   33|
+|2016|   33|
+|2017|   33|
++----+-----+
+```
+
+```
+Valores faltantes por columna
++------------+---+-------------+---+
+|departamento|ano|exportaciones|PIB|
++------------+---+-------------+---+
+|           0|  0|            0|  0|
++------------+---+-------------+---+
+```
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-27%20at%209.52.58%20AM.png)
+
+```
+Completitud: no se encontraron valores faltantes.
+
+No hay datos duplicados ni inconsistentes.
+```
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/MODELO/imagenes/model_dim_v3.svg)
 
 
 
