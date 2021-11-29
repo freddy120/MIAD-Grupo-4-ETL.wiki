@@ -82,7 +82,7 @@ Resumen de las columnas númericas
 ```
 
 ```
-Resumen de las columnas catagóricas
+Resumen de las columnas categóricas
 Número de registros por columna
 departamento
 +------------------+-----+
@@ -308,7 +308,7 @@ only showing top 20 rows
 
 Realizar los ajustes que considere necesarios para incluir la nueva fuente de datos, al modelo multidimensional propuesto originalmente y justificar sus decisiones.
 
-**Parte1.** Imagen de la nueva versión del modelo dimensional propuesto y descipción:
+**Parte1.** Imagen de la nueva versión del modelo dimensional propuesto y descripción:
 
 
 #### Nuevo modelo multidimensional:
