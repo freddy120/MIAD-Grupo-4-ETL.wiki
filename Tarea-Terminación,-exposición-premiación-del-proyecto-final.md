@@ -210,6 +210,9 @@ Valores faltantes por columna
 +------------+---+-------------+---+
 No hay datos duplicados ni inconsistentes.
 ```
+
+#### Nuevo modelo multidimensional:
+
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/MODELO/imagenes/model_dim_v3.svg)
 
 * Se añade la tabla indicadores_economicos y departamento.
