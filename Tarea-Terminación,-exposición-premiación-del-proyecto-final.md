@@ -167,7 +167,7 @@ Exploración del Dataframe cobertura
 +---------------------+---------------------+----------+-------------+---------+---------+-----------+--------+-----------+--------+-----------+-------------+---------------+--------------+
 only showing top 20 rows
 ```
-base de datos: indicadores económicos Colombia del DANE_
+_indicadores económicos Colombia del DANE_
 
 ```
 Número de registros:  99
@@ -201,84 +201,20 @@ Exploración del Dataframe indicadores económicos Colombia
 |      Boyaca|2017| 2,929,989.67| 22,574.44|
 +------------+----+-------------+----------+
 only showing top 20 rows
-```
 
-```
-Resumen de las columnas númericas
-+-------+----------------+------------------+
-|summary|   exportaciones|               PIB|
-+-------+----------------+------------------+
-|  count|              99|                99|
-|   mean|        282.6425|481.78266666666667|
-| stddev|296.935755711568| 183.1677676521354|
-|    min|            0.00|          1,304.80|
-|    25%|            0.52|            304.26|
-|    50%|           78.43|            541.27|
-|    75%|          587.67|            648.35|
-|    max|      941,712.87|         84,172.28|
-+-------+----------------+------------------+
-```
-
-```
-Resumen de las columnas catagóricas
-Número de registros por columna
-departamento
-+------------------+-----+
-|      departamento|count|
-+------------------+-----+
-|        San Andres|    3|
-|      Cundinamarca|    3|
-|         Antioquia|    3|
-|Norte de Santander|    3|
-|         Santander|    3|
-|          Casanare|    3|
-|             Choco|    3|
-|             Huila|    3|
-|            Vaupes|    3|
-|         Magdalena|    3|
-|   Valle del Cauca|    3|
-|         Risaralda|    3|
-|             Sucre|    3|
-|        La Guajira|    3|
-|            Tolima|    3|
-|          Guaviare|    3|
-|           Vichada|    3|
-|             Cauca|    3|
-|           Quindio|    3|
-|              Meta|    3|
-+------------------+-----+
-only showing top 20 rows
-
-ano
-+----+-----+
-| ano|count|
-+----+-----+
-|2018|   33|
-|2016|   33|
-|2017|   33|
-+----+-----+
-```
-
-```
 Valores faltantes por columna
 +------------+---+-------------+---+
 |departamento|ano|exportaciones|PIB|
 +------------+---+-------------+---+
 |           0|  0|            0|  0|
 +------------+---+-------------+---+
-```
-
-![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-11-27%20at%209.52.58%20AM.png)
-
-```
-Completitud: no se encontraron valores faltantes.
-
 No hay datos duplicados ni inconsistentes.
 ```
-
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/MODELO/imagenes/model_dim_v3.svg)
 
-
+* Se añade la tabla indicadores_economicos y departamento.
+* Se crea la tabla indicadores_economicos en donde se almacenan los datos de la nueva fuente elegida para el análisis: “Base de datos indicadores económicos del DANE”
+* Se crea la dimensión departamento ya que al tener de una parte aeropuertos, centro_poblado que tienen informacion de departamento, y al entrar nuevas fuentes al modelo tales como la tabla indicadores_economicos, se busca poder relacionar análisis de vuelos por departamento e indicadores económicos por departamento.
 
 **Entregable2.** últimos 3 análisis desarrollados que corresponden a los propuestos durante la semana 7 del curso. Incluya el código para poderlos ejecutar, una descripción corta del análisis e imágenes de los mismos.
 
