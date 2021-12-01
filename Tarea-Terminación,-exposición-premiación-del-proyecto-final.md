@@ -226,8 +226,8 @@ No hay datos duplicados ni inconsistentes.
 Propuesta de metodología para la etapa 4: Desarrollo de un proyecto específico que incluye el responder a unos requerimientos analíticos seleccionados de forma conjunta entre el grupo de Uniandes y las empresas involucradas.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/metodologia.svg)
-Se presenta un diagrama que resume la etapa del proyecto. Incluyendo el perfilamiento de las fuentes de datos, el modelado multidimensional ágil que responda a los análisis requeridos solicitados y nuevos análisis. El proceso , el hecho y las dimensiones. El proceso de ETL. Estos procesos guían
-el flujo de los datos desde que están en la fuente original, hasta que está disponible en el data mart o bodega construido. Ddiseños de los análisis están compuestos por mock-ups.
+Se presenta un diagrama que resume la etapa del proyecto. Incluyendo el perfilamiento de las fuentes de datos, el modelado multidimensional ágil que responda a los análisis requeridos solicitados y nuevos análisis. El proceso , el hecho y las dimensiones. El proceso de ETL. Descripción de los análisis desarrollados.
+Data mart. Diseños de los análisis están compuestos por mock-ups.
 Entregables*
 
 **Entregable4.** Video de máximo 5 minutos para una junta directiva mostrando el uso de los análisis realizados, los actores beneficiados con los análisis y las acciones o decisiones que pueden tomar esos actores con los análisis.Publicación en el padlet respectivo.
