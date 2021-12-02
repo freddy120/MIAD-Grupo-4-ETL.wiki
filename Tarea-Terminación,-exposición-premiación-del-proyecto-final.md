@@ -227,8 +227,6 @@ Propuesta de metodología para la etapa 4: Desarrollo de un proyecto específico
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Metodologi%CC%81a.svg)
 
-![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/entregables.svg)
-
 Se presenta un diagrama que resume la etapa del proyecto y una imagen con los entregables. Incluyendo el perfilamiento de las fuentes de datos, el modelado multidimensional ágil que responda a los análisis requeridos solicitados y nuevos análisis. El proceso , el hecho y las dimensiones. El proceso de ETL. Descripción de los análisis desarrollados.
 Data mart. Diseños de los análisis están compuestos por mock-ups. Video.
 
