@@ -225,7 +225,7 @@ No hay datos duplicados ni inconsistentes.
 
 Propuesta de metodología para la etapa 4: Desarrollo de un proyecto específico que incluye el responder a unos requerimientos analíticos seleccionados de forma conjunta entre el grupo de Uniandes y las empresas involucradas.
 
-![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/metodologia.svg)
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Metodologi%CC%81a.svg)
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/entregables.svg)
 
