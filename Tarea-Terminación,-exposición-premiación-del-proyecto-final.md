@@ -218,6 +218,7 @@ No hay datos duplicados ni inconsistentes.
 * Se añade la tabla indicadores_economicos y departamento.
 * Se crea la tabla indicadores_economicos en donde se almacenan los datos de la nueva fuente elegida para el análisis: “Base de datos indicadores económicos del DANE”
 * Se crea la dimensión departamento ya que al tener de una parte aeropuertos, centro_poblado que tienen informacion de departamento, y al entrar nuevas fuentes al modelo tales como la tabla indicadores_economicos, se busca poder relacionar análisis de vuelos por departamento e indicadores económicos por departamento.
+* Se ingresan los aeropuertos internacionales del mundo a la misma dimension aeropuertos.
 
 **Entregable2.** últimos 3 análisis desarrollados que corresponden a los propuestos durante la semana 7 del curso. Incluya el código para poderlos ejecutar, una descripción corta del análisis e imágenes de los mismos.
 
