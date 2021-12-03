@@ -252,7 +252,7 @@ Diagrama de metodología
 Imagen resumen de entegrables
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Entregables.svg)
 
-Se presenta el diagrama de arquitectura de componentes del proyecto, la propuesta de metodología para la etapa 4: Desarrollo de un proyecto específico que incluye el responder a unos requerimientos analíticos seleccionados de forma conjunta entre el grupo de Uniandes, las empresas involucradas y los correspondientes entregables.
+Se presenta el diagrama de arquitectura de componentes del proyecto, un diagrama con la propuesta de metodología para la etapa 4: Desarrollo de un proyecto específico que incluye el responder a unos requerimientos analíticos seleccionados de forma conjunta entre el grupo de Uniandes, las empresas involucradas y los correspondientes entregables.
 
 - Documentación: con los formatos matriz de requerimientos de negocio describiendo los análisis de interés durante el proyecto. Repositorio Wiki en Github. Publicaciones en Padlet.
 - Uso de fuentes de datos: aeropuertos y vuelos, sus modificaciones en etapa 2, 3 y bases adicionales descritas.
