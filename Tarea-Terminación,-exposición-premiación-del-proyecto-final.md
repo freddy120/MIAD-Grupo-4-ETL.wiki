@@ -2,7 +2,7 @@
 
 **Entregado por: Maria Paula Salamanca Delgado (202124610), Jorge Oswaldo Suárez Rodríguez (202124611), Freddy Rodrigo Mendoza Ticona (202120936), William Alexander Romero Bolivar (202124643).**
 
-**Entregable1.** Diagrama definitivo de los modelos multidimensionales utilizados en el proyecto y descripción con la justificación de los últimos ajustes realizados.
+### **Entregable1.** Diagrama definitivo de los modelos multidimensionales utilizados en el proyecto y descripción con la justificación de los últimos ajustes realizados.
 
 
 **Resumen perfilamiento bases de datos etapa 3**
@@ -222,24 +222,29 @@ No hay datos duplicados ni inconsistentes.
 * Se crea la dimensión departamento ya que al tener de una parte aeropuertos, centro_poblado que tienen informacion de departamento, y al entrar nuevas fuentes al modelo tales como la tabla indicadores_economicos, se busca poder relacionar análisis de vuelos por departamento e indicadores económicos por departamento.
 * Se ingresan los aeropuertos internacionales del mundo a la misma dimension aeropuertos.
 
-**Entregable2.** últimos 3 análisis desarrollados que corresponden a los propuestos durante la semana 7 del curso. Incluya el código para poderlos ejecutar, una descripción corta del análisis e imágenes de los mismos.
+### **Entregable2.** últimos 3 análisis desarrollados que corresponden a los propuestos durante la semana 7 del curso. Incluya el código para poderlos ejecutar, una descripción corta del análisis e imágenes de los mismos.
 
-**_Código:_**
+Para dar respuesta a los tres análisis propuestos se realizó el desarrollo de los tableros de control requeridos, como se explica a continuación: 
 
-El primer tablero de control es sobre la ocupación del mercado de los vuelos internacionales en Colombia, el cual es útil para tomar decisiones sobre el uso de aviones con mayor o menor capacidad para ciertas rutas o países, o para incluir ciertas rutas dentro de la oferta comercial una aerolínea.
+* El primer tablero de control es sobre la ocupación del mercado de los vuelos internacionales en Colombia, el cual es útil para tomar decisiones sobre el uso de aviones con mayor o menor capacidad para ciertas rutas o países, o para incluir ciertas rutas dentro de la oferta comercial una aerolínea.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-12-02%20at%2010.34.21%20PM.png)
 
-El segundo tablero de control tiene como objetivo mostrar los efectos que puedan tener los cambios en la evolución de las características de un aeropuerto (como su infraestructura) sobre la cobertura en Colombia. Este análisis es útil como indicador para tomar decisiones sobre la necesidad de inversión en infraestructura aeroportuaria en una región, decisiones de interés la entidad gubernamental regional.
+* El segundo tablero de control tiene como objetivo mostrar los efectos que puedan tener los cambios en la evolución de las características de un aeropuerto (como su infraestructura) sobre la cobertura en Colombia. Este análisis es útil como indicador para tomar decisiones sobre la necesidad de inversión en infraestructura aeroportuaria en una región, decisiones de interés la entidad gubernamental regional.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-12-02%20at%2010.34.46%20PM.png)
 
-El tercer tablero de control responde al análisis sobre la relación entre la cobertura y los principales indicadores económicos de cada departamento, el cual es útil para tomar decisiones sobre la planeación e iniciativas de inversión sobre alguna región cuyos indicadores muestren bajos niveles de productividad y comercio, temas de interés para una entidad gubernamental como el Departamento Nacional de Planeación (DNP).
+* El tercer tablero de control responde al análisis sobre la relación entre la cobertura y los principales indicadores económicos de cada departamento, el cual es útil para tomar decisiones sobre la planeación e iniciativas de inversión sobre alguna región cuyos indicadores muestren bajos niveles de productividad y comercio, temas de interés para una entidad gubernamental como el Departamento Nacional de Planeación (DNP).
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-12-02%20at%2010.35.07%20PM.png)
 
+Es importante resaltar que el tablero de control se realizó teniendo en cuenta el modelo multidimensional propuesto.
 
-**Entregable3.** Diagrama de arquitectura de componentes del proyecto y propuesta de metodología para realizar la última etapa del proyecto.
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/tablero%20de%20control.png)
+
+Adicionalmente, se adjunta el [tablero de control](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/tablerocontrol_grupo4_v3_2.pbix) para su manipulación.
+
+### **Entregable3.** Diagrama de arquitectura de componentes del proyecto y propuesta de metodología para realizar la última etapa del proyecto.
 
 Diagrama de arquitectura
 
@@ -264,9 +269,13 @@ Se presenta el diagrama de arquitectura de componentes del proyecto, un diagrama
 - Desarrollo de componentes de visualización Tableros de Control, con las descripciones de los análisis descritos en el _entregable 2 de la semana 8_.
 - Despliegue con video presentado a junta directiva.
 
-**Entregable4.** Video de máximo 5 minutos para una junta directiva mostrando el uso de los análisis realizados, los actores beneficiados con los análisis y las acciones o decisiones que pueden tomar esos actores con los análisis.Publicación en el padlet respectivo.
+### **Entregable4.** Video de máximo 5 minutos para una junta directiva mostrando el uso de los análisis realizados, los actores beneficiados con los análisis y las acciones o decisiones que pueden tomar esos actores con los análisis.Publicación en el padlet respectivo.
 
-**Entregable5.** Evaluación del video de otro grupo y su publicación en el padlet respectivo. La evaluación debe incluir comentarios y calificación asociados a los siguientes criterios.
+A continuación, se adjunta video de presentación de los tableros de control construidos:
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/dHqvD-GH5CY/0.jpg)](https://www.youtube.com/watch?v=dHqvD-GH5CY)
+
+### **Entregable5.** Evaluación del video de otro grupo y su publicación en el padlet respectivo. La evaluación debe incluir comentarios y calificación asociados a los siguientes criterios.
 (80%) Claridad de los análisis realizados, los actores beneficiados con los análisis y las acciones o decisiones que pueden tomar esos actores con los análisis.
 (20%) Lenguaje utilizado, calidad de las imágenes y del sonido.
 
