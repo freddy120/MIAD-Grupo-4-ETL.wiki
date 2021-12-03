@@ -261,7 +261,7 @@ Se presenta el diagrama de arquitectura de componentes del proyecto, un diagrama
 - Procesos de extracción, transformación y carga de datos (ETL), con construcción del data mart.
 - Diseños de los análisis en mock-ups. 
 - Desarrollo de componentes de visualización: análisis OLAP.
-- Desarrollo de componentes de visualización Tableros de Control, con las descripciones de los análisis descritos en el _entregable 2_.
+- Desarrollo de componentes de visualización Tableros de Control, con las descripciones de los análisis descritos en el _entregable 2 de la semana 8_.
 - Despliegue con video presentado a junta directiva.
 
 **Entregable4.** Video de máximo 5 minutos para una junta directiva mostrando el uso de los análisis realizados, los actores beneficiados con los análisis y las acciones o decisiones que pueden tomar esos actores con los análisis.Publicación en el padlet respectivo.
