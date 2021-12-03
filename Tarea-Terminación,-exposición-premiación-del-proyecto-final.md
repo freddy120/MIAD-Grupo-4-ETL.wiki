@@ -254,7 +254,7 @@ Imagen resumen de entegrables
 
 Se presenta el diagrama de arquitectura de componentes del proyecto, un diagrama con la propuesta de metodología para la etapa 4: Desarrollo de un proyecto específico que incluye el responder a unos requerimientos analíticos seleccionados de forma conjunta entre el grupo de Uniandes, las empresas involucradas y los correspondientes entregables.
 
-- Documentación: con los formatos matriz de requerimientos de negocio describiendo los análisis de interés durante el proyecto. Repositorio Wiki en Github. Publicaciones en Padlet.
+- Documentación: con los formatos matriz de requerimientos de negocio describiendo los análisis de interés durante el proyecto (con última actualización en los _entregables de la semana 7_. Repositorio Wiki en Github. Publicaciones en Padlet.
 - Uso de fuentes de datos: aeropuertos y vuelos, sus modificaciones en etapa 2, 3 y bases adicionales descritas.
 - Perfilamientos y revisión de la calidad de las fuentes de datos en PySpark.
 - Modelado multidimensional ágil, que respondió a los análisis requeridos solicitados. Los procesos hecho_vuelos, hecho_cobertura_centro_poblado, las dimensiones aeropuertos, categoría aeropuerto, empresa, tipo equipo, tipo vuelo, fecha, centro poblado, departamento e indicadores económicos.
