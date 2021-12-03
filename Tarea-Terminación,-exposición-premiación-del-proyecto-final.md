@@ -1,4 +1,6 @@
-Ustedes deben crear una sección en cualquiera de las wiki de uno de los integrantes del grupo, en la cual se incluya:
+![](https://github.com/jorge1suarez/Recursos/blob/main/Screen%20Shot%202021-11-15%20at%204.13.50%20PM.png)
+
+**Entregado por: Maria Paula Salamanca Delgado (202124610), Jorge Oswaldo Suárez Rodríguez (202124611), Freddy Rodrigo Mendoza Ticona (202120936), William Alexander Romero Bolivar (202124643).**
 
 **Entregable1.** Diagrama definitivo de los modelos multidimensionales utilizados en el proyecto y descripción con la justificación de los últimos ajustes realizados.
 
@@ -222,9 +224,22 @@ No hay datos duplicados ni inconsistentes.
 
 **Entregable2.** últimos 3 análisis desarrollados que corresponden a los propuestos durante la semana 7 del curso. Incluya el código para poderlos ejecutar, una descripción corta del análisis e imágenes de los mismos.
 
-**Entregable3.** Diagrama de arquitectura de componentes del proyecto y propuesta de metodología para realizar la última etapa del proyecto.
+**_Código:_**
 
-Propuesta de metodología para la etapa 4: Desarrollo de un proyecto específico que incluye el responder a unos requerimientos analíticos seleccionados de forma conjunta entre el grupo de Uniandes y las empresas involucradas.
+El primer tablero de control es sobre la ocupación del mercado de los vuelos internacionales en Colombia, el cual es útil para tomar decisiones sobre el uso de aviones con mayor o menor capacidad para ciertas rutas o países, o para incluir ciertas rutas dentro de la oferta comercial una aerolínea.
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-12-02%20at%2010.34.21%20PM.png)
+
+El segundo tablero de control tiene como objetivo mostrar los efectos que puedan tener los cambios en la evolución de las características de un aeropuerto (como su infraestructura) sobre la cobertura en Colombia. Este análisis es útil como indicador para tomar decisiones sobre la necesidad de inversión en infraestructura aeroportuaria en una región, decisiones de interés la entidad gubernamental regional.
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-12-02%20at%2010.34.46%20PM.png)
+
+El tercer tablero de control responde al análisis sobre la relación entre la cobertura y los principales indicadores económicos de cada departamento, el cual es útil para tomar decisiones sobre la planeación e iniciativas de inversión sobre alguna región cuyos indicadores muestren bajos niveles de productividad y comercio, temas de interés para una entidad gubernamental como el Departamento Nacional de Planeación (DNP).
+
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-12-02%20at%2010.35.07%20PM.png)
+
+
+**Entregable3.** Diagrama de arquitectura de componentes del proyecto y propuesta de metodología para realizar la última etapa del proyecto.
 
 Diagrama de arquitectura
 
@@ -234,12 +249,20 @@ Diagrama de metodología
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Metodologi%CC%81a.svg)
 
+Imagen resumen de entegrables
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Entregables.svg)
 
-Se presenta un diagrama que resume la etapa del proyecto y una imagen con los entregables. Incluyendo el perfilamiento de las fuentes de datos, el modelado multidimensional ágil que responda a los análisis requeridos solicitados y nuevos análisis. El proceso , el hecho y las dimensiones. El proceso de ETL. Descripción de los análisis desarrollados.
-Data mart. Diseños de los análisis están compuestos por mock-ups. Video.
+Se presenta el diagrama de arquitectura de componentes del proyecto, la propuesta de metodología para la etapa 4: Desarrollo de un proyecto específico que incluye el responder a unos requerimientos analíticos seleccionados de forma conjunta entre el grupo de Uniandes, las empresas involucradas y los correspondientes entregables.
 
-Entregables*
+- Documentación: con los formatos matriz de requerimientos de negocio describiendo los análisis de interés durante el proyecto. Repositorio Wiki en Github. Publicaciones en Padlet.
+- Uso de fuentes de datos: aeropuertos y vuelos, sus modificaciones en etapa 2, 3 y bases adicionales descritas.
+- Perfilamientos y revisión de la calidad de las fuentes de datos en PySpark.
+- Modelado multidimensional ágil, que respondió a los análisis requeridos solicitados. Los procesos hecho_vuelos, hecho_cobertura_centro_poblado, las dimensiones aeropuertos, categoría aeropuerto, empresa, tipo equipo, tipo vuelo, fecha, centro poblado, departamento e indicadores económicos.
+- Procesos de extracción, transformación y carga de datos (ETL), con construcción del data mart.
+- Diseños de los análisis en mock-ups. 
+- Desarrollo de componentes de visualización: análisis OLAP.
+- Desarrollo de componentes de visualización Tableros de Control, con las descripciones de los análisis descritos en el _entregable 2_.
+- Despliegue con video presentado a junta directiva.
 
 **Entregable4.** Video de máximo 5 minutos para una junta directiva mostrando el uso de los análisis realizados, los actores beneficiados con los análisis y las acciones o decisiones que pueden tomar esos actores con los análisis.Publicación en el padlet respectivo.
 
