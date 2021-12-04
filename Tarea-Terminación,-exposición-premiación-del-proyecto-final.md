@@ -2,7 +2,7 @@
 
 **Entregado por: Maria Paula Salamanca Delgado (202124610), Jorge Oswaldo Suárez Rodríguez (202124611), Freddy Rodrigo Mendoza Ticona (202120936), William Alexander Romero Bolivar (202124643).**
 
-### **Entregable1.** Diagrama definitivo de los modelos multidimensionales utilizados en el proyecto y descripción con la justificación de los últimos ajustes realizados.
+### **Entregable1.** Diagrama definitivo de los modelos multidimensionales utilizados en el proyecto:
 
 
 **Resumen perfilamiento bases de datos etapa 3**
@@ -217,14 +217,21 @@ No hay datos duplicados ni inconsistentes.
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/MODELO/imagenes/model_dim_v3.svg)
 
-* Se añade la tabla indicadores_economicos y departamento.
-* Se crea la tabla indicadores_economicos en donde se almacenan los datos de la nueva fuente elegida para el análisis: “Base de datos indicadores económicos del DANE”
+* Se añaden las tablas indicadores_economicos y departamento.
+* Se crea la tabla indicadores_economicos en donde se almacenan los datos de la fuente externa elegida para el análisis: “Base de datos indicadores económicos del DANE”
 * Se crea la dimensión departamento ya que al tener de una parte aeropuertos, centro_poblado que tienen informacion de departamento, y al entrar nuevas fuentes al modelo tales como la tabla indicadores_economicos, se busca poder relacionar análisis de vuelos por departamento e indicadores económicos por departamento.
 * Se ingresan los aeropuertos internacionales del mundo a la misma dimension aeropuertos.
 
-### **Entregable2.** últimos 3 análisis desarrollados que corresponden a los propuestos durante la semana 7 del curso. Incluya el código para poderlos ejecutar, una descripción corta del análisis e imágenes de los mismos.
+### **Entregable2.** últimos 3 análisis desarrollados:
 
-Para dar respuesta a los tres análisis propuestos se realizó el desarrollo de los tableros de control requeridos, como se explica a continuación: 
+De acuerdo con los tres análisis propuestos, se desarrollaron tres tableros de control para dar respuesta a lo planteado: 
+
+**Tema analítico**|**Análisis requeridos o inferidos**|**Categoría del análisis - Tablero de control, análisis OLAP**|**Procesos de negocio**|**Fuentes de datos y datos**
+:-----:|:-----:|:-----:|:-----:|:-----:
+Comportamiento de vuelos internacionales en Colombia |Visualizar la ocupación del mercado de los vuelos internacionales en Colombia. Esto incluye el número de vuelos internacionales con destino hacia Colombia y con origen de Colombia hacia el exterior. |Tablero de control |Tráfico aéreo internacional en Colombia |*aeropuertosEtapa3 de Colombia (Siglas, Código IATA, nombre, departamento, categoría, coordenadas geográficas, tipo). *aeropuertosdelmundo(sigla, nombre, pais, ciudad) *VuelosEtapa3 (De carácter mensual, con capacidad de carga, capacidad máxima de pasajeros, pasajeros transportados, carga transportada)
+Cobertura y comportamiento de aeropuertos en Colombia |Visualizar la relación entre la cantidad y categoría de aeropuertos por centro poblado, su cobertura, los cambios de las características de infraestructura de cada aeropuerto y el número de vuelos |Tablero de control |Cobertura, características de cambios infraestructura y tráfico aeropuertos |*cobertura (Código centro poblado, nombre, aeropuerto, distancia, cobertura) *aeropuertosEtapa3 de Colombia (Siglas, Código IATA, nombre, departamento, categoría, coordenadas geográficas, tipo). *VuelosEtapa3 (De carácter mensual, con capacidad de carga, capacidad máxima de pasajeros, pasajeros transportados, carga transportada)
+Cobertura de aeropuertos y comercio exterior en Colombia |Visualizar la relación entre la cantidad, y el tipo de aeropuertos por departamento, su cobertura e indicadores económicos como el PIB y las exportaciones. |Tablero de control |Cobertura de aeropuertos y comercio exterior |Aeropuertos de Colombia (Siglas, Código IATA, nombre, departamento, categoría, coordenadas geográficas, tipo). Indicadores económicos del DANE.
+
 
 * El primer tablero de control es sobre la ocupación del mercado de los vuelos internacionales en Colombia, el cual es útil para tomar decisiones sobre el uso de aviones con mayor o menor capacidad para ciertas rutas o países, o para incluir ciertas rutas dentro de la oferta comercial una aerolínea.
 
@@ -238,11 +245,11 @@ Para dar respuesta a los tres análisis propuestos se realizó el desarrollo de 
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Screen%20Shot%202021-12-02%20at%2010.35.07%20PM.png)
 
-Es importante resaltar que el tablero de control se realizó teniendo en cuenta el modelo multidimensional propuesto.
+Modelo multidimensional base del tablero de control:
 
 ![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/tablero%20de%20control.png)
 
-Adicionalmente, se adjunta el [tablero de control](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/tablerocontrol_grupo4_v3_2.pbix) para su manipulación.
+Adicionalmente, se adjunta el [tablero de control](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/tablerocontrol_grupo4_v3_2.pbix) resultado.
 
 ### **Entregable3.** Diagrama de arquitectura de componentes del proyecto y propuesta de metodología para realizar la última etapa del proyecto.
 
@@ -269,36 +276,25 @@ Se presenta el diagrama de arquitectura de componentes del proyecto, un diagrama
 - Desarrollo de componentes de visualización Tableros de Control, con las descripciones de los análisis descritos en el _entregable 2 de la semana 8_.
 - Despliegue con video presentado a junta directiva.
 
-### **Entregable4.** Video de máximo 5 minutos para una junta directiva mostrando el uso de los análisis realizados, los actores beneficiados con los análisis y las acciones o decisiones que pueden tomar esos actores con los análisis.Publicación en el padlet respectivo.
+### **Entregable4.** Video de máximo 5 minutos para una junta directiva.
 
 A continuación, se adjunta video de presentación de los tableros de control construidos:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/dHqvD-GH5CY/0.jpg)](https://www.youtube.com/watch?v=dHqvD-GH5CY)
 
-### **Entregable5.** Evaluación del video de otro grupo y su publicación en el padlet respectivo. La evaluación debe incluir comentarios y calificación asociados a los siguientes criterios.
-(80%) Claridad de los análisis realizados, los actores beneficiados con los análisis y las acciones o decisiones que pueden tomar esos actores con los análisis.
-(20%) Lenguaje utilizado, calidad de las imágenes y del sonido.
+De igual manera, este video fue cargado en el padlet en la sección "Propuestas de proyecto Grupo D" como se muestra a continuación:
 
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Carga%20padlet.png)
 
-**Criterios de evaluación**
+### **Entregable5.** Evaluación del video de otro grupo y su publicación en el padlet respectivo.
 
-**(12%) Entregable1.** 
-Con respecto al modelo multidimensional, se revisará que:
-Los elementos claves del enunciado y las fuentes de datos hayan sido identificados en las dimensiones, tablas de hecho, atributos de dimensiones, dimensiones asociadas a las tablas de hecho y medidas.
-La correctitud del modelo
-Las dimensiones sean dimensiones y las tablas de hecho sean tablas de hecho.
-Los atributos de la dimensión sean atributos de la dimensión y no medidas de una tabla de hechos.
-Las medidas sean consistentes con el nivel de granularidad de la tabla de hechos y sean medidas.
+Para este entregable del proyecto, se realizó la evaluación y retroalimentación al grupo 2, de acuerdo con los siguientes criterios evaluados:
 
-**(40%) Entregable2.** A nivel de los nuevos análisis:
-La facilidad de uso.
-La completitud con respecto a las fuentes de datos a incorporar (una fuente externa, una dimensión con historia de atributos de dimensión y otra que involucre los datos de la última versión, almacenados tanto en la tabla de hechos como en las dimensiones)
-En el caso de los análisis OLAP, se validará la coherencia entre el cubo OLAP y el esquema estrella existente en la base de datos.
+(75/80) Claridad de los análisis realizados, los actores beneficiados con los análisis y las acciones o decisiones que pueden tomar esos actores con los análisis: Los análisis fueron realizados de manera clara haciendo explícito las decisiones y acciones que podrían llegar a tomar los actores beneficiados con dichos análisis. Cumplen con los requerimientos sobre la inclusión de una fuente externa y de los nuevos datos resultado de la etapa 3, sin embargo, no es claro el uso del cambio de historia en las características de aeropuertos. Se resalta el uso de las dos categorías de análisis: tablero de control y análisis OLAP.
+(20/20) Lenguaje utilizado, calidad de las imágenes y del sonido: Excelente calidad de sonido e imágen, se resalta además el uso de lenguaje apropiado para la presentación ante una Junta Directiva que logra transmitir la utilidad de los análisis realizados de manera sencilla y concisa.
 
-**(10%) Entregable3.** Arquitectura y metodología: Coherencia con el proyecto a realizar y completitud. La completitud mide si se incluyeron todas las capas en la arquitectura y en la metodología si tienen el desarrollo de todos los entregables del proyecto y el uso de ideas de las metodología ágiles.
+Calificación: Excelente
 
-**(30%) Entregable4.** Video para directivos de una organización:
-(80%) Interacción con los análisis realizados, descripción clara de los actores beneficiados con los análisis y las acciones o decisiones que pueden tomar esos actores con los análisis.
-(20%) Lenguaje utilizado, calidad de las imágenes y del sonido
+La retroalimentación se registró en el padlet en la sección "Propuestas de proyecto Grupo C" bajo la publicación realizada por el Grupo 2 como se muestra a continuación:
 
-**(8%) Entregable5.** Evaluación del video de otro grupo: justificación de la evaluación realizada utilizando los criterios definidos en la sección de entregables. Se sugiere revisar los comentarios dados por el grupo evaluador para ajustar el análisis, en caso de tenerlos para la entrega.
+![](https://github.com/freddy120/MIAD-Grupo-4-ETL/blob/main/Evaluaci%C3%B3n.png)
